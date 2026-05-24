@@ -1,0 +1,151 @@
+.lab { max-width: 1200px; }
+
+/* Toolbar */
+.toolbar {
+  display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: flex-start;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.2rem 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.toolGroup {
+  display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap;
+}
+
+.toolLabel {
+  font-size: 0.7rem; text-transform: uppercase;
+  letter-spacing: 1px; color: var(--muted);
+  font-weight: bold; margin-right: 0.2rem;
+}
+
+.typeBtn {
+  padding: 0.35rem 0.8rem;
+  background: var(--card);
+  border: 1px solid var(--border);
+  color: var(--muted);
+  border-radius: 8px;
+  font-size: 0.82rem;
+  transition: all 0.15s;
+}
+.typeBtn:hover { border-color: var(--primary); color: var(--text); }
+.typeBtn.active { background: var(--primary); border-color: var(--primary); color: white; }
+
+.presetBtns { display: flex; gap: 0.4rem; flex-wrap: wrap; }
+.presetBtn {
+  padding: 0.3rem 0.7rem;
+  background: var(--card);
+  border: 1px solid var(--border);
+  color: var(--muted);
+  border-radius: 20px;
+  font-size: 0.78rem;
+  transition: all 0.15s;
+}
+.presetBtn:hover { border-color: var(--primary); color: var(--text); }
+.presetBtn.active { background: var(--primary); border-color: var(--primary); color: white; }
+.presetBtn.dim { opacity: 0.4; }
+
+.epSelect {
+  background: var(--card); border: 1px solid var(--border);
+  color: var(--text); border-radius: 8px;
+  padding: 0.3rem 0.6rem; font-size: 0.82rem;
+}
+
+/* Preset info */
+.presetInfo {
+  font-size: 0.8rem; color: var(--muted);
+  background: rgba(108,63,197,0.06);
+  border: 1px solid rgba(108,63,197,0.2);
+  border-radius: 8px;
+  padding: 0.7rem 1rem;
+  margin-bottom: 1.5rem;
+}
+.note { font-style: italic; }
+
+/* Episode */
+.epSection { margin-bottom: 2rem; }
+.epTitle {
+  font-size: 0.9rem; font-weight: bold;
+  color: var(--accent); margin-bottom: 0.8rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border);
+}
+
+/* Scene row */
+.sceneRow {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1rem 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.sceneHeader {
+  display: flex; align-items: center; gap: 0.6rem;
+  margin-bottom: 0.8rem; flex-wrap: wrap;
+}
+.sceneBadge {
+  background: var(--primary); color: white;
+  padding: 0.1rem 0.4rem; border-radius: 5px;
+  font-size: 0.7rem; font-weight: bold;
+}
+.sceneTitle { flex: 1; font-size: 0.88rem; color: #ccc; }
+.sceneTime {
+  font-size: 0.75rem; color: var(--accent);
+  background: rgba(255,107,53,0.1);
+  padding: 0.15rem 0.4rem; border-radius: 5px;
+}
+.resetBtn {
+  padding: 0.2rem 0.5rem;
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--muted);
+  border-radius: 5px;
+  font-size: 0.72rem;
+  transition: all 0.15s;
+}
+.resetBtn:hover { border-color: var(--accent); color: var(--accent); }
+
+/* Two columns */
+.twoCol {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.colLabel {
+  font-size: 0.68rem; text-transform: uppercase;
+  letter-spacing: 1px; color: var(--primary);
+  font-weight: bold; margin-bottom: 0.4rem;
+}
+
+.textarea {
+  width: 100%;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid var(--border);
+  color: var(--text);
+  border-radius: 8px;
+  padding: 0.7rem;
+  font-size: 0.82rem;
+  font-family: inherit;
+  resize: vertical;
+  line-height: 1.5;
+}
+.textarea:focus { outline: none; border-color: var(--primary); }
+
+.formattedPrompt {
+  background: rgba(108,63,197,0.06);
+  border: 1px solid rgba(108,63,197,0.2);
+  border-radius: 8px;
+  padding: 0.7rem;
+  font-size: 0.82rem;
+  line-height: 1.5;
+  color: var(--text);
+  min-height: 90px;
+  margin-bottom: 0.4rem;
+}
+
+@media (max-width: 700px) {
+  .twoCol { grid-template-columns: 1fr; }
+}

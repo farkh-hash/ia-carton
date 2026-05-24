@@ -1,0 +1,141 @@
+.dashboard { max-width: 1200px; }
+
+/* Stats bar */
+.statsBar {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.mainStat { display: flex; align-items: center; gap: 1rem; }
+
+.progressRing { position: relative; width: 60px; height: 60px; }
+.ringsvg { width: 60px; height: 60px; transform: rotate(-90deg); }
+.ringLabel {
+  position: absolute; top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 0.85rem; font-weight: bold; color: #22c55e;
+}
+
+.statTitle { font-size: 0.9rem; color: var(--text); font-weight: bold; }
+.statSub { font-size: 0.78rem; color: var(--muted); }
+
+.statusCounts {
+  display: flex; flex-wrap: wrap; gap: 0.6rem; flex: 1;
+}
+.statusCount {
+  display: flex; align-items: center; gap: 0.4rem;
+}
+.countNum { font-size: 0.9rem; font-weight: bold; color: var(--text); }
+
+.exportBtn {
+  padding: 0.5rem 1rem;
+  background: rgba(108,63,197,0.2);
+  border: 1px solid var(--primary);
+  color: #d8b4fe;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  transition: background 0.2s;
+  white-space: nowrap;
+}
+.exportBtn:hover { background: var(--primary); color: white; }
+
+/* Filter */
+.filterBar {
+  display: flex; gap: 0.5rem; flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+}
+.filterBtn {
+  padding: 0.3rem 0.8rem;
+  background: var(--card);
+  border: 1px solid var(--border);
+  color: var(--muted);
+  border-radius: 20px;
+  font-size: 0.82rem;
+  transition: all 0.15s;
+}
+.filterBtn:hover { border-color: var(--primary); color: var(--text); }
+.filterBtn.active { background: var(--primary); border-color: var(--primary); color: white; }
+
+/* Episode block */
+.episodeBlock {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  margin-bottom: 1.5rem;
+  overflow: hidden;
+}
+
+.epHeader {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 1rem 1.2rem;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  gap: 1rem; flex-wrap: wrap;
+}
+.epTitle { font-size: 0.95rem; font-weight: bold; color: var(--text); }
+.epProgress { display: flex; align-items: center; gap: 0.6rem; }
+.progressBar {
+  width: 100px; height: 6px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 3px; overflow: hidden;
+}
+.progressFill { height: 100%; background: #22c55e; transition: width 0.3s; border-radius: 3px; }
+.progressText { font-size: 0.78rem; color: #22c55e; font-weight: bold; }
+
+/* Scene table */
+.tableHeader, .tableRow {
+  display: grid;
+  grid-template-columns: 2fr 80px 2fr 130px 150px;
+  gap: 1rem;
+  padding: 0.7rem 1.2rem;
+  align-items: center;
+}
+.tableHeader {
+  font-size: 0.7rem; text-transform: uppercase;
+  letter-spacing: 1px; color: var(--muted);
+  border-bottom: 1px solid var(--border);
+}
+.tableRow {
+  border-bottom: 1px solid rgba(255,255,255,0.03);
+  font-size: 0.84rem;
+}
+.tableRow:last-child { border-bottom: none; }
+.tableRow:hover { background: rgba(255,255,255,0.02); }
+
+.sceneTitle { display: flex; align-items: center; gap: 0.5rem; color: var(--text); }
+.sceneNum {
+  background: var(--primary); color: white;
+  padding: 0.1rem 0.4rem; border-radius: 5px;
+  font-size: 0.7rem; font-weight: bold; flex-shrink: 0;
+}
+.cellMuted { color: var(--muted); font-size: 0.8rem; }
+
+.statusSelect {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text);
+  border-radius: 6px;
+  padding: 0.25rem 0.5rem;
+  font-size: 0.78rem;
+  cursor: pointer;
+  width: 100%;
+}
+.statusSelect:focus { outline: none; border-color: var(--primary); }
+
+@media (max-width: 800px) {
+  .tableHeader, .tableRow {
+    grid-template-columns: 1fr 60px 120px;
+    gap: 0.5rem;
+  }
+  .tableHeader span:nth-child(3),
+  .tableRow span:nth-child(3),
+  .tableHeader span:nth-child(5),
+  .tableRow span:nth-child(5) { display: none; }
+}

@@ -1,0 +1,70 @@
+[2026-05-24T19:23:40.943Z] [INFO   ] [test        ] message de test
+[2026-05-24T19:23:40.944Z] [ERROR  ] [test        ] erreur de test
+[2026-05-24T19:23:40.945Z] [SUCCESS] [test        ] succès
+[2026-05-24T19:27:52.800Z] [INFO   ] [test        ] message de test
+[2026-05-24T19:27:52.800Z] [ERROR  ] [test        ] erreur de test
+[2026-05-24T19:27:52.801Z] [SUCCESS] [test        ] succès
+[2026-05-24T19:43:34.282Z] [INFO   ] [test        ] message de test
+[2026-05-24T19:43:34.283Z] [ERROR  ] [test        ] erreur de test
+[2026-05-24T19:43:34.284Z] [SUCCESS] [test        ] succès
+[2026-05-24T19:44:21.735Z] [INFO   ] [test        ] message de test
+[2026-05-24T19:44:21.758Z] [ERROR  ] [test        ] erreur de test
+[2026-05-24T19:44:21.758Z] [SUCCESS] [test        ] succès
+[2026-05-24T19:45:17.864Z] [INFO   ] [test        ] message de test
+[2026-05-24T19:45:17.865Z] [ERROR  ] [test        ] erreur de test
+[2026-05-24T19:45:17.866Z] [SUCCESS] [test        ] succès
+[2026-05-24T20:03:31.998Z] [INFO   ] [test        ] message de test
+[2026-05-24T20:03:31.998Z] [ERROR  ] [test        ] erreur de test
+[2026-05-24T20:03:31.999Z] [SUCCESS] [test        ] succès
+[2026-05-24T20:04:06.428Z] [INFO   ] [test        ] message de test
+[2026-05-24T20:04:06.428Z] [ERROR  ] [test        ] erreur de test
+[2026-05-24T20:04:06.429Z] [SUCCESS] [test        ] succès
+[2026-05-24T20:06:10.465Z] [INFO   ] [test        ] message de test
+[2026-05-24T20:06:10.466Z] [ERROR  ] [test        ] erreur de test
+[2026-05-24T20:06:10.466Z] [SUCCESS] [test        ] succès
+[2026-05-24T20:06:34.243Z] [INFO   ] [test        ] message de test
+[2026-05-24T20:06:34.244Z] [ERROR  ] [test        ] erreur de test
+[2026-05-24T20:06:34.244Z] [SUCCESS] [test        ] succès
+[2026-05-24T20:08:13.905Z] [INFO   ] [test        ] message de test
+[2026-05-24T20:08:13.906Z] [ERROR  ] [test        ] erreur de test
+[2026-05-24T20:08:13.906Z] [SUCCESS] [test        ] succès
+[2026-05-24T20:12:05.345Z] [INFO   ] [test        ] message de test
+[2026-05-24T20:12:05.346Z] [ERROR  ] [test        ] erreur de test
+[2026-05-24T20:12:05.347Z] [SUCCESS] [test        ] succès
+[2026-05-24T20:49:48.299Z] [INFO   ] [test        ] message de test
+[2026-05-24T20:49:48.300Z] [ERROR  ] [test        ] erreur de test
+[2026-05-24T20:49:48.300Z] [SUCCESS] [test        ] succès
+[2026-05-24T20:56:09.783Z] [INFO   ] [test        ] message de test
+[2026-05-24T20:56:09.784Z] [ERROR  ] [test        ] erreur de test
+[2026-05-24T20:56:09.785Z] [SUCCESS] [test        ] succès
+[2026-05-24T20:56:23.151Z] [SUCCESS] [agents:improve] EP01 — 1 amélioration(s) appliquée(s) → data\agents\improved-scenes-ep01.json
+[2026-05-24T20:56:23.152Z] [SUCCESS] [agents:improve] EP02 — 3 amélioration(s) appliquée(s) → data\agents\improved-scenes-ep02.json
+[2026-05-24T20:56:23.153Z] [SUCCESS] [agents:improve] EP03 — 3 amélioration(s) appliquée(s) → data\agents\improved-scenes-ep03.json
+[2026-05-24T20:56:23.155Z] [SUCCESS] [agents:improve] EP04 — 2 amélioration(s) appliquée(s) → data\agents\improved-scenes-ep04.json
+[2026-05-24T20:56:23.156Z] [SUCCESS] [agents:improve] EP05 — 4 amélioration(s) appliquée(s) → data\agents\improved-scenes-ep05.json
+[2026-05-24T20:56:24.873Z] [SUCCESS] [music:plan  ] EP01 — Mood : comic | moderate | Cartoon burlesque
+[2026-05-24T20:56:24.875Z] [SUCCESS] [music:plan  ] EP02 — Mood : comic | moderate | Cartoon burlesque
+[2026-05-24T20:56:24.876Z] [SUCCESS] [music:plan  ] EP03 — Mood : comic | moderate | Cartoon burlesque
+[2026-05-24T20:56:24.878Z] [SUCCESS] [music:plan  ] EP04 — Mood : comic | moderate | Cartoon burlesque
+[2026-05-24T20:56:24.880Z] [SUCCESS] [music:plan  ] EP05 — Mood : comic | moderate | Cartoon burlesque
+[2026-05-24T20:56:26.980Z] [SUCCESS] [cinematic:score] EP01 — Score : 77/100 (A) — Rythme : erratic → data\cinematic\cinematic-report-ep01.json
+[2026-05-24T20:56:26.981Z] [SUCCESS] [cinematic:score] EP02 — Score : 71/100 (A) — Rythme : erratic → data\cinematic\cinematic-report-ep02.json
+[2026-05-24T20:56:26.982Z] [SUCCESS] [cinematic:score] EP03 — Score : 72/100 (A) — Rythme : erratic → data\cinematic\cinematic-report-ep03.json
+[2026-05-24T20:56:26.983Z] [SUCCESS] [cinematic:score] EP04 — Score : 72/100 (A) — Rythme : erratic → data\cinematic\cinematic-report-ep04.json
+[2026-05-24T20:56:26.984Z] [SUCCESS] [cinematic:score] EP05 — Score : 70/100 (A) — Rythme : erratic → data\cinematic\cinematic-report-ep05.json
+[2026-05-24T20:56:28.345Z] [SUCCESS] [lipsync:plan] EP01 — 10 asset(s) | Ready: 0 | Pending: 0 | Missing: 10
+[2026-05-24T20:56:28.346Z] [SUCCESS] [lipsync:plan] EP02 — 10 asset(s) | Ready: 0 | Pending: 0 | Missing: 10
+[2026-05-24T20:56:28.347Z] [SUCCESS] [lipsync:plan] EP03 — 10 asset(s) | Ready: 0 | Pending: 0 | Missing: 10
+[2026-05-24T20:56:28.349Z] [SUCCESS] [lipsync:plan] EP04 — 10 asset(s) | Ready: 0 | Pending: 0 | Missing: 10
+[2026-05-24T20:56:28.351Z] [SUCCESS] [lipsync:plan] EP05 — 10 asset(s) | Ready: 0 | Pending: 0 | Missing: 10
+[2026-05-24T20:56:30.007Z] [SUCCESS] [agents:analyze] EP01 analysé — score moyen : 75/100 — 26 suggestion(s) — data\agents\agents-report-ep01.json
+[2026-05-24T20:56:30.009Z] [SUCCESS] [agents:analyze] EP02 analysé — score moyen : 76/100 — 21 suggestion(s) — data\agents\agents-report-ep02.json
+[2026-05-24T20:56:30.011Z] [SUCCESS] [agents:analyze] EP03 analysé — score moyen : 77/100 — 17 suggestion(s) — data\agents\agents-report-ep03.json
+[2026-05-24T20:56:30.012Z] [SUCCESS] [agents:analyze] EP04 analysé — score moyen : 77/100 — 15 suggestion(s) — data\agents\agents-report-ep04.json
+[2026-05-24T20:56:30.013Z] [SUCCESS] [agents:analyze] EP05 analysé — score moyen : 77/100 — 17 suggestion(s) — data\agents\agents-report-ep05.json
+[2026-05-24T20:59:05.805Z] [INFO   ] [test        ] message de test
+[2026-05-24T20:59:05.806Z] [ERROR  ] [test        ] erreur de test
+[2026-05-24T20:59:05.806Z] [SUCCESS] [test        ] succès
+[2026-05-24T23:34:08.151Z] [INFO   ] [test        ] message de test
+[2026-05-24T23:34:08.152Z] [ERROR  ] [test        ] erreur de test
+[2026-05-24T23:34:08.153Z] [SUCCESS] [test        ] succès

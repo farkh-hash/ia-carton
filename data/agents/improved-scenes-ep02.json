@@ -1,0 +1,84 @@
+[
+  {
+    "episodeId": 2,
+    "sceneId": 1,
+    "original": {
+      "promptImage": "infiltration ninja ratée — ÉPISODE 2 — « OPÉRATION THON » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, toits parisiens, fils électriques, lumière cinéma, ultra détaillé",
+      "promptVideo": "infiltration ninja ratée — ÉPISODE 2 — « OPÉRATION THON » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, toits parisiens, fils électriques, lumière cinéma, ultra détaillé | Animation: animation cartoon exagérée, zoom dynamique, transition TikTok | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok",
+      "narration": "infiltration ninja ratée"
+    },
+    "improved": {
+      "narration": "infiltration ninja ratée — ajouter un hook : \"SAPHIR fait une erreur que personne n'attendait…\""
+    },
+    "appliedSuggestions": 1,
+    "agentIds": [
+      "script-doctor",
+      "sound-designer",
+      "social-media"
+    ]
+  },
+  {
+    "episodeId": 2,
+    "sceneId": 2,
+    "original": {
+      "promptImage": "camouflage ridicule en pigeon — ÉPISODE 2 — « OPÉRATION THON » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, toits parisiens, fils électriques, lumière cinéma, ultra détaillé",
+      "promptVideo": "camouflage ridicule en pigeon — ÉPISODE 2 — « OPÉRATION THON » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, toits parisiens, fils électriques, lumière cinéma, ultra détaillé | Animation: animation cartoon exagérée, zoom dynamique, transition TikTok | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok",
+      "narration": "camouflage ridicule en pigeon"
+    },
+    "improved": {
+      "narration": "[camouflage ridicule en pigeon] camouflage ridicule en pigeon — développer l'action et l'émotion du personnage."
+    },
+    "appliedSuggestions": 1,
+    "agentIds": [
+      "script-doctor",
+      "sound-designer"
+    ]
+  },
+  {
+    "episodeId": 2,
+    "sceneId": 3,
+    "original": {
+      "promptImage": "Pioupiou découvre immédiatement la supercherie — ÉPISODE 2 — « OPÉRATION THON » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, toits parisiens, fils électriques, lumière cinéma, ultra détaillé",
+      "promptVideo": "Pioupiou découvre immédiatement la supercherie — ÉPISODE 2 — « OPÉRATION THON » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, toits parisiens, fils électriques, lumière cinéma, ultra détaillé | Animation: animation cartoon exagérée, zoom dynamique, transition TikTok | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok",
+      "narration": "Pioupiou découvre immédiatement la supercherie"
+    },
+    "improved": {},
+    "appliedSuggestions": 0,
+    "agentIds": [
+      "script-doctor",
+      "sound-designer"
+    ]
+  },
+  {
+    "episodeId": 2,
+    "sceneId": 4,
+    "original": {
+      "promptImage": "poursuite sur les toits — ÉPISODE 2 — « OPÉRATION THON » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, toits parisiens, fils électriques, lumière cinéma, ultra détaillé",
+      "promptVideo": "poursuite sur les toits — ÉPISODE 2 — « OPÉRATION THON » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, toits parisiens, fils électriques, lumière cinéma, ultra détaillé | Animation: animation cartoon exagérée, zoom dynamique, transition TikTok | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok",
+      "narration": "poursuite sur les toits"
+    },
+    "improved": {
+      "narration": "[poursuite sur les toits] poursuite sur les toits — développer l'action et l'émotion du personnage."
+    },
+    "appliedSuggestions": 1,
+    "agentIds": [
+      "script-doctor",
+      "sound-designer"
+    ]
+  },
+  {
+    "episodeId": 2,
+    "sceneId": 5,
+    "original": {
+      "promptImage": "Saphir finit coincé dans une enseigne “Poissonnerie” — ÉPISODE 2 — « OPÉRATION THON » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, toits parisiens, fils électriques, lumière cinéma, ultra détaillé",
+      "promptVideo": "Saphir finit coincé dans une enseigne “Poissonnerie” — ÉPISODE 2 — « OPÉRATION THON » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, toits parisiens, fils électriques, lumière cinéma, ultra détaillé | Animation: animation cartoon exagérée, zoom dynamique, transition TikTok | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok",
+      "narration": "Saphir finit coincé dans une enseigne “Poissonnerie”"
+    },
+    "improved": {},
+    "appliedSuggestions": 0,
+    "agentIds": [
+      "script-doctor",
+      "sound-designer"
+    ]
+  }
+]

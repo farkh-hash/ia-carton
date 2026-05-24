@@ -1,0 +1,117 @@
+{
+  "id": 1,
+  "slug": "episode-01",
+  "title": "ÉPISODE 1 — « LE BALCON MAUDIT »",
+  "scenes": [
+    {
+      "id": 1,
+      "title": "Scène 1 — “L’Entrée du Prédateur”",
+      "timeStart": 0,
+      "timeEnd": 6,
+      "promptImage": "Un balcon parisien ancien baigné de soleil, linge suspendu, pigeons qui volent au ralenti, Saphir surgit dramatiquement depuis une fenêtre cassée avec une cape rouge flottante, regard furieux, griffes sorties, style Pixar ultra détaillé, fourrure réaliste, profondeur de champ cinéma, chaos urbain en arrière-plan.",
+      "promptVideo": "Un balcon parisien ancien baigné de soleil, linge suspendu, pigeons qui volent au ralenti, Saphir surgit dramatiquement depuis une fenêtre cassée avec une cape rouge flottante, regard furieux, griffes sorties, style Pixar ultra détaillé, fourrure réaliste, profondeur de champ cinéma, chaos urbain en arrière-plan. | Animation: zoom rapide anime, poussière au ralenti, rugissement ridicule du chat | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok",
+      "narration": "Chaque matin… Saphir revient réclamer SON territoire.",
+      "effects": [
+        "zoom rapide anime",
+        "poussière au ralenti",
+        "rugissement ridicule du chat",
+        "musique épique disproportionnée"
+      ],
+      "decor": [
+        "vieux balcon haussmannien",
+        "antennes TV",
+        "pots cassés",
+        "ciel bleu saturé",
+        "--"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Scène 2 — “Le Roi du Troll”",
+      "timeStart": 6,
+      "timeEnd": 12,
+      "promptImage": "Pioupiou allongé sur une chaise longue avec lunettes pixel noires, popcorn géant, smartphone en selfie mode, totalement détendu pendant que Saphir crie derrière lui, style cartoon cinématique ultra détaillé.",
+      "promptVideo": "Pioupiou allongé sur une chaise longue avec lunettes pixel noires, popcorn géant, smartphone en selfie mode, totalement détendu pendant que Saphir crie derrière lui, style cartoon cinématique ultra détaillé. | Animation: notification TikTok, flash selfie, rire pigeon auto-tuné | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok",
+      "narration": "Pioupiou… influenceur du chaos et maître absolu du troll.",
+      "effects": [
+        "notification TikTok",
+        "flash selfie",
+        "rire pigeon auto-tuné",
+        "musique trap absurde"
+      ],
+      "decor": [
+        "pancarte “Pioupiou Show”",
+        "miettes partout",
+        "mini ventilateur",
+        "caméra suspendue",
+        "--"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Scène 3 — “Le Plan Secret”",
+      "timeStart": 12,
+      "timeEnd": 18,
+      "promptImage": "Saphir déploie une immense carte tactique ridicule remplie de flèches rouges et pièges absurdes, expression ultra sérieuse, pendant que Pioupiou mange du popcorn derrière lui sans qu’il le remarque.",
+      "promptVideo": "Saphir déploie une immense carte tactique ridicule remplie de flèches rouges et pièges absurdes, expression ultra sérieuse, pendant que Pioupiou mange du popcorn derrière lui sans qu’il le remarque. | Animation: musique d’espionnage, lumière dramatique, bruit de stylo tactique | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok",
+      "narration": "Cette fois… le plan est parfait.",
+      "effects": [
+        "musique d’espionnage",
+        "lumière dramatique",
+        "bruit de stylo tactique",
+        "mini explosions dessinées"
+      ],
+      "decor": [
+        "carte griffonnée",
+        "boîtes de conserve",
+        "pièges bricolés",
+        "vieux ventilateur grinçant",
+        "--"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Scène 4 — “L’Échec Cosmique”",
+      "timeStart": 18,
+      "timeEnd": 24,
+      "promptImage": "Le piège explose accidentellement sur Saphir lui-même, pluie de farine, poubelle renversée, Pioupiou filme avec son téléphone en éclatant de rire.",
+      "promptVideo": "Le piège explose accidentellement sur Saphir lui-même, pluie de farine, poubelle renversée, Pioupiou filme avec son téléphone en éclatant de rire. | Animation: explosion cartoon, ralenti dramatique, klaxon ridicule | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok",
+      "narration": "…et comme toujours… catastrophe immédiate.",
+      "effects": [
+        "explosion cartoon",
+        "ralenti dramatique",
+        "klaxon ridicule",
+        "freeze frame humoristique"
+      ],
+      "decor": [
+        "balcon détruit",
+        "plume qui vole",
+        "farine partout",
+        "voisins choqués aux fenêtres",
+        "--"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Scène 5 — “Humiliation Finale”",
+      "timeStart": 24,
+      "timeEnd": 30,
+      "promptImage": "Pioupiou poste la vidéo pendant que Saphir reste suspendu au balcon par la queue, regard traumatisé, compteur viral géant qui explose à l’écran.",
+      "promptVideo": "Pioupiou poste la vidéo pendant que Saphir reste suspendu au balcon par la queue, regard traumatisé, compteur viral géant qui explose à l’écran. | Animation: pluie de likes, musique TikTok virale, écran split social media | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok",
+      "narration": "Résultat : 12 millions de vues… pour Pioupiou.",
+      "effects": [
+        "pluie de likes",
+        "musique TikTok virale",
+        "écran split social media",
+        "rire collectif"
+      ],
+      "decor": [
+        "coucher de soleil orange",
+        "drones miniatures",
+        "pigeons spectateurs",
+        "--"
+      ]
+    }
+  ],
+  "format": "detailed"
+}

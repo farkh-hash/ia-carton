@@ -1,0 +1,43 @@
+.root { padding: 24px; display: flex; flex-direction: column; gap: 20px; }
+.title { font-size: 20px; font-weight: 700; margin: 0; }
+
+.charTabs { display: flex; gap: 10px; }
+.charTab { display: flex; align-items: center; gap: 8px; padding: 10px 18px; background: var(--surface); border: 1px solid var(--border); border-radius: 8px; cursor: pointer; font-size: 14px; font-weight: 600; color: var(--text-muted); transition: all 0.15s; }
+.charTab:hover { border-color: var(--primary); color: var(--text); }
+.charTabActive { border-color: var(--primary); background: rgba(108,63,197,0.12); color: var(--text); }
+
+.content { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.col { display: flex; flex-direction: column; gap: 16px; }
+
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 16px; }
+.cardTitle { font-size: 12px; font-weight: 600; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 14px; display: flex; align-items: center; gap: 8px; }
+
+.stateGrid { display: flex; flex-direction: column; gap: 10px; }
+.stateItem { display: flex; flex-direction: column; gap: 2px; }
+.stateLabel { font-size: 11px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px; }
+.stateValue { font-size: 13px; font-weight: 500; }
+
+.emotions { display: flex; flex-direction: column; gap: 8px; }
+.emotionRow { display: flex; align-items: center; gap: 8px; }
+.emotionDot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+.emotionName { font-size: 12px; width: 72px; color: var(--text); }
+.emotionTrack { flex: 1; height: 6px; background: var(--border); border-radius: 3px; overflow: hidden; }
+.emotionFill { height: 100%; border-radius: 3px; transition: width 0.3s; }
+.emotionCount { font-size: 11px; color: var(--text-muted); width: 24px; text-align: right; }
+
+.issueBadge { background: rgba(246,173,85,0.25); color: #f6ad55; padding: 1px 6px; border-radius: 10px; font-size: 11px; font-weight: 700; }
+.noIssues { font-size: 13px; color: #48bb78; padding: 8px 0; }
+.issueList { display: flex; flex-direction: column; gap: 8px; max-height: 220px; overflow-y: auto; }
+.issue { padding: 8px 12px; border-radius: 6px; border-left: 3px solid; }
+.issueWarning { background: rgba(246,173,85,0.1); border-color: #f6ad55; }
+.issueError   { background: rgba(245,101,101,0.1); border-color: #f56565; }
+.issueMeta { font-size: 10px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 3px; }
+.issueDesc { font-size: 12px; }
+
+.history { display: flex; flex-direction: column; gap: 6px; max-height: 240px; overflow-y: auto; }
+.historyRow { display: flex; align-items: center; gap: 8px; font-size: 12px; padding: 4px 0; border-bottom: 1px solid var(--border); }
+.historyRow:last-child { border-bottom: none; }
+.historyEp { font-weight: 700; color: var(--primary); min-width: 60px; }
+.historyEmotion { min-width: 72px; font-weight: 500; }
+.historyLoc { flex: 1; color: var(--text-muted); }
+.historyProps { font-size: 11px; color: var(--text-muted); font-style: italic; }

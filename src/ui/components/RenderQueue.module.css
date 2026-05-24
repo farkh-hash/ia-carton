@@ -1,0 +1,120 @@
+.root { padding: 24px; display: flex; flex-direction: column; gap: 20px; }
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.title { font-size: 18px; font-weight: 700; margin: 0; }
+
+.actions { margin-left: auto; display: flex; gap: 8px; }
+
+.btn {
+  padding: 7px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text);
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.btn:hover { background: var(--primary); border-color: var(--primary); color: white; }
+.btnDanger:hover { background: #e53e3e; border-color: #e53e3e; }
+
+.statsRow {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.pill {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.pillPending    { background: rgba(237,137,54,0.15); color: #ed8936; }
+.pillProcessing { background: rgba(108,63,197,0.15); color: var(--primary); }
+.pillCompleted  { background: rgba(72,187,120,0.15); color: #48bb78; }
+.pillFailed     { background: rgba(245,101,101,0.15); color: #f56565; }
+
+.table {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.tableHead {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr 80px;
+  padding: 10px 16px;
+  border-bottom: 1px solid var(--border);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--text-muted);
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr 80px;
+  padding: 10px 16px;
+  border-bottom: 1px solid var(--border);
+  align-items: center;
+  font-size: 13px;
+  transition: background 0.1s;
+}
+
+.row:last-child { border-bottom: none; }
+.row:hover { background: rgba(255,255,255,0.03); }
+
+.statusBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.pending    { background: rgba(237,137,54,0.15); color: #ed8936; }
+.processing { background: rgba(108,63,197,0.15); color: var(--primary); }
+.completed  { background: rgba(72,187,120,0.15); color: #48bb78; }
+.failed     { background: rgba(245,101,101,0.15); color: #f56565; }
+
+.retryBtn {
+  padding: 4px 10px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.retryBtn:hover { color: var(--accent); border-color: var(--accent); }
+
+.empty {
+  padding: 48px;
+  text-align: center;
+  color: var(--text-muted);
+}
+
+.error {
+  font-size: 11px;
+  color: #f56565;
+  margin-top: 2px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

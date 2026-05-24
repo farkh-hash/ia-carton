@@ -1,0 +1,23 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.25rem 0.6rem;
+  border-radius: 20px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  white-space: nowrap;
+  border: 1px solid transparent;
+}
+
+.sm {
+  font-size: 0.68rem;
+  padding: 0.15rem 0.4rem;
+}
+
+.gray   { background: rgba(150,150,150,0.15); color: #aaa;    border-color: rgba(150,150,150,0.3); }
+.blue   { background: rgba(59,130,246,0.15);  color: #93c5fd; border-color: rgba(59,130,246,0.3);  }
+.purple { background: rgba(168,85,247,0.15);  color: #d8b4fe; border-color: rgba(168,85,247,0.3);  }
+.orange { background: rgba(249,115,22,0.15);  color: #fdba74; border-color: rgba(249,115,22,0.3);  }
+.teal   { background: rgba(20,184,166,0.15);  color: #5eead4; border-color: rgba(20,184,166,0.3);  }
+.green  { background: rgba(34,197,94,0.15);   color: #86efac; border-color: rgba(34,197,94,0.3);   }

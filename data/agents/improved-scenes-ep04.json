@@ -1,0 +1,77 @@
+[
+  {
+    "episodeId": 4,
+    "sceneId": 1,
+    "original": {
+      "promptImage": "transformation ridicule — ÉPISODE 4 — « LE FAUX ROI DES PIGEONS » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, place urbaine, statues anciennes, lumière cinéma, ultra détaillé",
+      "promptVideo": "transformation ridicule — ÉPISODE 4 — « LE FAUX ROI DES PIGEONS » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, place urbaine, statues anciennes, lumière cinéma, ultra détaillé | Animation: animation cartoon exagérée, zoom dynamique, transition TikTok | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok",
+      "narration": "transformation ridicule"
+    },
+    "improved": {
+      "narration": "transformation ridicule — ajouter un hook : \"SAPHIR fait une erreur que personne n'attendait…\""
+    },
+    "appliedSuggestions": 1,
+    "agentIds": [
+      "script-doctor",
+      "social-media"
+    ]
+  },
+  {
+    "episodeId": 4,
+    "sceneId": 2,
+    "original": {
+      "promptImage": "défilé de pigeons suspects — ÉPISODE 4 — « LE FAUX ROI DES PIGEONS » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, place urbaine, statues anciennes, lumière cinéma, ultra détaillé",
+      "promptVideo": "défilé de pigeons suspects — ÉPISODE 4 — « LE FAUX ROI DES PIGEONS » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, place urbaine, statues anciennes, lumière cinéma, ultra détaillé | Animation: animation cartoon exagérée, zoom dynamique, transition TikTok | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok",
+      "narration": "défilé de pigeons suspects"
+    },
+    "improved": {
+      "narration": "[défilé de pigeons suspects] défilé de pigeons suspects — développer l'action et l'émotion du personnage."
+    },
+    "appliedSuggestions": 1,
+    "agentIds": [
+      "script-doctor"
+    ]
+  },
+  {
+    "episodeId": 4,
+    "sceneId": 3,
+    "original": {
+      "promptImage": "Pioupiou organise un test humiliant — ÉPISODE 4 — « LE FAUX ROI DES PIGEONS » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, place urbaine, statues anciennes, lumière cinéma, ultra détaillé",
+      "promptVideo": "Pioupiou organise un test humiliant — ÉPISODE 4 — « LE FAUX ROI DES PIGEONS » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, place urbaine, statues anciennes, lumière cinéma, ultra détaillé | Animation: animation cartoon exagérée, zoom dynamique, transition TikTok | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok",
+      "narration": "Pioupiou organise un test humiliant"
+    },
+    "improved": {},
+    "appliedSuggestions": 0,
+    "agentIds": [
+      "script-doctor"
+    ]
+  },
+  {
+    "episodeId": 4,
+    "sceneId": 4,
+    "original": {
+      "promptImage": "Saphir panique et révèle sa vraie nature — ÉPISODE 4 — « LE FAUX ROI DES PIGEONS » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, place urbaine, statues anciennes, lumière cinéma, ultra détaillé",
+      "promptVideo": "Saphir panique et révèle sa vraie nature — ÉPISODE 4 — « LE FAUX ROI DES PIGEONS » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, place urbaine, statues anciennes, lumière cinéma, ultra détaillé | Animation: animation cartoon exagérée, zoom dynamique, transition TikTok | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok",
+      "narration": "Saphir panique et révèle sa vraie nature"
+    },
+    "improved": {},
+    "appliedSuggestions": 0,
+    "agentIds": [
+      "script-doctor"
+    ]
+  },
+  {
+    "episodeId": 4,
+    "sceneId": 5,
+    "original": {
+      "promptImage": "armée de pigeons en poursuite aérienne — ÉPISODE 4 — « LE FAUX ROI DES PIGEONS » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, place urbaine, statues anciennes, lumière cinéma, ultra détaillé",
+      "promptVideo": "armée de pigeons en poursuite aérienne — ÉPISODE 4 — « LE FAUX ROI DES PIGEONS » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, place urbaine, statues anciennes, lumière cinéma, ultra détaillé | Animation: animation cartoon exagérée, zoom dynamique, transition TikTok | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok",
+      "narration": "armée de pigeons en poursuite aérienne"
+    },
+    "improved": {},
+    "appliedSuggestions": 0,
+    "agentIds": [
+      "script-doctor"
+    ]
+  }
+]

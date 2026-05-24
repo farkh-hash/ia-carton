@@ -1,0 +1,21 @@
+{
+  "id": "256c0a00-25b1-4ba9-9ede-eea1e17e7168",
+  "episodeId": 1,
+  "startedAt": "2026-05-24T20:03:31.907Z",
+  "completedAt": "2026-05-24T20:03:31.908Z",
+  "results": [
+    {
+      "platform": "youtube",
+      "success": true,
+      "mock": true,
+      "videoId": "mock-youtube-ep1-d22ec032",
+      "url": "https://youtube.com/watch?v=mock-youtube-ep1-d22ec032",
+      "publishedAt": "2026-05-24T20:03:31.907Z",
+      "episodeId": 1,
+      "retries": 0
+    }
+  ],
+  "totalPlatforms": 1,
+  "successCount": 1,
+  "failedCount": 0
+}

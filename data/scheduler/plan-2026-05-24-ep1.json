@@ -1,0 +1,23 @@
+{
+  "date": "2026-05-24",
+  "posts": [
+    {
+      "id": "post-1-youtube-1779665647867",
+      "episodeId": 1,
+      "platform": "youtube",
+      "scheduledAt": "2026-05-25T13:00:00.000Z",
+      "status": "pending",
+      "createdAt": "2026-05-24T23:34:07.867Z"
+    },
+    {
+      "id": "post-1-tiktok-1779665647868",
+      "episodeId": 1,
+      "platform": "tiktok",
+      "scheduledAt": "2026-05-26T17:00:00.000Z",
+      "status": "pending",
+      "createdAt": "2026-05-24T23:34:07.867Z"
+    }
+  ],
+  "totalPlatforms": 2,
+  "estimatedReach": 4000
+}

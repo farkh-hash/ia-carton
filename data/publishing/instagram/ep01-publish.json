@@ -1,0 +1,22 @@
+{
+  "params": {
+    "episodeId": 1,
+    "title": "Test Episode",
+    "description": "Test desc",
+    "videoPath": "test.mp4",
+    "hashtags": [
+      "#test"
+    ],
+    "platform": "instagram"
+  },
+  "result": {
+    "platform": "instagram",
+    "success": true,
+    "mock": true,
+    "videoId": "mock-instagram-ep1-0c884134",
+    "url": "https://instagram.com/watch?v=mock-instagram-ep1-0c884134",
+    "publishedAt": "2026-05-24T23:34:08.081Z",
+    "episodeId": 1,
+    "retries": 0
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": 99,
+  "name": "Saison 99",
+  "slug": "season-99",
+  "sourceFile": "serie.md",
+  "inputDir": "data\\seasons\\season-99\\input",
+  "outputDir": "data\\seasons\\season-99\\output",
+  "assetsDir": "data\\seasons\\season-99\\assets",
+  "finalDir": "data\\seasons\\season-99\\final",
+  "episodeCount": 5,
+  "status": "draft",
+  "createdAt": "2026-05-24T23:34:08.150Z",
+  "updatedAt": "2026-05-24T23:34:08.150Z"
+}

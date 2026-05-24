@@ -1,0 +1,547 @@
+[
+  {
+    "id": "sfx-ep2-sc1-1",
+    "sceneId": 1,
+    "episodeId": 2,
+    "name": "Ambiance toits parisiens",
+    "category": "ambience",
+    "timecode": "00:00:00",
+    "duration": 6,
+    "description": "Son d'ambiance de toits parisiens",
+    "searchTerms": [
+      "toits",
+      "parisiens"
+    ],
+    "freeSource": "freesound.org"
+  },
+  {
+    "id": "sfx-ep2-sc1-2",
+    "sceneId": 1,
+    "episodeId": 2,
+    "name": "Ambiance fils électriques",
+    "category": "ambience",
+    "timecode": "00:00:00",
+    "duration": 6,
+    "description": "Son d'ambiance de fils électriques",
+    "searchTerms": [
+      "fils",
+      "électriques"
+    ],
+    "freeSource": "freesound.org"
+  },
+  {
+    "id": "sfx-ep2-sc1-3",
+    "sceneId": 1,
+    "episodeId": 2,
+    "name": "Ambiance marché au poisson",
+    "category": "ambience",
+    "timecode": "00:00:00",
+    "duration": 6,
+    "description": "Son d'ambiance de marché au poisson",
+    "searchTerms": [
+      "marché",
+      "poisson"
+    ],
+    "freeSource": "freesound.org"
+  },
+  {
+    "id": "sfx-ep2-sc1-4",
+    "sceneId": 1,
+    "episodeId": 2,
+    "name": "Ambiance coucher de soleil néon",
+    "category": "ambience",
+    "timecode": "00:00:00",
+    "duration": 6,
+    "description": "Son d'ambiance de coucher de soleil néon",
+    "searchTerms": [
+      "coucher",
+      "soleil",
+      "néon"
+    ],
+    "freeSource": "freesound.org"
+  },
+  {
+    "id": "sfx-ep2-sc1-5",
+    "sceneId": 1,
+    "episodeId": 2,
+    "name": "animation cartoon exagérée",
+    "category": "sfx",
+    "timecode": "00:01:00",
+    "duration": 1,
+    "description": "Effet sonore : animation cartoon exagérée",
+    "searchTerms": [
+      "animation cartoon exagérée",
+      "sound effect",
+      "sfx"
+    ],
+    "freeSource": "zapsplat.com"
+  },
+  {
+    "id": "sfx-ep2-sc1-6",
+    "sceneId": 1,
+    "episodeId": 2,
+    "name": "zoom dynamique",
+    "category": "sfx",
+    "timecode": "00:01:00",
+    "duration": 1,
+    "description": "Effet sonore : zoom dynamique",
+    "searchTerms": [
+      "zoom dynamique",
+      "sound effect",
+      "sfx"
+    ],
+    "freeSource": "zapsplat.com"
+  },
+  {
+    "id": "sfx-ep2-sc1-7",
+    "sceneId": 1,
+    "episodeId": 2,
+    "name": "transition TikTok",
+    "category": "sfx",
+    "timecode": "00:01:00",
+    "duration": 1,
+    "description": "Effet sonore : transition tiktok",
+    "searchTerms": [
+      "transition tiktok",
+      "sound effect",
+      "sfx"
+    ],
+    "freeSource": "zapsplat.com"
+  },
+  {
+    "id": "sfx-ep2-sc2-8",
+    "sceneId": 2,
+    "episodeId": 2,
+    "name": "Ambiance toits parisiens",
+    "category": "ambience",
+    "timecode": "00:06:00",
+    "duration": 6,
+    "description": "Son d'ambiance de toits parisiens",
+    "searchTerms": [
+      "toits",
+      "parisiens"
+    ],
+    "freeSource": "freesound.org"
+  },
+  {
+    "id": "sfx-ep2-sc2-9",
+    "sceneId": 2,
+    "episodeId": 2,
+    "name": "Ambiance fils électriques",
+    "category": "ambience",
+    "timecode": "00:06:00",
+    "duration": 6,
+    "description": "Son d'ambiance de fils électriques",
+    "searchTerms": [
+      "fils",
+      "électriques"
+    ],
+    "freeSource": "freesound.org"
+  },
+  {
+    "id": "sfx-ep2-sc2-10",
+    "sceneId": 2,
+    "episodeId": 2,
+    "name": "Ambiance marché au poisson",
+    "category": "ambience",
+    "timecode": "00:06:00",
+    "duration": 6,
+    "description": "Son d'ambiance de marché au poisson",
+    "searchTerms": [
+      "marché",
+      "poisson"
+    ],
+    "freeSource": "freesound.org"
+  },
+  {
+    "id": "sfx-ep2-sc2-11",
+    "sceneId": 2,
+    "episodeId": 2,
+    "name": "Ambiance coucher de soleil néon",
+    "category": "ambience",
+    "timecode": "00:06:00",
+    "duration": 6,
+    "description": "Son d'ambiance de coucher de soleil néon",
+    "searchTerms": [
+      "coucher",
+      "soleil",
+      "néon"
+    ],
+    "freeSource": "freesound.org"
+  },
+  {
+    "id": "sfx-ep2-sc2-12",
+    "sceneId": 2,
+    "episodeId": 2,
+    "name": "animation cartoon exagérée",
+    "category": "sfx",
+    "timecode": "00:07:00",
+    "duration": 1,
+    "description": "Effet sonore : animation cartoon exagérée",
+    "searchTerms": [
+      "animation cartoon exagérée",
+      "sound effect",
+      "sfx"
+    ],
+    "freeSource": "zapsplat.com"
+  },
+  {
+    "id": "sfx-ep2-sc2-13",
+    "sceneId": 2,
+    "episodeId": 2,
+    "name": "zoom dynamique",
+    "category": "sfx",
+    "timecode": "00:07:00",
+    "duration": 1,
+    "description": "Effet sonore : zoom dynamique",
+    "searchTerms": [
+      "zoom dynamique",
+      "sound effect",
+      "sfx"
+    ],
+    "freeSource": "zapsplat.com"
+  },
+  {
+    "id": "sfx-ep2-sc2-14",
+    "sceneId": 2,
+    "episodeId": 2,
+    "name": "transition TikTok",
+    "category": "sfx",
+    "timecode": "00:07:00",
+    "duration": 1,
+    "description": "Effet sonore : transition tiktok",
+    "searchTerms": [
+      "transition tiktok",
+      "sound effect",
+      "sfx"
+    ],
+    "freeSource": "zapsplat.com"
+  },
+  {
+    "id": "sfx-ep2-sc3-15",
+    "sceneId": 3,
+    "episodeId": 2,
+    "name": "Ambiance toits parisiens",
+    "category": "ambience",
+    "timecode": "00:12:00",
+    "duration": 6,
+    "description": "Son d'ambiance de toits parisiens",
+    "searchTerms": [
+      "toits",
+      "parisiens"
+    ],
+    "freeSource": "freesound.org"
+  },
+  {
+    "id": "sfx-ep2-sc3-16",
+    "sceneId": 3,
+    "episodeId": 2,
+    "name": "Ambiance fils électriques",
+    "category": "ambience",
+    "timecode": "00:12:00",
+    "duration": 6,
+    "description": "Son d'ambiance de fils électriques",
+    "searchTerms": [
+      "fils",
+      "électriques"
+    ],
+    "freeSource": "freesound.org"
+  },
+  {
+    "id": "sfx-ep2-sc3-17",
+    "sceneId": 3,
+    "episodeId": 2,
+    "name": "Ambiance marché au poisson",
+    "category": "ambience",
+    "timecode": "00:12:00",
+    "duration": 6,
+    "description": "Son d'ambiance de marché au poisson",
+    "searchTerms": [
+      "marché",
+      "poisson"
+    ],
+    "freeSource": "freesound.org"
+  },
+  {
+    "id": "sfx-ep2-sc3-18",
+    "sceneId": 3,
+    "episodeId": 2,
+    "name": "Ambiance coucher de soleil néon",
+    "category": "ambience",
+    "timecode": "00:12:00",
+    "duration": 6,
+    "description": "Son d'ambiance de coucher de soleil néon",
+    "searchTerms": [
+      "coucher",
+      "soleil",
+      "néon"
+    ],
+    "freeSource": "freesound.org"
+  },
+  {
+    "id": "sfx-ep2-sc3-19",
+    "sceneId": 3,
+    "episodeId": 2,
+    "name": "animation cartoon exagérée",
+    "category": "sfx",
+    "timecode": "00:13:00",
+    "duration": 1,
+    "description": "Effet sonore : animation cartoon exagérée",
+    "searchTerms": [
+      "animation cartoon exagérée",
+      "sound effect",
+      "sfx"
+    ],
+    "freeSource": "zapsplat.com"
+  },
+  {
+    "id": "sfx-ep2-sc3-20",
+    "sceneId": 3,
+    "episodeId": 2,
+    "name": "zoom dynamique",
+    "category": "sfx",
+    "timecode": "00:13:00",
+    "duration": 1,
+    "description": "Effet sonore : zoom dynamique",
+    "searchTerms": [
+      "zoom dynamique",
+      "sound effect",
+      "sfx"
+    ],
+    "freeSource": "zapsplat.com"
+  },
+  {
+    "id": "sfx-ep2-sc3-21",
+    "sceneId": 3,
+    "episodeId": 2,
+    "name": "transition TikTok",
+    "category": "sfx",
+    "timecode": "00:13:00",
+    "duration": 1,
+    "description": "Effet sonore : transition tiktok",
+    "searchTerms": [
+      "transition tiktok",
+      "sound effect",
+      "sfx"
+    ],
+    "freeSource": "zapsplat.com"
+  },
+  {
+    "id": "sfx-ep2-sc4-22",
+    "sceneId": 4,
+    "episodeId": 2,
+    "name": "Ambiance toits parisiens",
+    "category": "ambience",
+    "timecode": "00:18:00",
+    "duration": 6,
+    "description": "Son d'ambiance de toits parisiens",
+    "searchTerms": [
+      "toits",
+      "parisiens"
+    ],
+    "freeSource": "freesound.org"
+  },
+  {
+    "id": "sfx-ep2-sc4-23",
+    "sceneId": 4,
+    "episodeId": 2,
+    "name": "Ambiance fils électriques",
+    "category": "ambience",
+    "timecode": "00:18:00",
+    "duration": 6,
+    "description": "Son d'ambiance de fils électriques",
+    "searchTerms": [
+      "fils",
+      "électriques"
+    ],
+    "freeSource": "freesound.org"
+  },
+  {
+    "id": "sfx-ep2-sc4-24",
+    "sceneId": 4,
+    "episodeId": 2,
+    "name": "Ambiance marché au poisson",
+    "category": "ambience",
+    "timecode": "00:18:00",
+    "duration": 6,
+    "description": "Son d'ambiance de marché au poisson",
+    "searchTerms": [
+      "marché",
+      "poisson"
+    ],
+    "freeSource": "freesound.org"
+  },
+  {
+    "id": "sfx-ep2-sc4-25",
+    "sceneId": 4,
+    "episodeId": 2,
+    "name": "Ambiance coucher de soleil néon",
+    "category": "ambience",
+    "timecode": "00:18:00",
+    "duration": 6,
+    "description": "Son d'ambiance de coucher de soleil néon",
+    "searchTerms": [
+      "coucher",
+      "soleil",
+      "néon"
+    ],
+    "freeSource": "freesound.org"
+  },
+  {
+    "id": "sfx-ep2-sc4-26",
+    "sceneId": 4,
+    "episodeId": 2,
+    "name": "animation cartoon exagérée",
+    "category": "sfx",
+    "timecode": "00:19:00",
+    "duration": 1,
+    "description": "Effet sonore : animation cartoon exagérée",
+    "searchTerms": [
+      "animation cartoon exagérée",
+      "sound effect",
+      "sfx"
+    ],
+    "freeSource": "zapsplat.com"
+  },
+  {
+    "id": "sfx-ep2-sc4-27",
+    "sceneId": 4,
+    "episodeId": 2,
+    "name": "zoom dynamique",
+    "category": "sfx",
+    "timecode": "00:19:00",
+    "duration": 1,
+    "description": "Effet sonore : zoom dynamique",
+    "searchTerms": [
+      "zoom dynamique",
+      "sound effect",
+      "sfx"
+    ],
+    "freeSource": "zapsplat.com"
+  },
+  {
+    "id": "sfx-ep2-sc4-28",
+    "sceneId": 4,
+    "episodeId": 2,
+    "name": "transition TikTok",
+    "category": "sfx",
+    "timecode": "00:19:00",
+    "duration": 1,
+    "description": "Effet sonore : transition tiktok",
+    "searchTerms": [
+      "transition tiktok",
+      "sound effect",
+      "sfx"
+    ],
+    "freeSource": "zapsplat.com"
+  },
+  {
+    "id": "sfx-ep2-sc5-29",
+    "sceneId": 5,
+    "episodeId": 2,
+    "name": "Ambiance toits parisiens",
+    "category": "ambience",
+    "timecode": "00:24:00",
+    "duration": 6,
+    "description": "Son d'ambiance de toits parisiens",
+    "searchTerms": [
+      "toits",
+      "parisiens"
+    ],
+    "freeSource": "freesound.org"
+  },
+  {
+    "id": "sfx-ep2-sc5-30",
+    "sceneId": 5,
+    "episodeId": 2,
+    "name": "Ambiance fils électriques",
+    "category": "ambience",
+    "timecode": "00:24:00",
+    "duration": 6,
+    "description": "Son d'ambiance de fils électriques",
+    "searchTerms": [
+      "fils",
+      "électriques"
+    ],
+    "freeSource": "freesound.org"
+  },
+  {
+    "id": "sfx-ep2-sc5-31",
+    "sceneId": 5,
+    "episodeId": 2,
+    "name": "Ambiance marché au poisson",
+    "category": "ambience",
+    "timecode": "00:24:00",
+    "duration": 6,
+    "description": "Son d'ambiance de marché au poisson",
+    "searchTerms": [
+      "marché",
+      "poisson"
+    ],
+    "freeSource": "freesound.org"
+  },
+  {
+    "id": "sfx-ep2-sc5-32",
+    "sceneId": 5,
+    "episodeId": 2,
+    "name": "Ambiance coucher de soleil néon",
+    "category": "ambience",
+    "timecode": "00:24:00",
+    "duration": 6,
+    "description": "Son d'ambiance de coucher de soleil néon",
+    "searchTerms": [
+      "coucher",
+      "soleil",
+      "néon"
+    ],
+    "freeSource": "freesound.org"
+  },
+  {
+    "id": "sfx-ep2-sc5-33",
+    "sceneId": 5,
+    "episodeId": 2,
+    "name": "animation cartoon exagérée",
+    "category": "sfx",
+    "timecode": "00:25:00",
+    "duration": 1,
+    "description": "Effet sonore : animation cartoon exagérée",
+    "searchTerms": [
+      "animation cartoon exagérée",
+      "sound effect",
+      "sfx"
+    ],
+    "freeSource": "zapsplat.com"
+  },
+  {
+    "id": "sfx-ep2-sc5-34",
+    "sceneId": 5,
+    "episodeId": 2,
+    "name": "zoom dynamique",
+    "category": "sfx",
+    "timecode": "00:25:00",
+    "duration": 1,
+    "description": "Effet sonore : zoom dynamique",
+    "searchTerms": [
+      "zoom dynamique",
+      "sound effect",
+      "sfx"
+    ],
+    "freeSource": "zapsplat.com"
+  },
+  {
+    "id": "sfx-ep2-sc5-35",
+    "sceneId": 5,
+    "episodeId": 2,
+    "name": "transition TikTok",
+    "category": "sfx",
+    "timecode": "00:25:00",
+    "duration": 1,
+    "description": "Effet sonore : transition tiktok",
+    "searchTerms": [
+      "transition tiktok",
+      "sound effect",
+      "sfx"
+    ],
+    "freeSource": "zapsplat.com"
+  }
+]

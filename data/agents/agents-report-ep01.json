@@ -1,0 +1,604 @@
+{
+  "generatedAt": "2026-05-24T20:56:30.006Z",
+  "episodeId": 1,
+  "agentResults": [
+    {
+      "agentId": "director",
+      "agentName": "Director Agent",
+      "episodeId": 1,
+      "suggestions": [
+        {
+          "field": "episode.shots",
+          "improved": "Varier les plans : gros plan → plan large → plongée → plan moyen",
+          "reason": "Manque de diversité. Un épisode dynamique alterne types de plans.",
+          "confidence": 0.85,
+          "impact": "high"
+        },
+        {
+          "field": "episode.arc",
+          "improved": "Structurer l'arc : intensité croissante de la scène 1 vers la dernière",
+          "reason": "La courbe dramatique ne monte pas — impact final réduit.",
+          "confidence": 0.7,
+          "impact": "medium"
+        }
+      ],
+      "overallScore": 50,
+      "summary": "EP1 — 2 suggestion(s) de réalisation",
+      "processedAt": "2026-05-24T20:56:30.004Z"
+    },
+    {
+      "agentId": "director",
+      "agentName": "Director Agent",
+      "episodeId": 1,
+      "sceneId": 1,
+      "suggestions": [],
+      "overallScore": 85,
+      "summary": "SC1 — 0 suggestion(s) de mise en scène",
+      "processedAt": "2026-05-24T20:56:30.005Z"
+    },
+    {
+      "agentId": "director",
+      "agentName": "Director Agent",
+      "episodeId": 1,
+      "sceneId": 2,
+      "suggestions": [
+        {
+          "field": "promptVideo",
+          "original": "Pioupiou allongé sur une chaise longue avec lunettes pixel noires, popcorn géant, smartphone en selfie mode, totalement détendu pendant que Saphir crie derrière lui, style cartoon cinématique ultra détaillé. | Animation: notification TikTok, flash selfie, rire pigeon auto-tuné | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok",
+          "improved": "Pioupiou allongé sur une chaise longue avec lunettes pixel noires, popcorn géant, smartphone en selfie mode, totalement détendu pendant que Saphir crie derrière lui, style cartoon cinématique ultra détaillé. | Animation: notification TikTok, flash selfie, rire pigeon auto-tuné | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok — plan moyen, légère mise au point en arrière-plan, travelling lent",
+          "reason": "Absence de direction caméra explicite réduit la cohérence visuelle.",
+          "confidence": 0.85,
+          "impact": "medium"
+        }
+      ],
+      "overallScore": 70,
+      "summary": "SC2 — 1 suggestion(s) de mise en scène",
+      "processedAt": "2026-05-24T20:56:30.005Z"
+    },
+    {
+      "agentId": "director",
+      "agentName": "Director Agent",
+      "episodeId": 1,
+      "sceneId": 3,
+      "suggestions": [
+        {
+          "field": "promptVideo",
+          "original": "Saphir déploie une immense carte tactique ridicule remplie de flèches rouges et pièges absurdes, expression ultra sérieuse, pendant que Pioupiou mange du popcorn derrière lui sans qu’il le remarque. | Animation: musique d’espionnage, lumière dramatique, bruit de stylo tactique | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok",
+          "improved": "Saphir déploie une immense carte tactique ridicule remplie de flèches rouges et pièges absurdes, expression ultra sérieuse, pendant que Pioupiou mange du popcorn derrière lui sans qu’il le remarque. | Animation: musique d’espionnage, lumière dramatique, bruit de stylo tactique | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok — plan moyen, légère mise au point en arrière-plan, travelling lent",
+          "reason": "Absence de direction caméra explicite réduit la cohérence visuelle.",
+          "confidence": 0.85,
+          "impact": "medium"
+        }
+      ],
+      "overallScore": 70,
+      "summary": "SC3 — 1 suggestion(s) de mise en scène",
+      "processedAt": "2026-05-24T20:56:30.005Z"
+    },
+    {
+      "agentId": "director",
+      "agentName": "Director Agent",
+      "episodeId": 1,
+      "sceneId": 4,
+      "suggestions": [
+        {
+          "field": "promptVideo",
+          "original": "Le piège explose accidentellement sur Saphir lui-même, pluie de farine, poubelle renversée, Pioupiou filme avec son téléphone en éclatant de rire. | Animation: explosion cartoon, ralenti dramatique, klaxon ridicule | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok",
+          "improved": "Le piège explose accidentellement sur Saphir lui-même, pluie de farine, poubelle renversée, Pioupiou filme avec son téléphone en éclatant de rire. | Animation: explosion cartoon, ralenti dramatique, klaxon ridicule | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok — plan moyen, légère mise au point en arrière-plan, travelling lent",
+          "reason": "Absence de direction caméra explicite réduit la cohérence visuelle.",
+          "confidence": 0.85,
+          "impact": "medium"
+        }
+      ],
+      "overallScore": 70,
+      "summary": "SC4 — 1 suggestion(s) de mise en scène",
+      "processedAt": "2026-05-24T20:56:30.005Z"
+    },
+    {
+      "agentId": "director",
+      "agentName": "Director Agent",
+      "episodeId": 1,
+      "sceneId": 5,
+      "suggestions": [
+        {
+          "field": "promptVideo",
+          "original": "Pioupiou poste la vidéo pendant que Saphir reste suspendu au balcon par la queue, regard traumatisé, compteur viral géant qui explose à l’écran. | Animation: pluie de likes, musique TikTok virale, écran split social media | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok",
+          "improved": "Pioupiou poste la vidéo pendant que Saphir reste suspendu au balcon par la queue, regard traumatisé, compteur viral géant qui explose à l’écran. | Animation: pluie de likes, musique TikTok virale, écran split social media | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok — plan moyen, légère mise au point en arrière-plan, travelling lent",
+          "reason": "Absence de direction caméra explicite réduit la cohérence visuelle.",
+          "confidence": 0.85,
+          "impact": "medium"
+        }
+      ],
+      "overallScore": 70,
+      "summary": "SC5 — 1 suggestion(s) de mise en scène",
+      "processedAt": "2026-05-24T20:56:30.005Z"
+    },
+    {
+      "agentId": "script-doctor",
+      "agentName": "Script Doctor Agent",
+      "episodeId": 1,
+      "suggestions": [
+        {
+          "field": "episode.narration",
+          "improved": "Injecter des marqueurs émotionnels dans au moins 3 scènes sur 5",
+          "reason": "Zéro mot émotionnel dans tout l'épisode — récit plat et peu engageant.",
+          "confidence": 0.9,
+          "impact": "high"
+        },
+        {
+          "field": "episode.theme",
+          "improved": "Définir un thème central : rivalité, fierté, trahison, etc.",
+          "reason": "Thème manquant. Un fil narratif clair améliore la cohérence de l'épisode.",
+          "confidence": 0.8,
+          "impact": "medium"
+        },
+        {
+          "field": "episode.narrationDensity",
+          "improved": "Viser 10-15 mots par narration de scène (6s = ~10 mots à débit normal)",
+          "reason": "Densité narrative faible (moy. 7.0 mots/scène).",
+          "confidence": 0.85,
+          "impact": "medium"
+        }
+      ],
+      "overallScore": 40,
+      "summary": "EP1 — 3 amélioration(s) de scénario",
+      "processedAt": "2026-05-24T20:56:30.005Z"
+    },
+    {
+      "agentId": "script-doctor",
+      "agentName": "Script Doctor Agent",
+      "episodeId": 1,
+      "sceneId": 1,
+      "suggestions": [
+        {
+          "field": "narration",
+          "original": "Chaque matin… Saphir revient réclamer SON territoire.",
+          "improved": "Chaque matin… Saphir revient réclamer SON territoire. (injecter un mot émotionnel : furieux, joyeux, triste)",
+          "reason": "Scène avec effets mais narration neutre. Aligner l'émotion narrative aux visuels.",
+          "confidence": 0.75,
+          "impact": "medium"
+        }
+      ],
+      "overallScore": 75,
+      "summary": "SC1 — 1 amélioration(s) narrative(s)",
+      "processedAt": "2026-05-24T20:56:30.005Z"
+    },
+    {
+      "agentId": "script-doctor",
+      "agentName": "Script Doctor Agent",
+      "episodeId": 1,
+      "sceneId": 2,
+      "suggestions": [
+        {
+          "field": "narration",
+          "original": "Pioupiou… influenceur du chaos et maître absolu du troll.",
+          "improved": "Pioupiou… influenceur du chaos et maître absolu du troll. (injecter un mot émotionnel : furieux, joyeux, triste)",
+          "reason": "Scène avec effets mais narration neutre. Aligner l'émotion narrative aux visuels.",
+          "confidence": 0.75,
+          "impact": "medium"
+        }
+      ],
+      "overallScore": 75,
+      "summary": "SC2 — 1 amélioration(s) narrative(s)",
+      "processedAt": "2026-05-24T20:56:30.005Z"
+    },
+    {
+      "agentId": "script-doctor",
+      "agentName": "Script Doctor Agent",
+      "episodeId": 1,
+      "sceneId": 3,
+      "suggestions": [
+        {
+          "field": "narration",
+          "original": "Cette fois… le plan est parfait.",
+          "improved": "Cette fois… le plan est parfait. (injecter un mot émotionnel : furieux, joyeux, triste)",
+          "reason": "Scène avec effets mais narration neutre. Aligner l'émotion narrative aux visuels.",
+          "confidence": 0.75,
+          "impact": "medium"
+        }
+      ],
+      "overallScore": 75,
+      "summary": "SC3 — 1 amélioration(s) narrative(s)",
+      "processedAt": "2026-05-24T20:56:30.005Z"
+    },
+    {
+      "agentId": "script-doctor",
+      "agentName": "Script Doctor Agent",
+      "episodeId": 1,
+      "sceneId": 4,
+      "suggestions": [
+        {
+          "field": "narration",
+          "original": "…et comme toujours… catastrophe immédiate.",
+          "improved": "…et comme toujours… catastrophe immédiate. (injecter un mot émotionnel : furieux, joyeux, triste)",
+          "reason": "Scène avec effets mais narration neutre. Aligner l'émotion narrative aux visuels.",
+          "confidence": 0.75,
+          "impact": "medium"
+        }
+      ],
+      "overallScore": 75,
+      "summary": "SC4 — 1 amélioration(s) narrative(s)",
+      "processedAt": "2026-05-24T20:56:30.005Z"
+    },
+    {
+      "agentId": "script-doctor",
+      "agentName": "Script Doctor Agent",
+      "episodeId": 1,
+      "sceneId": 5,
+      "suggestions": [
+        {
+          "field": "narration",
+          "original": "Résultat : 12 millions de vues… pour Pioupiou.",
+          "improved": "Résultat : 12 millions de vues… pour Pioupiou. (injecter un mot émotionnel : furieux, joyeux, triste)",
+          "reason": "Scène avec effets mais narration neutre. Aligner l'émotion narrative aux visuels.",
+          "confidence": 0.75,
+          "impact": "medium"
+        }
+      ],
+      "overallScore": 75,
+      "summary": "SC5 — 1 amélioration(s) narrative(s)",
+      "processedAt": "2026-05-24T20:56:30.005Z"
+    },
+    {
+      "agentId": "continuity",
+      "agentName": "Continuity Agent",
+      "episodeId": 1,
+      "suggestions": [],
+      "overallScore": 90,
+      "summary": "EP1 — 0 problème(s) de continuité globale",
+      "processedAt": "2026-05-24T20:56:30.006Z"
+    },
+    {
+      "agentId": "continuity",
+      "agentName": "Continuity Agent",
+      "episodeId": 1,
+      "sceneId": 1,
+      "suggestions": [],
+      "overallScore": 92,
+      "summary": "SC1 — 0 problème(s) de continuité",
+      "processedAt": "2026-05-24T20:56:30.006Z"
+    },
+    {
+      "agentId": "continuity",
+      "agentName": "Continuity Agent",
+      "episodeId": 1,
+      "sceneId": 2,
+      "suggestions": [],
+      "overallScore": 92,
+      "summary": "SC2 — 0 problème(s) de continuité",
+      "processedAt": "2026-05-24T20:56:30.006Z"
+    },
+    {
+      "agentId": "continuity",
+      "agentName": "Continuity Agent",
+      "episodeId": 1,
+      "sceneId": 3,
+      "suggestions": [],
+      "overallScore": 92,
+      "summary": "SC3 — 0 problème(s) de continuité",
+      "processedAt": "2026-05-24T20:56:30.006Z"
+    },
+    {
+      "agentId": "continuity",
+      "agentName": "Continuity Agent",
+      "episodeId": 1,
+      "sceneId": 4,
+      "suggestions": [],
+      "overallScore": 92,
+      "summary": "SC4 — 0 problème(s) de continuité",
+      "processedAt": "2026-05-24T20:56:30.006Z"
+    },
+    {
+      "agentId": "continuity",
+      "agentName": "Continuity Agent",
+      "episodeId": 1,
+      "sceneId": 5,
+      "suggestions": [],
+      "overallScore": 92,
+      "summary": "SC5 — 0 problème(s) de continuité",
+      "processedAt": "2026-05-24T20:56:30.006Z"
+    },
+    {
+      "agentId": "sound-designer",
+      "agentName": "Sound Designer Agent",
+      "episodeId": 1,
+      "suggestions": [
+        {
+          "field": "episode.musicMood",
+          "improved": "Musique principale : orchestral épique, 140 BPM, cordes + cuivres",
+          "reason": "Recommandation de musique thématique basée sur l'analyse des effets.",
+          "confidence": 0.75,
+          "impact": "medium"
+        }
+      ],
+      "overallScore": 75,
+      "summary": "EP1 — 1 recommandation(s) sonore(s)",
+      "processedAt": "2026-05-24T20:56:30.006Z"
+    },
+    {
+      "agentId": "sound-designer",
+      "agentName": "Sound Designer Agent",
+      "episodeId": 1,
+      "sceneId": 1,
+      "suggestions": [
+        {
+          "field": "sfx.musique épique disproportionnée",
+          "improved": "Hit musical stinger (genre indiqué)",
+          "reason": "Effet visuel \"musique épique disproportionnée\" nécessite un élément sonore synchronisé.",
+          "confidence": 0.9,
+          "impact": "medium"
+        }
+      ],
+      "overallScore": 70,
+      "summary": "SC1 — 1 élément(s) sonore(s) suggéré(s)",
+      "processedAt": "2026-05-24T20:56:30.006Z"
+    },
+    {
+      "agentId": "sound-designer",
+      "agentName": "Sound Designer Agent",
+      "episodeId": 1,
+      "sceneId": 2,
+      "suggestions": [
+        {
+          "field": "sfx.musique trap absurde",
+          "improved": "Hit musical stinger (genre indiqué)",
+          "reason": "Effet visuel \"musique trap absurde\" nécessite un élément sonore synchronisé.",
+          "confidence": 0.9,
+          "impact": "medium"
+        }
+      ],
+      "overallScore": 70,
+      "summary": "SC2 — 1 élément(s) sonore(s) suggéré(s)",
+      "processedAt": "2026-05-24T20:56:30.006Z"
+    },
+    {
+      "agentId": "sound-designer",
+      "agentName": "Sound Designer Agent",
+      "episodeId": 1,
+      "sceneId": 3,
+      "suggestions": [
+        {
+          "field": "sfx.musique d’espionnage",
+          "improved": "Hit musical stinger (genre indiqué)",
+          "reason": "Effet visuel \"musique d’espionnage\" nécessite un élément sonore synchronisé.",
+          "confidence": 0.9,
+          "impact": "medium"
+        },
+        {
+          "field": "sfx.lumière dramatique",
+          "improved": "Ding cristallin + shimmer",
+          "reason": "Effet visuel \"lumière dramatique\" nécessite un élément sonore synchronisé.",
+          "confidence": 0.9,
+          "impact": "medium"
+        },
+        {
+          "field": "sfx.mini explosions dessinées",
+          "improved": "Boom + grondement grave (0.5s rise + 1s decay)",
+          "reason": "Effet visuel \"mini explosions dessinées\" nécessite un élément sonore synchronisé.",
+          "confidence": 0.9,
+          "impact": "medium"
+        }
+      ],
+      "overallScore": 50,
+      "summary": "SC3 — 3 élément(s) sonore(s) suggéré(s)",
+      "processedAt": "2026-05-24T20:56:30.006Z"
+    },
+    {
+      "agentId": "sound-designer",
+      "agentName": "Sound Designer Agent",
+      "episodeId": 1,
+      "sceneId": 4,
+      "suggestions": [
+        {
+          "field": "sfx.explosion cartoon",
+          "improved": "Boom + grondement grave (0.5s rise + 1s decay)",
+          "reason": "Effet visuel \"explosion cartoon\" nécessite un élément sonore synchronisé.",
+          "confidence": 0.9,
+          "impact": "medium"
+        }
+      ],
+      "overallScore": 70,
+      "summary": "SC4 — 1 élément(s) sonore(s) suggéré(s)",
+      "processedAt": "2026-05-24T20:56:30.006Z"
+    },
+    {
+      "agentId": "sound-designer",
+      "agentName": "Sound Designer Agent",
+      "episodeId": 1,
+      "sceneId": 5,
+      "suggestions": [
+        {
+          "field": "sfx.pluie de likes",
+          "improved": "Ambiance pluie légère en boucle",
+          "reason": "Effet visuel \"pluie de likes\" nécessite un élément sonore synchronisé.",
+          "confidence": 0.9,
+          "impact": "medium"
+        },
+        {
+          "field": "sfx.musique TikTok virale",
+          "improved": "Hit musical stinger (genre indiqué)",
+          "reason": "Effet visuel \"musique TikTok virale\" nécessite un élément sonore synchronisé.",
+          "confidence": 0.9,
+          "impact": "medium"
+        }
+      ],
+      "overallScore": 60,
+      "summary": "SC5 — 2 élément(s) sonore(s) suggéré(s)",
+      "processedAt": "2026-05-24T20:56:30.006Z"
+    },
+    {
+      "agentId": "editor",
+      "agentName": "Editor Agent",
+      "episodeId": 1,
+      "suggestions": [],
+      "overallScore": 88,
+      "summary": "EP1 — 0 ajustement(s) de montage global",
+      "processedAt": "2026-05-24T20:56:30.006Z"
+    },
+    {
+      "agentId": "editor",
+      "agentName": "Editor Agent",
+      "episodeId": 1,
+      "sceneId": 1,
+      "suggestions": [],
+      "overallScore": 87,
+      "summary": "SC1 — 0 ajustement(s) de montage",
+      "processedAt": "2026-05-24T20:56:30.006Z"
+    },
+    {
+      "agentId": "editor",
+      "agentName": "Editor Agent",
+      "episodeId": 1,
+      "sceneId": 2,
+      "suggestions": [],
+      "overallScore": 87,
+      "summary": "SC2 — 0 ajustement(s) de montage",
+      "processedAt": "2026-05-24T20:56:30.006Z"
+    },
+    {
+      "agentId": "editor",
+      "agentName": "Editor Agent",
+      "episodeId": 1,
+      "sceneId": 3,
+      "suggestions": [],
+      "overallScore": 87,
+      "summary": "SC3 — 0 ajustement(s) de montage",
+      "processedAt": "2026-05-24T20:56:30.006Z"
+    },
+    {
+      "agentId": "editor",
+      "agentName": "Editor Agent",
+      "episodeId": 1,
+      "sceneId": 4,
+      "suggestions": [],
+      "overallScore": 87,
+      "summary": "SC4 — 0 ajustement(s) de montage",
+      "processedAt": "2026-05-24T20:56:30.006Z"
+    },
+    {
+      "agentId": "editor",
+      "agentName": "Editor Agent",
+      "episodeId": 1,
+      "sceneId": 5,
+      "suggestions": [],
+      "overallScore": 87,
+      "summary": "SC5 — 0 ajustement(s) de montage",
+      "processedAt": "2026-05-24T20:56:30.006Z"
+    },
+    {
+      "agentId": "social-media",
+      "agentName": "Social Media Agent",
+      "episodeId": 1,
+      "suggestions": [
+        {
+          "field": "episode.hook",
+          "improved": "Adapter : \"POV : tu es Saphir et « le balcon maudit »\"",
+          "reason": "Pas de hook détecté dans la scène 1. Les 3 premières secondes = 80% du taux de rétention.",
+          "confidence": 0.9,
+          "impact": "high"
+        },
+        {
+          "field": "episode.caption",
+          "improved": "🐱⚡ « LE BALCON MAUDIT » #Shorts #AnimationIA #SaphirVsPioupiou",
+          "reason": "Caption suggérée pour TikTok/Reels avec émojis et hashtags optimisés.",
+          "confidence": 0.7,
+          "impact": "low"
+        }
+      ],
+      "overallScore": 66,
+      "summary": "EP1 — score social : 66/100",
+      "processedAt": "2026-05-24T20:56:30.006Z"
+    },
+    {
+      "agentId": "social-media",
+      "agentName": "Social Media Agent",
+      "episodeId": 1,
+      "sceneId": 1,
+      "suggestions": [
+        {
+          "field": "narration",
+          "original": "Chaque matin… Saphir revient réclamer SON territoire.",
+          "improved": "Chaque matin… Saphir revient réclamer SON territoire. — ajouter un hook : \"SAPHIR fait une erreur que personne n'attendait…\"",
+          "reason": "La première scène doit accrocher en < 3 secondes. Ajouter un déclencheur émotionnel.",
+          "confidence": 0.9,
+          "impact": "high"
+        }
+      ],
+      "overallScore": 60,
+      "summary": "SC1 — potentiel viral : 60/100",
+      "processedAt": "2026-05-24T20:56:30.006Z"
+    },
+    {
+      "agentId": "social-media",
+      "agentName": "Social Media Agent",
+      "episodeId": 1,
+      "sceneId": 2,
+      "suggestions": [],
+      "overallScore": 60,
+      "summary": "SC2 — potentiel viral : 60/100",
+      "processedAt": "2026-05-24T20:56:30.006Z"
+    },
+    {
+      "agentId": "social-media",
+      "agentName": "Social Media Agent",
+      "episodeId": 1,
+      "sceneId": 3,
+      "suggestions": [],
+      "overallScore": 60,
+      "summary": "SC3 — potentiel viral : 60/100",
+      "processedAt": "2026-05-24T20:56:30.006Z"
+    },
+    {
+      "agentId": "social-media",
+      "agentName": "Social Media Agent",
+      "episodeId": 1,
+      "sceneId": 4,
+      "suggestions": [],
+      "overallScore": 90,
+      "summary": "SC4 — potentiel viral : 90/100",
+      "processedAt": "2026-05-24T20:56:30.006Z"
+    },
+    {
+      "agentId": "social-media",
+      "agentName": "Social Media Agent",
+      "episodeId": 1,
+      "sceneId": 5,
+      "suggestions": [],
+      "overallScore": 60,
+      "summary": "SC5 — potentiel viral : 60/100",
+      "processedAt": "2026-05-24T20:56:30.006Z"
+    }
+  ],
+  "totalSuggestions": 26,
+  "avgScore": 75,
+  "topIssues": [
+    {
+      "field": "episode.narration",
+      "improved": "Injecter des marqueurs émotionnels dans au moins 3 scènes sur 5",
+      "reason": "Zéro mot émotionnel dans tout l'épisode — récit plat et peu engageant.",
+      "confidence": 0.9,
+      "impact": "high"
+    },
+    {
+      "field": "episode.hook",
+      "improved": "Adapter : \"POV : tu es Saphir et « le balcon maudit »\"",
+      "reason": "Pas de hook détecté dans la scène 1. Les 3 premières secondes = 80% du taux de rétention.",
+      "confidence": 0.9,
+      "impact": "high"
+    },
+    {
+      "field": "narration",
+      "original": "Chaque matin… Saphir revient réclamer SON territoire.",
+      "improved": "Chaque matin… Saphir revient réclamer SON territoire. — ajouter un hook : \"SAPHIR fait une erreur que personne n'attendait…\"",
+      "reason": "La première scène doit accrocher en < 3 secondes. Ajouter un déclencheur émotionnel.",
+      "confidence": 0.9,
+      "impact": "high"
+    },
+    {
+      "field": "episode.shots",
+      "improved": "Varier les plans : gros plan → plan large → plongée → plan moyen",
+      "reason": "Manque de diversité. Un épisode dynamique alterne types de plans.",
+      "confidence": 0.85,
+      "impact": "high"
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "generatedAt": "2026-05-24T20:56:26.979Z",
+  "episodeId": 1,
+  "scores": [
+    {
+      "sceneId": 1,
+      "episodeId": 1,
+      "visualRichness": 100,
+      "narrativeClarity": 84,
+      "emotionalImpact": 90,
+      "technicalQuality": 75,
+      "overall": 87,
+      "grade": "A",
+      "notes": [
+        "Type de plan non spécifié dans le prompt image"
+      ]
+    },
+    {
+      "sceneId": 2,
+      "episodeId": 1,
+      "visualRichness": 100,
+      "narrativeClarity": 88,
+      "emotionalImpact": 50,
+      "technicalQuality": 55,
+      "overall": 73,
+      "grade": "A",
+      "notes": [
+        "Type de plan non spécifié dans le prompt image",
+        "Mouvement de caméra non spécifié dans le prompt vidéo"
+      ]
+    },
+    {
+      "sceneId": 3,
+      "episodeId": 1,
+      "visualRichness": 100,
+      "narrativeClarity": 82,
+      "emotionalImpact": 70,
+      "technicalQuality": 55,
+      "overall": 77,
+      "grade": "A",
+      "notes": [
+        "Type de plan non spécifié dans le prompt image",
+        "Mouvement de caméra non spécifié dans le prompt vidéo"
+      ]
+    },
+    {
+      "sceneId": 4,
+      "episodeId": 1,
+      "visualRichness": 99,
+      "narrativeClarity": 80,
+      "emotionalImpact": 70,
+      "technicalQuality": 55,
+      "overall": 76,
+      "grade": "A",
+      "notes": [
+        "Type de plan non spécifié dans le prompt image",
+        "Mouvement de caméra non spécifié dans le prompt vidéo"
+      ]
+    },
+    {
+      "sceneId": 5,
+      "episodeId": 1,
+      "visualRichness": 98,
+      "narrativeClarity": 86,
+      "emotionalImpact": 50,
+      "technicalQuality": 55,
+      "overall": 72,
+      "grade": "A",
+      "notes": [
+        "Type de plan non spécifié dans le prompt image",
+        "Mouvement de caméra non spécifié dans le prompt vidéo"
+      ]
+    }
+  ],
+  "pacing": {
+    "episodeId": 1,
+    "avgSceneDuration": 6,
+    "tensionCurve": [
+      100,
+      100,
+      100,
+      100,
+      100
+    ],
+    "pacingRhythm": "erratic",
+    "recommendation": "Peu de variation de tension — ajouter des effets aux scènes plates.",
+    "score": 55
+  },
+  "transitions": {
+    "episodeId": 1,
+    "transitions": [
+      {
+        "fromSceneId": 1,
+        "toSceneId": 2,
+        "type": "match-cut",
+        "duration": 0,
+        "rationale": "Raccord dans l'axe entre \"vieux balcon haussmannien\" et \"pancarte “Pioupiou Show”\""
+      },
+      {
+        "fromSceneId": 2,
+        "toSceneId": 3,
+        "type": "match-cut",
+        "duration": 0,
+        "rationale": "Raccord dans l'axe entre \"pancarte “Pioupiou Show”\" et \"carte griffonnée\""
+      },
+      {
+        "fromSceneId": 3,
+        "toSceneId": 4,
+        "type": "match-cut",
+        "duration": 0,
+        "rationale": "Raccord dans l'axe entre \"carte griffonnée\" et \"balcon détruit\""
+      },
+      {
+        "fromSceneId": 4,
+        "toSceneId": 5,
+        "type": "fade",
+        "duration": 1,
+        "rationale": "Fondu final — clôture émotionnelle de l'épisode"
+      }
+    ]
+  },
+  "continuityIssues": [
+    {
+      "type": "location",
+      "severity": "warning",
+      "fromSceneId": 1,
+      "toSceneId": 2,
+      "description": "Saut de décor : \"vieux balcon haussmannien\" → \"pancarte “Pioupiou Show”\" sans raccord visuel"
+    },
+    {
+      "type": "location",
+      "severity": "warning",
+      "fromSceneId": 2,
+      "toSceneId": 3,
+      "description": "Saut de décor : \"pancarte “Pioupiou Show”\" → \"carte griffonnée\" sans raccord visuel"
+    },
+    {
+      "type": "location",
+      "severity": "warning",
+      "fromSceneId": 3,
+      "toSceneId": 4,
+      "description": "Saut de décor : \"carte griffonnée\" → \"balcon détruit\" sans raccord visuel"
+    },
+    {
+      "type": "location",
+      "severity": "warning",
+      "fromSceneId": 4,
+      "toSceneId": 5,
+      "description": "Saut de décor : \"balcon détruit\" → \"coucher de soleil orange\" sans raccord visuel"
+    }
+  ],
+  "avgScore": 77,
+  "topGrade": "A"
+}

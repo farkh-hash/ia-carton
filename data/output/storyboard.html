@@ -1,0 +1,927 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Storyboard — MINI-SÉRIE : SAPHIR VS PIOUPIOU</title>
+  <style>
+    :root {
+      --primary: #6c3fc5;
+      --accent: #ff6b35;
+      --bg: #0f0f1a;
+      --surface: #1a1a2e;
+      --card: #16213e;
+      --text: #e8e8f0;
+      --muted: #888;
+      --border: #2a2a4a;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Segoe UI', system-ui, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+
+    /* HEADER */
+    .site-header { background: linear-gradient(135deg, var(--primary), #1a0a40); padding: 2rem; text-align: center; border-bottom: 2px solid var(--accent); }
+    .site-header h1 { font-size: 2rem; letter-spacing: 2px; color: #fff; text-shadow: 0 0 20px rgba(108,63,197,0.8); }
+    .site-header .subtitle { color: #ccc; margin-top: 0.5rem; font-size: 0.9rem; }
+    .stats { display: flex; justify-content: center; gap: 2rem; margin-top: 1rem; flex-wrap: wrap; }
+    .stat { text-align: center; }
+    .stat .value { font-size: 1.5rem; font-weight: bold; color: var(--accent); }
+    .stat .label { font-size: 0.75rem; color: var(--muted); text-transform: uppercase; }
+
+    /* NAV */
+    .nav-bar { background: var(--surface); padding: 1rem 2rem; display: flex; gap: 1rem; flex-wrap: wrap; align-items: center; border-bottom: 1px solid var(--border); }
+    .nav-bar .nav-title { font-weight: bold; color: var(--primary); margin-right: 1rem; }
+    .nav-link { color: var(--text); text-decoration: none; padding: 0.3rem 0.8rem; border-radius: 20px; background: var(--card); font-size: 0.85rem; transition: background 0.2s; white-space: nowrap; }
+    .nav-link:hover { background: var(--primary); }
+
+    /* FILTER */
+    .filter-bar { padding: 1rem 2rem; background: var(--bg); border-bottom: 1px solid var(--border); display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
+    .filter-bar label { color: var(--muted); font-size: 0.85rem; }
+    .filter-bar button { padding: 0.4rem 1rem; border: 1px solid var(--border); background: var(--card); color: var(--text); border-radius: 20px; cursor: pointer; font-size: 0.85rem; transition: all 0.2s; }
+    .filter-bar button:hover, .filter-bar button.active { background: var(--primary); border-color: var(--primary); color: white; }
+
+    /* CONTENT */
+    .content { max-width: 1400px; margin: 0 auto; padding: 2rem; }
+
+    /* EPISODE */
+    .episode-section { margin-bottom: 3rem; }
+    .episode-header { margin-bottom: 1.5rem; padding: 1.5rem; background: var(--surface); border-radius: 12px; border-left: 4px solid var(--accent); }
+    .episode-header h2 { font-size: 1.4rem; color: #fff; }
+    .episode-theme { color: var(--muted); margin-top: 0.5rem; font-style: italic; }
+    .duration-info { display: inline-block; margin-top: 0.5rem; font-size: 0.8rem; background: var(--card); padding: 0.2rem 0.6rem; border-radius: 10px; color: var(--accent); }
+    .format-badge { font-size: 0.65rem; background: #2a4a2a; color: #7aff7a; padding: 0.2rem 0.5rem; border-radius: 8px; vertical-align: middle; margin-left: 0.5rem; }
+
+    /* SCENES GRID */
+    .scenes-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(380px, 1fr)); gap: 1.5rem; }
+
+    /* SCENE CARD */
+    .scene-card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1.5rem; transition: transform 0.2s, box-shadow 0.2s; }
+    .scene-card:hover { transform: translateY(-2px); box-shadow: 0 8px 32px rgba(108,63,197,0.3); }
+    .scene-header { display: flex; align-items: center; gap: 0.8rem; margin-bottom: 1rem; flex-wrap: wrap; }
+    .scene-badge { background: var(--primary); color: white; padding: 0.2rem 0.6rem; border-radius: 8px; font-size: 0.75rem; font-weight: bold; }
+    .scene-title { flex: 1; font-size: 0.95rem; color: #ccc; }
+    .scene-time { font-size: 0.75rem; color: var(--accent); background: rgba(255,107,53,0.1); padding: 0.2rem 0.5rem; border-radius: 6px; }
+
+    /* PROMPT BLOCK */
+    .prompt-block { margin-bottom: 1rem; }
+    .prompt-label { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 1px; color: var(--primary); font-weight: bold; margin-bottom: 0.3rem; }
+    .prompt-text { font-size: 0.85rem; color: var(--text); background: rgba(255,255,255,0.03); padding: 0.8rem; border-radius: 8px; border: 1px solid var(--border); line-height: 1.5; }
+    .prompt-text.narration { font-style: italic; color: #d4b8ff; }
+    .copy-btn { margin-top: 0.4rem; padding: 0.3rem 0.8rem; background: transparent; border: 1px solid var(--border); color: var(--muted); border-radius: 6px; cursor: pointer; font-size: 0.75rem; transition: all 0.2s; }
+    .copy-btn:hover { background: var(--primary); border-color: var(--primary); color: white; }
+    .copy-btn.copied { background: #1a4a1a; border-color: #7aff7a; color: #7aff7a; }
+
+    /* META BLOCK */
+    .meta-block { margin-top: 0.8rem; }
+    .meta-label { font-size: 0.7rem; text-transform: uppercase; color: var(--muted); font-weight: bold; }
+    .meta-block ul { list-style: none; margin-top: 0.3rem; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+    .meta-block ul li { font-size: 0.75rem; background: rgba(255,255,255,0.05); padding: 0.2rem 0.5rem; border-radius: 10px; color: #bbb; }
+
+    /* TOAST */
+    .toast { position: fixed; bottom: 2rem; right: 2rem; background: var(--primary); color: white; padding: 0.8rem 1.5rem; border-radius: 8px; opacity: 0; transition: opacity 0.3s; pointer-events: none; z-index: 1000; }
+    .toast.show { opacity: 1; }
+
+    /* HIDDEN */
+    .episode-section.hidden { display: none; }
+
+    @media (max-width: 600px) {
+      .scenes-grid { grid-template-columns: 1fr; }
+      .stats { gap: 1rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header class="site-header">
+  <h1>MINI-SÉRIE : SAPHIR VS PIOUPIOU</h1>
+  <p class="subtitle">Saison 1 — “Le Territoire Impossible” · Pixar + DreamWorks + Anime cartoon + humour TikTok + slapstick cinématographique</p>
+  <div class="stats">
+    <div class="stat"><div class="value">5</div><div class="label">Épisodes</div></div>
+    <div class="stat"><div class="value">25</div><div class="label">Scènes</div></div>
+    <div class="stat"><div class="value">150s</div><div class="label">Durée totale</div></div>
+    <div class="stat"><div class="value">4K 9:16</div><div class="label">Format</div></div>
+  </div>
+</header>
+
+<nav class="nav-bar">
+  <span class="nav-title">Épisodes</span>
+  <a href="#ep-1" class="nav-link" onclick="filterEpisode(1)">1. « LE BALCON MAUDIT »</a><a href="#ep-2" class="nav-link" onclick="filterEpisode(2)">2. « OPÉRATION THON »</a><a href="#ep-3" class="nav-link" onclick="filterEpisode(3)">3. « LE DRONE APOCALYPTIQUE »</a><a href="#ep-4" class="nav-link" onclick="filterEpisode(4)">4. « LE FAUX ROI DES PIGEONS »</a><a href="#ep-5" class="nav-link" onclick="filterEpisode(5)">5. « LE DERNIER DUEL »</a>
+</nav>
+
+<div class="filter-bar">
+  <label>Filtrer :</label>
+  <button class="active" onclick="filterEpisode(0)">Tous</button>
+  <button onclick="filterEpisode(1)">Ép. 1</button><button onclick="filterEpisode(2)">Ép. 2</button><button onclick="filterEpisode(3)">Ép. 3</button><button onclick="filterEpisode(4)">Ép. 4</button><button onclick="filterEpisode(5)">Ép. 5</button>
+</div>
+
+<main class="content">
+  
+  <section class="episode-section" id="ep-1">
+    <div class="episode-header">
+      <h2>ÉPISODE 1 — « LE BALCON MAUDIT »</h2>
+      
+      <span class="duration-info">5 scènes · 30s</span>
+    </div>
+    <div class="scenes-grid">
+      
+    <div class="scene-card" data-ep="1" data-scene="1">
+      <div class="scene-header">
+        <span class="scene-badge">Scène 1</span>
+        <h3 class="scene-title">Scène 1 — “L’Entrée du Prédateur”</h3>
+        <span class="scene-time">0s → 6s</span>
+      </div>
+
+      <div class="prompt-block">
+        <div class="prompt-label">Prompt Image</div>
+        <p class="prompt-text" id="img-1-1">Un balcon parisien ancien baigné de soleil, linge suspendu, pigeons qui volent au ralenti, Saphir surgit dramatiquement depuis une fenêtre cassée avec une cape rouge flottante, regard furieux, griffes sorties, style Pixar ultra détaillé, fourrure réaliste, profondeur de champ cinéma, chaos urbain en arrière-plan.</p>
+        <button class="copy-btn" onclick="copyText('img-1-1')">📋 Copier</button>
+      </div>
+
+      <div class="prompt-block">
+        <div class="prompt-label">Prompt Vidéo</div>
+        <p class="prompt-text" id="vid-1-1">Un balcon parisien ancien baigné de soleil, linge suspendu, pigeons qui volent au ralenti, Saphir surgit dramatiquement depuis une fenêtre cassée avec une cape rouge flottante, regard furieux, griffes sorties, style Pixar ultra détaillé, fourrure réaliste, profondeur de champ cinéma, chaos urbain en arrière-plan. | Décor: vieux balcon haussmannien, antennes TV | Effets: zoom rapide anime, poussière au ralenti, rugissement ridicule du chat, musique épique disproportionnée | Durée: 6 secondes | Format: 9:16 vertical TikTok | 24 fps, mouvement caméra cinématique</p>
+        <button class="copy-btn" onclick="copyText('vid-1-1')">📋 Copier</button>
+      </div>
+
+      
+      <div class="prompt-block">
+        <div class="prompt-label">Narration</div>
+        <p class="prompt-text narration" id="nar-1-1">Chaque matin… Saphir revient réclamer SON territoire.</p>
+        <button class="copy-btn" onclick="copyText('nar-1-1')">📋 Copier</button>
+      </div>
+
+      <div class="meta-block"><span class="meta-label">Effets</span><ul><li>zoom rapide anime</li><li>poussière au ralenti</li><li>rugissement ridicule du chat</li><li>musique épique disproportionnée</li></ul></div>
+      <div class="meta-block"><span class="meta-label">Décor</span><ul><li>vieux balcon haussmannien</li><li>antennes TV</li><li>pots cassés</li><li>ciel bleu saturé</li><li>--</li></ul></div>
+    </div>
+    <div class="scene-card" data-ep="1" data-scene="2">
+      <div class="scene-header">
+        <span class="scene-badge">Scène 2</span>
+        <h3 class="scene-title">Scène 2 — “Le Roi du Troll”</h3>
+        <span class="scene-time">6s → 12s</span>
+      </div>
+
+      <div class="prompt-block">
+        <div class="prompt-label">Prompt Image</div>
+        <p class="prompt-text" id="img-1-2">Pioupiou allongé sur une chaise longue avec lunettes pixel noires, popcorn géant, smartphone en selfie mode, totalement détendu pendant que Saphir crie derrière lui, style cartoon cinématique ultra détaillé., style Pixar ultra détaillé, cartoon 3D cinématographique, lumière cinéma, profondeur de champ, rendu 4K, animation exagérée slapstick, humour TikTok</p>
+        <button class="copy-btn" onclick="copyText('img-1-2')">📋 Copier</button>
+      </div>
+
+      <div class="prompt-block">
+        <div class="prompt-label">Prompt Vidéo</div>
+        <p class="prompt-text" id="vid-1-2">Pioupiou allongé sur une chaise longue avec lunettes pixel noires, popcorn géant, smartphone en selfie mode, totalement détendu pendant que Saphir crie derrière lui, style cartoon cinématique ultra détaillé., style Pixar ultra détaillé, cartoon 3D cinématographique, lumière cinéma, profondeur de champ, rendu 4K, animation exagérée slapstick, humour TikTok | Décor: pancarte “Pioupiou Show”, miettes partout | Effets: notification TikTok, flash selfie, rire pigeon auto-tuné, musique trap absurde | Durée: 6 secondes | Format: 9:16 vertical TikTok | 24 fps, mouvement caméra cinématique</p>
+        <button class="copy-btn" onclick="copyText('vid-1-2')">📋 Copier</button>
+      </div>
+
+      
+      <div class="prompt-block">
+        <div class="prompt-label">Narration</div>
+        <p class="prompt-text narration" id="nar-1-2">Pioupiou… influenceur du chaos et maître absolu du troll.</p>
+        <button class="copy-btn" onclick="copyText('nar-1-2')">📋 Copier</button>
+      </div>
+
+      <div class="meta-block"><span class="meta-label">Effets</span><ul><li>notification TikTok</li><li>flash selfie</li><li>rire pigeon auto-tuné</li><li>musique trap absurde</li></ul></div>
+      <div class="meta-block"><span class="meta-label">Décor</span><ul><li>pancarte “Pioupiou Show”</li><li>miettes partout</li><li>mini ventilateur</li><li>caméra suspendue</li><li>--</li></ul></div>
+    </div>
+    <div class="scene-card" data-ep="1" data-scene="3">
+      <div class="scene-header">
+        <span class="scene-badge">Scène 3</span>
+        <h3 class="scene-title">Scène 3 — “Le Plan Secret”</h3>
+        <span class="scene-time">12s → 18s</span>
+      </div>
+
+      <div class="prompt-block">
+        <div class="prompt-label">Prompt Image</div>
+        <p class="prompt-text" id="img-1-3">Saphir déploie une immense carte tactique ridicule remplie de flèches rouges et pièges absurdes, expression ultra sérieuse, pendant que Pioupiou mange du popcorn derrière lui sans qu’il le remarque., style Pixar ultra détaillé, cartoon 3D cinématographique, lumière cinéma, profondeur de champ, rendu 4K, animation exagérée slapstick, humour TikTok</p>
+        <button class="copy-btn" onclick="copyText('img-1-3')">📋 Copier</button>
+      </div>
+
+      <div class="prompt-block">
+        <div class="prompt-label">Prompt Vidéo</div>
+        <p class="prompt-text" id="vid-1-3">Saphir déploie une immense carte tactique ridicule remplie de flèches rouges et pièges absurdes, expression ultra sérieuse, pendant que Pioupiou mange du popcorn derrière lui sans qu’il le remarque., style Pixar ultra détaillé, cartoon 3D cinématographique, lumière cinéma, profondeur de champ, rendu 4K, animation exagérée slapstick, humour TikTok | Décor: carte griffonnée, boîtes de conserve | Effets: musique d’espionnage, lumière dramatique, bruit de stylo tactique, mini explosions dessinées | Durée: 6 secondes | Format: 9:16 vertical TikTok | 24 fps, mouvement caméra cinématique</p>
+        <button class="copy-btn" onclick="copyText('vid-1-3')">📋 Copier</button>
+      </div>
+
+      
+      <div class="prompt-block">
+        <div class="prompt-label">Narration</div>
+        <p class="prompt-text narration" id="nar-1-3">Cette fois… le plan est parfait.</p>
+        <button class="copy-btn" onclick="copyText('nar-1-3')">📋 Copier</button>
+      </div>
+
+      <div class="meta-block"><span class="meta-label">Effets</span><ul><li>musique d’espionnage</li><li>lumière dramatique</li><li>bruit de stylo tactique</li><li>mini explosions dessinées</li></ul></div>
+      <div class="meta-block"><span class="meta-label">Décor</span><ul><li>carte griffonnée</li><li>boîtes de conserve</li><li>pièges bricolés</li><li>vieux ventilateur grinçant</li><li>--</li></ul></div>
+    </div>
+    <div class="scene-card" data-ep="1" data-scene="4">
+      <div class="scene-header">
+        <span class="scene-badge">Scène 4</span>
+        <h3 class="scene-title">Scène 4 — “L’Échec Cosmique”</h3>
+        <span class="scene-time">18s → 24s</span>
+      </div>
+
+      <div class="prompt-block">
+        <div class="prompt-label">Prompt Image</div>
+        <p class="prompt-text" id="img-1-4">Le piège explose accidentellement sur Saphir lui-même, pluie de farine, poubelle renversée, Pioupiou filme avec son téléphone en éclatant de rire., style Pixar ultra détaillé, cartoon 3D cinématographique, lumière cinéma, profondeur de champ, rendu 4K, animation exagérée slapstick, humour TikTok</p>
+        <button class="copy-btn" onclick="copyText('img-1-4')">📋 Copier</button>
+      </div>
+
+      <div class="prompt-block">
+        <div class="prompt-label">Prompt Vidéo</div>
+        <p class="prompt-text" id="vid-1-4">Le piège explose accidentellement sur Saphir lui-même, pluie de farine, poubelle renversée, Pioupiou filme avec son téléphone en éclatant de rire., style Pixar ultra détaillé, cartoon 3D cinématographique, lumière cinéma, profondeur de champ, rendu 4K, animation exagérée slapstick, humour TikTok | Décor: balcon détruit, plume qui vole | Effets: explosion cartoon, ralenti dramatique, klaxon ridicule, freeze frame humoristique | Durée: 6 secondes | Format: 9:16 vertical TikTok | 24 fps, mouvement caméra cinématique</p>
+        <button class="copy-btn" onclick="copyText('vid-1-4')">📋 Copier</button>
+      </div>
+
+      
+      <div class="prompt-block">
+        <div class="prompt-label">Narration</div>
+        <p class="prompt-text narration" id="nar-1-4">…et comme toujours… catastrophe immédiate.</p>
+        <button class="copy-btn" onclick="copyText('nar-1-4')">📋 Copier</button>
+      </div>
+
+      <div class="meta-block"><span class="meta-label">Effets</span><ul><li>explosion cartoon</li><li>ralenti dramatique</li><li>klaxon ridicule</li><li>freeze frame humoristique</li></ul></div>
+      <div class="meta-block"><span class="meta-label">Décor</span><ul><li>balcon détruit</li><li>plume qui vole</li><li>farine partout</li><li>voisins choqués aux fenêtres</li><li>--</li></ul></div>
+    </div>
+    <div class="scene-card" data-ep="1" data-scene="5">
+      <div class="scene-header">
+        <span class="scene-badge">Scène 5</span>
+        <h3 class="scene-title">Scène 5 — “Humiliation Finale”</h3>
+        <span class="scene-time">24s → 30s</span>
+      </div>
+
+      <div class="prompt-block">
+        <div class="prompt-label">Prompt Image</div>
+        <p class="prompt-text" id="img-1-5">Pioupiou poste la vidéo pendant que Saphir reste suspendu au balcon par la queue, regard traumatisé, compteur viral géant qui explose à l’écran., style Pixar ultra détaillé, cartoon 3D cinématographique, lumière cinéma, profondeur de champ, rendu 4K, animation exagérée slapstick, humour TikTok</p>
+        <button class="copy-btn" onclick="copyText('img-1-5')">📋 Copier</button>
+      </div>
+
+      <div class="prompt-block">
+        <div class="prompt-label">Prompt Vidéo</div>
+        <p class="prompt-text" id="vid-1-5">Pioupiou poste la vidéo pendant que Saphir reste suspendu au balcon par la queue, regard traumatisé, compteur viral géant qui explose à l’écran., style Pixar ultra détaillé, cartoon 3D cinématographique, lumière cinéma, profondeur de champ, rendu 4K, animation exagérée slapstick, humour TikTok | Décor: coucher de soleil orange, drones miniatures | Effets: pluie de likes, musique TikTok virale, écran split social media, rire collectif | Durée: 6 secondes | Format: 9:16 vertical TikTok | 24 fps, mouvement caméra cinématique</p>
+        <button class="copy-btn" onclick="copyText('vid-1-5')">📋 Copier</button>
+      </div>
+
+      
+      <div class="prompt-block">
+        <div class="prompt-label">Narration</div>
+        <p class="prompt-text narration" id="nar-1-5">Résultat : 12 millions de vues… pour Pioupiou.</p>
+        <button class="copy-btn" onclick="copyText('nar-1-5')">📋 Copier</button>
+      </div>
+
+      <div class="meta-block"><span class="meta-label">Effets</span><ul><li>pluie de likes</li><li>musique TikTok virale</li><li>écran split social media</li><li>rire collectif</li></ul></div>
+      <div class="meta-block"><span class="meta-label">Décor</span><ul><li>coucher de soleil orange</li><li>drones miniatures</li><li>pigeons spectateurs</li><li>--</li></ul></div>
+    </div>
+    </div>
+  </section>
+  <section class="episode-section" id="ep-2">
+    <div class="episode-header">
+      <h2>ÉPISODE 2 — « OPÉRATION THON » <span class="format-badge">Résumé</span></h2>
+      <p class="episode-theme">Saphir tente de voler le sandwich au thon de Pioupiou. ### Moments clés 1. infiltration ninja ratée 2. camouflage ridicule en pigeon 3. Pioupiou découvre immédiatement la supercherie 4. poursuite sur les toits 5. Saphir finit coincé dans une enseigne “Poissonnerie” ### Effets dominants * parkour cartoon * musique Mission Impossible absurde * transitions TikTok ultra rapides ### Décors * toits parisiens * fils électriques * marché au poisson * coucher de soleil néon ---</p>
+      <span class="duration-info">5 scènes · 30s</span>
+    </div>
+    <div class="scenes-grid">
+      
+    <div class="scene-card" data-ep="2" data-scene="1">
+      <div class="scene-header">
+        <span class="scene-badge">Scène 1</span>
+        <h3 class="scene-title">Scène 1 — infiltration ninja ratée</h3>
+        <span class="scene-time">0s → 6s</span>
+      </div>
+
+      <div class="prompt-block">
+        <div class="prompt-label">Prompt Image</div>
+        <p class="prompt-text" id="img-2-1">infiltration ninja ratée — ÉPISODE 2 — « OPÉRATION THON » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, toits parisiens, fils électriques, lumière cinéma, ultra détaillé</p>
+        <button class="copy-btn" onclick="copyText('img-2-1')">📋 Copier</button>
+      </div>
+
+      <div class="prompt-block">
+        <div class="prompt-label">Prompt Vidéo</div>
+        <p class="prompt-text" id="vid-2-1">infiltration ninja ratée — ÉPISODE 2 — « OPÉRATION THON » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, toits parisiens, fils électriques, lumière cinéma, ultra détaillé | Décor: toits parisiens, fils électriques | Effets: animation cartoon exagérée, zoom dynamique, transition TikTok | Durée: 6 secondes | Format: 9:16 vertical TikTok | 24 fps, mouvement caméra cinématique</p>
+        <button class="copy-btn" onclick="copyText('vid-2-1')">📋 Copier</button>
+      </div>
+
+      
+      <div class="prompt-block">
+        <div class="prompt-label">Narration</div>
+        <p class="prompt-text narration" id="nar-2-1">infiltration ninja ratée</p>
+        <button class="copy-btn" onclick="copyText('nar-2-1')">📋 Copier</button>
+      </div>
+
+      <div class="meta-block"><span class="meta-label">Effets</span><ul><li>animation cartoon exagérée</li><li>zoom dynamique</li><li>transition TikTok</li></ul></div>
+      <div class="meta-block"><span class="meta-label">Décor</span><ul><li>toits parisiens</li><li>fils électriques</li><li>marché au poisson</li><li>coucher de soleil néon</li><li>--</li></ul></div>
+    </div>
+    <div class="scene-card" data-ep="2" data-scene="2">
+      <div class="scene-header">
+        <span class="scene-badge">Scène 2</span>
+        <h3 class="scene-title">Scène 2 — camouflage ridicule en pigeon</h3>
+        <span class="scene-time">6s → 12s</span>
+      </div>
+
+      <div class="prompt-block">
+        <div class="prompt-label">Prompt Image</div>
+        <p class="prompt-text" id="img-2-2">camouflage ridicule en pigeon — ÉPISODE 2 — « OPÉRATION THON » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, toits parisiens, fils électriques, lumière cinéma, ultra détaillé</p>
+        <button class="copy-btn" onclick="copyText('img-2-2')">📋 Copier</button>
+      </div>
+
+      <div class="prompt-block">
+        <div class="prompt-label">Prompt Vidéo</div>
+        <p class="prompt-text" id="vid-2-2">camouflage ridicule en pigeon — ÉPISODE 2 — « OPÉRATION THON » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, toits parisiens, fils électriques, lumière cinéma, ultra détaillé | Décor: toits parisiens, fils électriques | Effets: animation cartoon exagérée, zoom dynamique, transition TikTok | Durée: 6 secondes | Format: 9:16 vertical TikTok | 24 fps, mouvement caméra cinématique</p>
+        <button class="copy-btn" onclick="copyText('vid-2-2')">📋 Copier</button>
+      </div>
+
+      
+      <div class="prompt-block">
+        <div class="prompt-label">Narration</div>
+        <p class="prompt-text narration" id="nar-2-2">camouflage ridicule en pigeon</p>
+        <button class="copy-btn" onclick="copyText('nar-2-2')">📋 Copier</button>
+      </div>
+
+      <div class="meta-block"><span class="meta-label">Effets</span><ul><li>animation cartoon exagérée</li><li>zoom dynamique</li><li>transition TikTok</li></ul></div>
+      <div class="meta-block"><span class="meta-label">Décor</span><ul><li>toits parisiens</li><li>fils électriques</li><li>marché au poisson</li><li>coucher de soleil néon</li><li>--</li></ul></div>
+    </div>
+    <div class="scene-card" data-ep="2" data-scene="3">
+      <div class="scene-header">
+        <span class="scene-badge">Scène 3</span>
+        <h3 class="scene-title">Scène 3 — Pioupiou découvre immédiatement la super</h3>
+        <span class="scene-time">12s → 18s</span>
+      </div>
+
+      <div class="prompt-block">
+        <div class="prompt-label">Prompt Image</div>
+        <p class="prompt-text" id="img-2-3">Pioupiou découvre immédiatement la supercherie — ÉPISODE 2 — « OPÉRATION THON » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, toits parisiens, fils électriques, lumière cinéma, ultra détaillé</p>
+        <button class="copy-btn" onclick="copyText('img-2-3')">📋 Copier</button>
+      </div>
+
+      <div class="prompt-block">
+        <div class="prompt-label">Prompt Vidéo</div>
+        <p class="prompt-text" id="vid-2-3">Pioupiou découvre immédiatement la supercherie — ÉPISODE 2 — « OPÉRATION THON » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, toits parisiens, fils électriques, lumière cinéma, ultra détaillé | Décor: toits parisiens, fils électriques | Effets: animation cartoon exagérée, zoom dynamique, transition TikTok | Durée: 6 secondes | Format: 9:16 vertical TikTok | 24 fps, mouvement caméra cinématique</p>
+        <button class="copy-btn" onclick="copyText('vid-2-3')">📋 Copier</button>
+      </div>
+
+      
+      <div class="prompt-block">
+        <div class="prompt-label">Narration</div>
+        <p class="prompt-text narration" id="nar-2-3">Pioupiou découvre immédiatement la supercherie</p>
+        <button class="copy-btn" onclick="copyText('nar-2-3')">📋 Copier</button>
+      </div>
+
+      <div class="meta-block"><span class="meta-label">Effets</span><ul><li>animation cartoon exagérée</li><li>zoom dynamique</li><li>transition TikTok</li></ul></div>
+      <div class="meta-block"><span class="meta-label">Décor</span><ul><li>toits parisiens</li><li>fils électriques</li><li>marché au poisson</li><li>coucher de soleil néon</li><li>--</li></ul></div>
+    </div>
+    <div class="scene-card" data-ep="2" data-scene="4">
+      <div class="scene-header">
+        <span class="scene-badge">Scène 4</span>
+        <h3 class="scene-title">Scène 4 — poursuite sur les toits</h3>
+        <span class="scene-time">18s → 24s</span>
+      </div>
+
+      <div class="prompt-block">
+        <div class="prompt-label">Prompt Image</div>
+        <p class="prompt-text" id="img-2-4">poursuite sur les toits — ÉPISODE 2 — « OPÉRATION THON » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, toits parisiens, fils électriques, lumière cinéma, ultra détaillé</p>
+        <button class="copy-btn" onclick="copyText('img-2-4')">📋 Copier</button>
+      </div>
+
+      <div class="prompt-block">
+        <div class="prompt-label">Prompt Vidéo</div>
+        <p class="prompt-text" id="vid-2-4">poursuite sur les toits — ÉPISODE 2 — « OPÉRATION THON » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, toits parisiens, fils électriques, lumière cinéma, ultra détaillé | Décor: toits parisiens, fils électriques | Effets: animation cartoon exagérée, zoom dynamique, transition TikTok | Durée: 6 secondes | Format: 9:16 vertical TikTok | 24 fps, mouvement caméra cinématique</p>
+        <button class="copy-btn" onclick="copyText('vid-2-4')">📋 Copier</button>
+      </div>
+
+      
+      <div class="prompt-block">
+        <div class="prompt-label">Narration</div>
+        <p class="prompt-text narration" id="nar-2-4">poursuite sur les toits</p>
+        <button class="copy-btn" onclick="copyText('nar-2-4')">📋 Copier</button>
+      </div>
+
+      <div class="meta-block"><span class="meta-label">Effets</span><ul><li>animation cartoon exagérée</li><li>zoom dynamique</li><li>transition TikTok</li></ul></div>
+      <div class="meta-block"><span class="meta-label">Décor</span><ul><li>toits parisiens</li><li>fils électriques</li><li>marché au poisson</li><li>coucher de soleil néon</li><li>--</li></ul></div>
+    </div>
+    <div class="scene-card" data-ep="2" data-scene="5">
+      <div class="scene-header">
+        <span class="scene-badge">Scène 5</span>
+        <h3 class="scene-title">Scène 5 — Saphir finit coincé dans une enseigne “P</h3>
+        <span class="scene-time">24s → 30s</span>
+      </div>
+
+      <div class="prompt-block">
+        <div class="prompt-label">Prompt Image</div>
+        <p class="prompt-text" id="img-2-5">Saphir finit coincé dans une enseigne “Poissonnerie” — ÉPISODE 2 — « OPÉRATION THON » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, toits parisiens, fils électriques, lumière cinéma, ultra détaillé</p>
+        <button class="copy-btn" onclick="copyText('img-2-5')">📋 Copier</button>
+      </div>
+
+      <div class="prompt-block">
+        <div class="prompt-label">Prompt Vidéo</div>
+        <p class="prompt-text" id="vid-2-5">Saphir finit coincé dans une enseigne “Poissonnerie” — ÉPISODE 2 — « OPÉRATION THON » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, toits parisiens, fils électriques, lumière cinéma, ultra détaillé | Décor: toits parisiens, fils électriques | Effets: animation cartoon exagérée, zoom dynamique, transition TikTok | Durée: 6 secondes | Format: 9:16 vertical TikTok | 24 fps, mouvement caméra cinématique</p>
+        <button class="copy-btn" onclick="copyText('vid-2-5')">📋 Copier</button>
+      </div>
+
+      
+      <div class="prompt-block">
+        <div class="prompt-label">Narration</div>
+        <p class="prompt-text narration" id="nar-2-5">Saphir finit coincé dans une enseigne “Poissonnerie”</p>
+        <button class="copy-btn" onclick="copyText('nar-2-5')">📋 Copier</button>
+      </div>
+
+      <div class="meta-block"><span class="meta-label">Effets</span><ul><li>animation cartoon exagérée</li><li>zoom dynamique</li><li>transition TikTok</li></ul></div>
+      <div class="meta-block"><span class="meta-label">Décor</span><ul><li>toits parisiens</li><li>fils électriques</li><li>marché au poisson</li><li>coucher de soleil néon</li><li>--</li></ul></div>
+    </div>
+    </div>
+  </section>
+  <section class="episode-section" id="ep-3">
+    <div class="episode-header">
+      <h2>ÉPISODE 3 — « LE DRONE APOCALYPTIQUE » <span class="format-badge">Résumé</span></h2>
+      <p class="episode-theme">Saphir construit un drone de guerre pour espionner Pioupiou. ### Scènes 1. construction ultra dramatique 2. activation du drone 3. intelligence artificielle complètement folle 4. le drone poursuit Saphir au lieu de Pioupiou 5. crash monumental dans une boulangerie ### Effets * HUD futuriste * alarme IA * explosions cartoon * caméra FPV ### Décors * atelier improvisé * ciel nocturne * enseignes lumineuses * pluie légère cinématique ---</p>
+      <span class="duration-info">5 scènes · 30s</span>
+    </div>
+    <div class="scenes-grid">
+      
+    <div class="scene-card" data-ep="3" data-scene="1">
+      <div class="scene-header">
+        <span class="scene-badge">Scène 1</span>
+        <h3 class="scene-title">Scène 1 — construction ultra dramatique</h3>
+        <span class="scene-time">0s → 6s</span>
+      </div>
+
+      <div class="prompt-block">
+        <div class="prompt-label">Prompt Image</div>
+        <p class="prompt-text" id="img-3-1">construction ultra dramatique — ÉPISODE 3 — « LE DRONE APOCALYPTIQUE » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, atelier improvisé, ciel nocturne, lumière cinéma, ultra détaillé</p>
+        <button class="copy-btn" onclick="copyText('img-3-1')">📋 Copier</button>
+      </div>
+
+      <div class="prompt-block">
+        <div class="prompt-label">Prompt Vidéo</div>
+        <p class="prompt-text" id="vid-3-1">construction ultra dramatique — ÉPISODE 3 — « LE DRONE APOCALYPTIQUE » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, atelier improvisé, ciel nocturne, lumière cinéma, ultra détaillé | Décor: atelier improvisé, ciel nocturne | Effets: animation cartoon exagérée, zoom dynamique, transition TikTok | Durée: 6 secondes | Format: 9:16 vertical TikTok | 24 fps, mouvement caméra cinématique</p>
+        <button class="copy-btn" onclick="copyText('vid-3-1')">📋 Copier</button>
+      </div>
+
+      
+      <div class="prompt-block">
+        <div class="prompt-label">Narration</div>
+        <p class="prompt-text narration" id="nar-3-1">construction ultra dramatique</p>
+        <button class="copy-btn" onclick="copyText('nar-3-1')">📋 Copier</button>
+      </div>
+
+      <div class="meta-block"><span class="meta-label">Effets</span><ul><li>animation cartoon exagérée</li><li>zoom dynamique</li><li>transition TikTok</li></ul></div>
+      <div class="meta-block"><span class="meta-label">Décor</span><ul><li>atelier improvisé</li><li>ciel nocturne</li><li>enseignes lumineuses</li><li>pluie légère cinématique</li><li>--</li></ul></div>
+    </div>
+    <div class="scene-card" data-ep="3" data-scene="2">
+      <div class="scene-header">
+        <span class="scene-badge">Scène 2</span>
+        <h3 class="scene-title">Scène 2 — activation du drone</h3>
+        <span class="scene-time">6s → 12s</span>
+      </div>
+
+      <div class="prompt-block">
+        <div class="prompt-label">Prompt Image</div>
+        <p class="prompt-text" id="img-3-2">activation du drone — ÉPISODE 3 — « LE DRONE APOCALYPTIQUE » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, atelier improvisé, ciel nocturne, lumière cinéma, ultra détaillé</p>
+        <button class="copy-btn" onclick="copyText('img-3-2')">📋 Copier</button>
+      </div>
+
+      <div class="prompt-block">
+        <div class="prompt-label">Prompt Vidéo</div>
+        <p class="prompt-text" id="vid-3-2">activation du drone — ÉPISODE 3 — « LE DRONE APOCALYPTIQUE » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, atelier improvisé, ciel nocturne, lumière cinéma, ultra détaillé | Décor: atelier improvisé, ciel nocturne | Effets: animation cartoon exagérée, zoom dynamique, transition TikTok | Durée: 6 secondes | Format: 9:16 vertical TikTok | 24 fps, mouvement caméra cinématique</p>
+        <button class="copy-btn" onclick="copyText('vid-3-2')">📋 Copier</button>
+      </div>
+
+      
+      <div class="prompt-block">
+        <div class="prompt-label">Narration</div>
+        <p class="prompt-text narration" id="nar-3-2">activation du drone</p>
+        <button class="copy-btn" onclick="copyText('nar-3-2')">📋 Copier</button>
+      </div>
+
+      <div class="meta-block"><span class="meta-label">Effets</span><ul><li>animation cartoon exagérée</li><li>zoom dynamique</li><li>transition TikTok</li></ul></div>
+      <div class="meta-block"><span class="meta-label">Décor</span><ul><li>atelier improvisé</li><li>ciel nocturne</li><li>enseignes lumineuses</li><li>pluie légère cinématique</li><li>--</li></ul></div>
+    </div>
+    <div class="scene-card" data-ep="3" data-scene="3">
+      <div class="scene-header">
+        <span class="scene-badge">Scène 3</span>
+        <h3 class="scene-title">Scène 3 — intelligence artificielle complètement f</h3>
+        <span class="scene-time">12s → 18s</span>
+      </div>
+
+      <div class="prompt-block">
+        <div class="prompt-label">Prompt Image</div>
+        <p class="prompt-text" id="img-3-3">intelligence artificielle complètement folle — ÉPISODE 3 — « LE DRONE APOCALYPTIQUE » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, atelier improvisé, ciel nocturne, lumière cinéma, ultra détaillé</p>
+        <button class="copy-btn" onclick="copyText('img-3-3')">📋 Copier</button>
+      </div>
+
+      <div class="prompt-block">
+        <div class="prompt-label">Prompt Vidéo</div>
+        <p class="prompt-text" id="vid-3-3">intelligence artificielle complètement folle — ÉPISODE 3 — « LE DRONE APOCALYPTIQUE » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, atelier improvisé, ciel nocturne, lumière cinéma, ultra détaillé | Décor: atelier improvisé, ciel nocturne | Effets: animation cartoon exagérée, zoom dynamique, transition TikTok | Durée: 6 secondes | Format: 9:16 vertical TikTok | 24 fps, mouvement caméra cinématique</p>
+        <button class="copy-btn" onclick="copyText('vid-3-3')">📋 Copier</button>
+      </div>
+
+      
+      <div class="prompt-block">
+        <div class="prompt-label">Narration</div>
+        <p class="prompt-text narration" id="nar-3-3">intelligence artificielle complètement folle</p>
+        <button class="copy-btn" onclick="copyText('nar-3-3')">📋 Copier</button>
+      </div>
+
+      <div class="meta-block"><span class="meta-label">Effets</span><ul><li>animation cartoon exagérée</li><li>zoom dynamique</li><li>transition TikTok</li></ul></div>
+      <div class="meta-block"><span class="meta-label">Décor</span><ul><li>atelier improvisé</li><li>ciel nocturne</li><li>enseignes lumineuses</li><li>pluie légère cinématique</li><li>--</li></ul></div>
+    </div>
+    <div class="scene-card" data-ep="3" data-scene="4">
+      <div class="scene-header">
+        <span class="scene-badge">Scène 4</span>
+        <h3 class="scene-title">Scène 4 — le drone poursuit Saphir au lieu de Piou</h3>
+        <span class="scene-time">18s → 24s</span>
+      </div>
+
+      <div class="prompt-block">
+        <div class="prompt-label">Prompt Image</div>
+        <p class="prompt-text" id="img-3-4">le drone poursuit Saphir au lieu de Pioupiou — ÉPISODE 3 — « LE DRONE APOCALYPTIQUE » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, atelier improvisé, ciel nocturne, lumière cinéma, ultra détaillé</p>
+        <button class="copy-btn" onclick="copyText('img-3-4')">📋 Copier</button>
+      </div>
+
+      <div class="prompt-block">
+        <div class="prompt-label">Prompt Vidéo</div>
+        <p class="prompt-text" id="vid-3-4">le drone poursuit Saphir au lieu de Pioupiou — ÉPISODE 3 — « LE DRONE APOCALYPTIQUE » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, atelier improvisé, ciel nocturne, lumière cinéma, ultra détaillé | Décor: atelier improvisé, ciel nocturne | Effets: animation cartoon exagérée, zoom dynamique, transition TikTok | Durée: 6 secondes | Format: 9:16 vertical TikTok | 24 fps, mouvement caméra cinématique</p>
+        <button class="copy-btn" onclick="copyText('vid-3-4')">📋 Copier</button>
+      </div>
+
+      
+      <div class="prompt-block">
+        <div class="prompt-label">Narration</div>
+        <p class="prompt-text narration" id="nar-3-4">le drone poursuit Saphir au lieu de Pioupiou</p>
+        <button class="copy-btn" onclick="copyText('nar-3-4')">📋 Copier</button>
+      </div>
+
+      <div class="meta-block"><span class="meta-label">Effets</span><ul><li>animation cartoon exagérée</li><li>zoom dynamique</li><li>transition TikTok</li></ul></div>
+      <div class="meta-block"><span class="meta-label">Décor</span><ul><li>atelier improvisé</li><li>ciel nocturne</li><li>enseignes lumineuses</li><li>pluie légère cinématique</li><li>--</li></ul></div>
+    </div>
+    <div class="scene-card" data-ep="3" data-scene="5">
+      <div class="scene-header">
+        <span class="scene-badge">Scène 5</span>
+        <h3 class="scene-title">Scène 5 — crash monumental dans une boulangerie</h3>
+        <span class="scene-time">24s → 30s</span>
+      </div>
+
+      <div class="prompt-block">
+        <div class="prompt-label">Prompt Image</div>
+        <p class="prompt-text" id="img-3-5">crash monumental dans une boulangerie — ÉPISODE 3 — « LE DRONE APOCALYPTIQUE » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, atelier improvisé, ciel nocturne, lumière cinéma, ultra détaillé</p>
+        <button class="copy-btn" onclick="copyText('img-3-5')">📋 Copier</button>
+      </div>
+
+      <div class="prompt-block">
+        <div class="prompt-label">Prompt Vidéo</div>
+        <p class="prompt-text" id="vid-3-5">crash monumental dans une boulangerie — ÉPISODE 3 — « LE DRONE APOCALYPTIQUE » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, atelier improvisé, ciel nocturne, lumière cinéma, ultra détaillé | Décor: atelier improvisé, ciel nocturne | Effets: animation cartoon exagérée, zoom dynamique, transition TikTok | Durée: 6 secondes | Format: 9:16 vertical TikTok | 24 fps, mouvement caméra cinématique</p>
+        <button class="copy-btn" onclick="copyText('vid-3-5')">📋 Copier</button>
+      </div>
+
+      
+      <div class="prompt-block">
+        <div class="prompt-label">Narration</div>
+        <p class="prompt-text narration" id="nar-3-5">crash monumental dans une boulangerie</p>
+        <button class="copy-btn" onclick="copyText('nar-3-5')">📋 Copier</button>
+      </div>
+
+      <div class="meta-block"><span class="meta-label">Effets</span><ul><li>animation cartoon exagérée</li><li>zoom dynamique</li><li>transition TikTok</li></ul></div>
+      <div class="meta-block"><span class="meta-label">Décor</span><ul><li>atelier improvisé</li><li>ciel nocturne</li><li>enseignes lumineuses</li><li>pluie légère cinématique</li><li>--</li></ul></div>
+    </div>
+    </div>
+  </section>
+  <section class="episode-section" id="ep-4">
+    <div class="episode-header">
+      <h2>ÉPISODE 4 — « LE FAUX ROI DES PIGEONS » <span class="format-badge">Résumé</span></h2>
+      <p class="episode-theme">Saphir se déguise en pigeon pour infiltrer la bande de Pioupiou. ### Scènes 1. transformation ridicule 2. défilé de pigeons suspects 3. Pioupiou organise un test humiliant 4. Saphir panique et révèle sa vraie nature 5. armée de pigeons en poursuite aérienne ### Effets * ralentis anime * zooms absurdes * bruitages cartoon * chants de pigeons orchestraux ### Décors * place urbaine * statues anciennes * fontaines * fils électriques remplis de pigeons ---</p>
+      <span class="duration-info">5 scènes · 30s</span>
+    </div>
+    <div class="scenes-grid">
+      
+    <div class="scene-card" data-ep="4" data-scene="1">
+      <div class="scene-header">
+        <span class="scene-badge">Scène 1</span>
+        <h3 class="scene-title">Scène 1 — transformation ridicule</h3>
+        <span class="scene-time">0s → 6s</span>
+      </div>
+
+      <div class="prompt-block">
+        <div class="prompt-label">Prompt Image</div>
+        <p class="prompt-text" id="img-4-1">transformation ridicule — ÉPISODE 4 — « LE FAUX ROI DES PIGEONS » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, place urbaine, statues anciennes, lumière cinéma, ultra détaillé</p>
+        <button class="copy-btn" onclick="copyText('img-4-1')">📋 Copier</button>
+      </div>
+
+      <div class="prompt-block">
+        <div class="prompt-label">Prompt Vidéo</div>
+        <p class="prompt-text" id="vid-4-1">transformation ridicule — ÉPISODE 4 — « LE FAUX ROI DES PIGEONS » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, place urbaine, statues anciennes, lumière cinéma, ultra détaillé | Décor: place urbaine, statues anciennes | Effets: animation cartoon exagérée, zoom dynamique, transition TikTok | Durée: 6 secondes | Format: 9:16 vertical TikTok | 24 fps, mouvement caméra cinématique</p>
+        <button class="copy-btn" onclick="copyText('vid-4-1')">📋 Copier</button>
+      </div>
+
+      
+      <div class="prompt-block">
+        <div class="prompt-label">Narration</div>
+        <p class="prompt-text narration" id="nar-4-1">transformation ridicule</p>
+        <button class="copy-btn" onclick="copyText('nar-4-1')">📋 Copier</button>
+      </div>
+
+      <div class="meta-block"><span class="meta-label">Effets</span><ul><li>animation cartoon exagérée</li><li>zoom dynamique</li><li>transition TikTok</li></ul></div>
+      <div class="meta-block"><span class="meta-label">Décor</span><ul><li>place urbaine</li><li>statues anciennes</li><li>fontaines</li><li>fils électriques remplis de pigeons</li><li>--</li></ul></div>
+    </div>
+    <div class="scene-card" data-ep="4" data-scene="2">
+      <div class="scene-header">
+        <span class="scene-badge">Scène 2</span>
+        <h3 class="scene-title">Scène 2 — défilé de pigeons suspects</h3>
+        <span class="scene-time">6s → 12s</span>
+      </div>
+
+      <div class="prompt-block">
+        <div class="prompt-label">Prompt Image</div>
+        <p class="prompt-text" id="img-4-2">défilé de pigeons suspects — ÉPISODE 4 — « LE FAUX ROI DES PIGEONS » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, place urbaine, statues anciennes, lumière cinéma, ultra détaillé</p>
+        <button class="copy-btn" onclick="copyText('img-4-2')">📋 Copier</button>
+      </div>
+
+      <div class="prompt-block">
+        <div class="prompt-label">Prompt Vidéo</div>
+        <p class="prompt-text" id="vid-4-2">défilé de pigeons suspects — ÉPISODE 4 — « LE FAUX ROI DES PIGEONS » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, place urbaine, statues anciennes, lumière cinéma, ultra détaillé | Décor: place urbaine, statues anciennes | Effets: animation cartoon exagérée, zoom dynamique, transition TikTok | Durée: 6 secondes | Format: 9:16 vertical TikTok | 24 fps, mouvement caméra cinématique</p>
+        <button class="copy-btn" onclick="copyText('vid-4-2')">📋 Copier</button>
+      </div>
+
+      
+      <div class="prompt-block">
+        <div class="prompt-label">Narration</div>
+        <p class="prompt-text narration" id="nar-4-2">défilé de pigeons suspects</p>
+        <button class="copy-btn" onclick="copyText('nar-4-2')">📋 Copier</button>
+      </div>
+
+      <div class="meta-block"><span class="meta-label">Effets</span><ul><li>animation cartoon exagérée</li><li>zoom dynamique</li><li>transition TikTok</li></ul></div>
+      <div class="meta-block"><span class="meta-label">Décor</span><ul><li>place urbaine</li><li>statues anciennes</li><li>fontaines</li><li>fils électriques remplis de pigeons</li><li>--</li></ul></div>
+    </div>
+    <div class="scene-card" data-ep="4" data-scene="3">
+      <div class="scene-header">
+        <span class="scene-badge">Scène 3</span>
+        <h3 class="scene-title">Scène 3 — Pioupiou organise un test humiliant</h3>
+        <span class="scene-time">12s → 18s</span>
+      </div>
+
+      <div class="prompt-block">
+        <div class="prompt-label">Prompt Image</div>
+        <p class="prompt-text" id="img-4-3">Pioupiou organise un test humiliant — ÉPISODE 4 — « LE FAUX ROI DES PIGEONS » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, place urbaine, statues anciennes, lumière cinéma, ultra détaillé</p>
+        <button class="copy-btn" onclick="copyText('img-4-3')">📋 Copier</button>
+      </div>
+
+      <div class="prompt-block">
+        <div class="prompt-label">Prompt Vidéo</div>
+        <p class="prompt-text" id="vid-4-3">Pioupiou organise un test humiliant — ÉPISODE 4 — « LE FAUX ROI DES PIGEONS » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, place urbaine, statues anciennes, lumière cinéma, ultra détaillé | Décor: place urbaine, statues anciennes | Effets: animation cartoon exagérée, zoom dynamique, transition TikTok | Durée: 6 secondes | Format: 9:16 vertical TikTok | 24 fps, mouvement caméra cinématique</p>
+        <button class="copy-btn" onclick="copyText('vid-4-3')">📋 Copier</button>
+      </div>
+
+      
+      <div class="prompt-block">
+        <div class="prompt-label">Narration</div>
+        <p class="prompt-text narration" id="nar-4-3">Pioupiou organise un test humiliant</p>
+        <button class="copy-btn" onclick="copyText('nar-4-3')">📋 Copier</button>
+      </div>
+
+      <div class="meta-block"><span class="meta-label">Effets</span><ul><li>animation cartoon exagérée</li><li>zoom dynamique</li><li>transition TikTok</li></ul></div>
+      <div class="meta-block"><span class="meta-label">Décor</span><ul><li>place urbaine</li><li>statues anciennes</li><li>fontaines</li><li>fils électriques remplis de pigeons</li><li>--</li></ul></div>
+    </div>
+    <div class="scene-card" data-ep="4" data-scene="4">
+      <div class="scene-header">
+        <span class="scene-badge">Scène 4</span>
+        <h3 class="scene-title">Scène 4 — Saphir panique et révèle sa vraie nature</h3>
+        <span class="scene-time">18s → 24s</span>
+      </div>
+
+      <div class="prompt-block">
+        <div class="prompt-label">Prompt Image</div>
+        <p class="prompt-text" id="img-4-4">Saphir panique et révèle sa vraie nature — ÉPISODE 4 — « LE FAUX ROI DES PIGEONS » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, place urbaine, statues anciennes, lumière cinéma, ultra détaillé</p>
+        <button class="copy-btn" onclick="copyText('img-4-4')">📋 Copier</button>
+      </div>
+
+      <div class="prompt-block">
+        <div class="prompt-label">Prompt Vidéo</div>
+        <p class="prompt-text" id="vid-4-4">Saphir panique et révèle sa vraie nature — ÉPISODE 4 — « LE FAUX ROI DES PIGEONS » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, place urbaine, statues anciennes, lumière cinéma, ultra détaillé | Décor: place urbaine, statues anciennes | Effets: animation cartoon exagérée, zoom dynamique, transition TikTok | Durée: 6 secondes | Format: 9:16 vertical TikTok | 24 fps, mouvement caméra cinématique</p>
+        <button class="copy-btn" onclick="copyText('vid-4-4')">📋 Copier</button>
+      </div>
+
+      
+      <div class="prompt-block">
+        <div class="prompt-label">Narration</div>
+        <p class="prompt-text narration" id="nar-4-4">Saphir panique et révèle sa vraie nature</p>
+        <button class="copy-btn" onclick="copyText('nar-4-4')">📋 Copier</button>
+      </div>
+
+      <div class="meta-block"><span class="meta-label">Effets</span><ul><li>animation cartoon exagérée</li><li>zoom dynamique</li><li>transition TikTok</li></ul></div>
+      <div class="meta-block"><span class="meta-label">Décor</span><ul><li>place urbaine</li><li>statues anciennes</li><li>fontaines</li><li>fils électriques remplis de pigeons</li><li>--</li></ul></div>
+    </div>
+    <div class="scene-card" data-ep="4" data-scene="5">
+      <div class="scene-header">
+        <span class="scene-badge">Scène 5</span>
+        <h3 class="scene-title">Scène 5 — armée de pigeons en poursuite aérienne</h3>
+        <span class="scene-time">24s → 30s</span>
+      </div>
+
+      <div class="prompt-block">
+        <div class="prompt-label">Prompt Image</div>
+        <p class="prompt-text" id="img-4-5">armée de pigeons en poursuite aérienne — ÉPISODE 4 — « LE FAUX ROI DES PIGEONS » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, place urbaine, statues anciennes, lumière cinéma, ultra détaillé</p>
+        <button class="copy-btn" onclick="copyText('img-4-5')">📋 Copier</button>
+      </div>
+
+      <div class="prompt-block">
+        <div class="prompt-label">Prompt Vidéo</div>
+        <p class="prompt-text" id="vid-4-5">armée de pigeons en poursuite aérienne — ÉPISODE 4 — « LE FAUX ROI DES PIGEONS » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, place urbaine, statues anciennes, lumière cinéma, ultra détaillé | Décor: place urbaine, statues anciennes | Effets: animation cartoon exagérée, zoom dynamique, transition TikTok | Durée: 6 secondes | Format: 9:16 vertical TikTok | 24 fps, mouvement caméra cinématique</p>
+        <button class="copy-btn" onclick="copyText('vid-4-5')">📋 Copier</button>
+      </div>
+
+      
+      <div class="prompt-block">
+        <div class="prompt-label">Narration</div>
+        <p class="prompt-text narration" id="nar-4-5">armée de pigeons en poursuite aérienne</p>
+        <button class="copy-btn" onclick="copyText('nar-4-5')">📋 Copier</button>
+      </div>
+
+      <div class="meta-block"><span class="meta-label">Effets</span><ul><li>animation cartoon exagérée</li><li>zoom dynamique</li><li>transition TikTok</li></ul></div>
+      <div class="meta-block"><span class="meta-label">Décor</span><ul><li>place urbaine</li><li>statues anciennes</li><li>fontaines</li><li>fils électriques remplis de pigeons</li><li>--</li></ul></div>
+    </div>
+    </div>
+  </section>
+  <section class="episode-section" id="ep-5">
+    <div class="episode-header">
+      <h2>ÉPISODE 5 — « LE DERNIER DUEL » <span class="format-badge">Résumé</span></h2>
+      <p class="episode-theme">Saphir prépare son ultime attaque pour reprendre le balcon. ### Scènes 1. préparation héroïque exagérée 2. duel épique au ralenti 3. bataille totalement chaotique 4. Pioupiou gagne sans effort 5. twist final : le balcon appartient en réalité à une vieille dame ### Effets * musique orchestrale * ralenti dramatique * éclairs anime * silence comique final ### Décors * orage cinématique * coucher de soleil rouge * linge suspendu volant * vieille ville lumineuse ---</p>
+      <span class="duration-info">5 scènes · 30s</span>
+    </div>
+    <div class="scenes-grid">
+      
+    <div class="scene-card" data-ep="5" data-scene="1">
+      <div class="scene-header">
+        <span class="scene-badge">Scène 1</span>
+        <h3 class="scene-title">Scène 1 — préparation héroïque exagérée</h3>
+        <span class="scene-time">0s → 6s</span>
+      </div>
+
+      <div class="prompt-block">
+        <div class="prompt-label">Prompt Image</div>
+        <p class="prompt-text" id="img-5-1">préparation héroïque exagérée — ÉPISODE 5 — « LE DERNIER DUEL » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, orage cinématique, coucher de soleil rouge, lumière cinéma, ultra détaillé</p>
+        <button class="copy-btn" onclick="copyText('img-5-1')">📋 Copier</button>
+      </div>
+
+      <div class="prompt-block">
+        <div class="prompt-label">Prompt Vidéo</div>
+        <p class="prompt-text" id="vid-5-1">préparation héroïque exagérée — ÉPISODE 5 — « LE DERNIER DUEL » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, orage cinématique, coucher de soleil rouge, lumière cinéma, ultra détaillé | Décor: orage cinématique, coucher de soleil rouge | Effets: animation cartoon exagérée, zoom dynamique, transition TikTok | Durée: 6 secondes | Format: 9:16 vertical TikTok | 24 fps, mouvement caméra cinématique</p>
+        <button class="copy-btn" onclick="copyText('vid-5-1')">📋 Copier</button>
+      </div>
+
+      
+      <div class="prompt-block">
+        <div class="prompt-label">Narration</div>
+        <p class="prompt-text narration" id="nar-5-1">préparation héroïque exagérée</p>
+        <button class="copy-btn" onclick="copyText('nar-5-1')">📋 Copier</button>
+      </div>
+
+      <div class="meta-block"><span class="meta-label">Effets</span><ul><li>animation cartoon exagérée</li><li>zoom dynamique</li><li>transition TikTok</li></ul></div>
+      <div class="meta-block"><span class="meta-label">Décor</span><ul><li>orage cinématique</li><li>coucher de soleil rouge</li><li>linge suspendu volant</li><li>vieille ville lumineuse</li><li>--</li></ul></div>
+    </div>
+    <div class="scene-card" data-ep="5" data-scene="2">
+      <div class="scene-header">
+        <span class="scene-badge">Scène 2</span>
+        <h3 class="scene-title">Scène 2 — duel épique au ralenti</h3>
+        <span class="scene-time">6s → 12s</span>
+      </div>
+
+      <div class="prompt-block">
+        <div class="prompt-label">Prompt Image</div>
+        <p class="prompt-text" id="img-5-2">duel épique au ralenti — ÉPISODE 5 — « LE DERNIER DUEL » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, orage cinématique, coucher de soleil rouge, lumière cinéma, ultra détaillé</p>
+        <button class="copy-btn" onclick="copyText('img-5-2')">📋 Copier</button>
+      </div>
+
+      <div class="prompt-block">
+        <div class="prompt-label">Prompt Vidéo</div>
+        <p class="prompt-text" id="vid-5-2">duel épique au ralenti — ÉPISODE 5 — « LE DERNIER DUEL » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, orage cinématique, coucher de soleil rouge, lumière cinéma, ultra détaillé | Décor: orage cinématique, coucher de soleil rouge | Effets: animation cartoon exagérée, zoom dynamique, transition TikTok | Durée: 6 secondes | Format: 9:16 vertical TikTok | 24 fps, mouvement caméra cinématique</p>
+        <button class="copy-btn" onclick="copyText('vid-5-2')">📋 Copier</button>
+      </div>
+
+      
+      <div class="prompt-block">
+        <div class="prompt-label">Narration</div>
+        <p class="prompt-text narration" id="nar-5-2">duel épique au ralenti</p>
+        <button class="copy-btn" onclick="copyText('nar-5-2')">📋 Copier</button>
+      </div>
+
+      <div class="meta-block"><span class="meta-label">Effets</span><ul><li>animation cartoon exagérée</li><li>zoom dynamique</li><li>transition TikTok</li></ul></div>
+      <div class="meta-block"><span class="meta-label">Décor</span><ul><li>orage cinématique</li><li>coucher de soleil rouge</li><li>linge suspendu volant</li><li>vieille ville lumineuse</li><li>--</li></ul></div>
+    </div>
+    <div class="scene-card" data-ep="5" data-scene="3">
+      <div class="scene-header">
+        <span class="scene-badge">Scène 3</span>
+        <h3 class="scene-title">Scène 3 — bataille totalement chaotique</h3>
+        <span class="scene-time">12s → 18s</span>
+      </div>
+
+      <div class="prompt-block">
+        <div class="prompt-label">Prompt Image</div>
+        <p class="prompt-text" id="img-5-3">bataille totalement chaotique — ÉPISODE 5 — « LE DERNIER DUEL » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, orage cinématique, coucher de soleil rouge, lumière cinéma, ultra détaillé</p>
+        <button class="copy-btn" onclick="copyText('img-5-3')">📋 Copier</button>
+      </div>
+
+      <div class="prompt-block">
+        <div class="prompt-label">Prompt Vidéo</div>
+        <p class="prompt-text" id="vid-5-3">bataille totalement chaotique — ÉPISODE 5 — « LE DERNIER DUEL » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, orage cinématique, coucher de soleil rouge, lumière cinéma, ultra détaillé | Décor: orage cinématique, coucher de soleil rouge | Effets: animation cartoon exagérée, zoom dynamique, transition TikTok | Durée: 6 secondes | Format: 9:16 vertical TikTok | 24 fps, mouvement caméra cinématique</p>
+        <button class="copy-btn" onclick="copyText('vid-5-3')">📋 Copier</button>
+      </div>
+
+      
+      <div class="prompt-block">
+        <div class="prompt-label">Narration</div>
+        <p class="prompt-text narration" id="nar-5-3">bataille totalement chaotique</p>
+        <button class="copy-btn" onclick="copyText('nar-5-3')">📋 Copier</button>
+      </div>
+
+      <div class="meta-block"><span class="meta-label">Effets</span><ul><li>animation cartoon exagérée</li><li>zoom dynamique</li><li>transition TikTok</li></ul></div>
+      <div class="meta-block"><span class="meta-label">Décor</span><ul><li>orage cinématique</li><li>coucher de soleil rouge</li><li>linge suspendu volant</li><li>vieille ville lumineuse</li><li>--</li></ul></div>
+    </div>
+    <div class="scene-card" data-ep="5" data-scene="4">
+      <div class="scene-header">
+        <span class="scene-badge">Scène 4</span>
+        <h3 class="scene-title">Scène 4 — Pioupiou gagne sans effort</h3>
+        <span class="scene-time">18s → 24s</span>
+      </div>
+
+      <div class="prompt-block">
+        <div class="prompt-label">Prompt Image</div>
+        <p class="prompt-text" id="img-5-4">Pioupiou gagne sans effort — ÉPISODE 5 — « LE DERNIER DUEL » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, orage cinématique, coucher de soleil rouge, lumière cinéma, ultra détaillé</p>
+        <button class="copy-btn" onclick="copyText('img-5-4')">📋 Copier</button>
+      </div>
+
+      <div class="prompt-block">
+        <div class="prompt-label">Prompt Vidéo</div>
+        <p class="prompt-text" id="vid-5-4">Pioupiou gagne sans effort — ÉPISODE 5 — « LE DERNIER DUEL » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, orage cinématique, coucher de soleil rouge, lumière cinéma, ultra détaillé | Décor: orage cinématique, coucher de soleil rouge | Effets: animation cartoon exagérée, zoom dynamique, transition TikTok | Durée: 6 secondes | Format: 9:16 vertical TikTok | 24 fps, mouvement caméra cinématique</p>
+        <button class="copy-btn" onclick="copyText('vid-5-4')">📋 Copier</button>
+      </div>
+
+      
+      <div class="prompt-block">
+        <div class="prompt-label">Narration</div>
+        <p class="prompt-text narration" id="nar-5-4">Pioupiou gagne sans effort</p>
+        <button class="copy-btn" onclick="copyText('nar-5-4')">📋 Copier</button>
+      </div>
+
+      <div class="meta-block"><span class="meta-label">Effets</span><ul><li>animation cartoon exagérée</li><li>zoom dynamique</li><li>transition TikTok</li></ul></div>
+      <div class="meta-block"><span class="meta-label">Décor</span><ul><li>orage cinématique</li><li>coucher de soleil rouge</li><li>linge suspendu volant</li><li>vieille ville lumineuse</li><li>--</li></ul></div>
+    </div>
+    <div class="scene-card" data-ep="5" data-scene="5">
+      <div class="scene-header">
+        <span class="scene-badge">Scène 5</span>
+        <h3 class="scene-title">Scène 5 — twist final : le balcon appartient en ré</h3>
+        <span class="scene-time">24s → 30s</span>
+      </div>
+
+      <div class="prompt-block">
+        <div class="prompt-label">Prompt Image</div>
+        <p class="prompt-text" id="img-5-5">twist final : le balcon appartient en réalité à une vieille dame — ÉPISODE 5 — « LE DERNIER DUEL » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, orage cinématique, coucher de soleil rouge, lumière cinéma, ultra détaillé</p>
+        <button class="copy-btn" onclick="copyText('img-5-5')">📋 Copier</button>
+      </div>
+
+      <div class="prompt-block">
+        <div class="prompt-label">Prompt Vidéo</div>
+        <p class="prompt-text" id="vid-5-5">twist final : le balcon appartient en réalité à une vieille dame — ÉPISODE 5 — « LE DERNIER DUEL » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, orage cinématique, coucher de soleil rouge, lumière cinéma, ultra détaillé | Décor: orage cinématique, coucher de soleil rouge | Effets: animation cartoon exagérée, zoom dynamique, transition TikTok | Durée: 6 secondes | Format: 9:16 vertical TikTok | 24 fps, mouvement caméra cinématique</p>
+        <button class="copy-btn" onclick="copyText('vid-5-5')">📋 Copier</button>
+      </div>
+
+      
+      <div class="prompt-block">
+        <div class="prompt-label">Narration</div>
+        <p class="prompt-text narration" id="nar-5-5">twist final : le balcon appartient en réalité à une vieille dame</p>
+        <button class="copy-btn" onclick="copyText('nar-5-5')">📋 Copier</button>
+      </div>
+
+      <div class="meta-block"><span class="meta-label">Effets</span><ul><li>animation cartoon exagérée</li><li>zoom dynamique</li><li>transition TikTok</li></ul></div>
+      <div class="meta-block"><span class="meta-label">Décor</span><ul><li>orage cinématique</li><li>coucher de soleil rouge</li><li>linge suspendu volant</li><li>vieille ville lumineuse</li><li>--</li></ul></div>
+    </div>
+    </div>
+  </section>
+</main>
+
+<div class="toast" id="toast">✅ Copié !</div>
+
+<script>
+function copyText(id) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  navigator.clipboard.writeText(el.textContent || '').then(() => {
+    const btn = el.nextElementSibling;
+    if (btn) { btn.textContent = '✅ Copié!'; btn.classList.add('copied'); setTimeout(() => { btn.textContent = '📋 Copier'; btn.classList.remove('copied'); }, 2000); }
+    const toast = document.getElementById('toast');
+    if (toast) { toast.classList.add('show'); setTimeout(() => toast.classList.remove('show'), 2000); }
+  });
+}
+
+function filterEpisode(id) {
+  document.querySelectorAll('.filter-bar button').forEach(b => b.classList.remove('active'));
+  const sections = document.querySelectorAll('.episode-section');
+  if (id === 0) {
+    sections.forEach(s => s.classList.remove('hidden'));
+    document.querySelector('.filter-bar button')?.classList.add('active');
+  } else {
+    sections.forEach(s => {
+      if (s.id === 'ep-' + id) { s.classList.remove('hidden'); }
+      else { s.classList.add('hidden'); }
+    });
+    const btns = document.querySelectorAll('.filter-bar button');
+    btns.forEach(b => { if (b.textContent?.trim() === 'Ép. ' + id) b.classList.add('active'); });
+  }
+}
+</script>
+
+</body>
+</html>

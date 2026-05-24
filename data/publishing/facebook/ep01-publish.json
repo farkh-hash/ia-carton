@@ -1,0 +1,22 @@
+{
+  "params": {
+    "episodeId": 1,
+    "title": "Test Episode",
+    "description": "Test desc",
+    "videoPath": "test.mp4",
+    "hashtags": [
+      "#test"
+    ],
+    "platform": "facebook"
+  },
+  "result": {
+    "platform": "facebook",
+    "success": true,
+    "mock": true,
+    "videoId": "mock-facebook-ep1-0b45c8e9",
+    "url": "https://facebook.com/watch?v=mock-facebook-ep1-0b45c8e9",
+    "publishedAt": "2026-05-24T23:34:08.083Z",
+    "episodeId": 1,
+    "retries": 0
+  }
+}

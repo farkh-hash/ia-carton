@@ -1,0 +1,121 @@
+{
+  "generatedAt": "2026-05-24T20:56:26.984Z",
+  "episodeId": 5,
+  "scores": [
+    {
+      "sceneId": 1,
+      "episodeId": 5,
+      "visualRichness": 96,
+      "narrativeClarity": 42,
+      "emotionalImpact": 50,
+      "technicalQuality": 75,
+      "overall": 66,
+      "grade": "A",
+      "notes": [
+        "Type de plan non spécifié dans le prompt image"
+      ]
+    },
+    {
+      "sceneId": 2,
+      "episodeId": 5,
+      "visualRichness": 96,
+      "narrativeClarity": 56,
+      "emotionalImpact": 50,
+      "technicalQuality": 75,
+      "overall": 69,
+      "grade": "A",
+      "notes": [
+        "Type de plan non spécifié dans le prompt image"
+      ]
+    },
+    {
+      "sceneId": 3,
+      "episodeId": 5,
+      "visualRichness": 96,
+      "narrativeClarity": 42,
+      "emotionalImpact": 50,
+      "technicalQuality": 75,
+      "overall": 66,
+      "grade": "A",
+      "notes": [
+        "Type de plan non spécifié dans le prompt image"
+      ]
+    },
+    {
+      "sceneId": 4,
+      "episodeId": 5,
+      "visualRichness": 96,
+      "narrativeClarity": 56,
+      "emotionalImpact": 50,
+      "technicalQuality": 75,
+      "overall": 69,
+      "grade": "A",
+      "notes": [
+        "Type de plan non spécifié dans le prompt image"
+      ]
+    },
+    {
+      "sceneId": 5,
+      "episodeId": 5,
+      "visualRichness": 96,
+      "narrativeClarity": 94,
+      "emotionalImpact": 50,
+      "technicalQuality": 75,
+      "overall": 79,
+      "grade": "A",
+      "notes": [
+        "Type de plan non spécifié dans le prompt image"
+      ]
+    }
+  ],
+  "pacing": {
+    "episodeId": 5,
+    "avgSceneDuration": 6,
+    "tensionCurve": [
+      100,
+      100,
+      100,
+      100,
+      100
+    ],
+    "pacingRhythm": "erratic",
+    "recommendation": "Peu de variation de tension — ajouter des effets aux scènes plates.",
+    "score": 55
+  },
+  "transitions": {
+    "episodeId": 5,
+    "transitions": [
+      {
+        "fromSceneId": 1,
+        "toSceneId": 2,
+        "type": "cut",
+        "duration": 0,
+        "rationale": "Coupe franche — rythme standard"
+      },
+      {
+        "fromSceneId": 2,
+        "toSceneId": 3,
+        "type": "cut",
+        "duration": 0,
+        "rationale": "Coupe franche — rythme standard"
+      },
+      {
+        "fromSceneId": 3,
+        "toSceneId": 4,
+        "type": "cut",
+        "duration": 0,
+        "rationale": "Coupe franche — rythme standard"
+      },
+      {
+        "fromSceneId": 4,
+        "toSceneId": 5,
+        "type": "fade",
+        "duration": 1,
+        "rationale": "Fondu final — clôture émotionnelle de l'épisode"
+      }
+    ]
+  },
+  "continuityIssues": [],
+  "avgScore": 70,
+  "topGrade": "A"
+}

@@ -1,0 +1,73 @@
+.container {
+  max-width: 1200px;
+}
+
+.epHeader {
+  background: var(--surface);
+  border-radius: 12px;
+  border-left: 4px solid var(--accent);
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.epTitle {
+  font-size: 1.3rem;
+  color: #fff;
+  margin-bottom: 0.5rem;
+}
+
+.theme {
+  color: var(--muted);
+  font-style: italic;
+  margin-bottom: 0.5rem;
+}
+
+.epMeta {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.badge {
+  font-size: 0.7rem;
+  background: #2a4a2a;
+  color: #7aff7a;
+  padding: 0.15rem 0.5rem;
+  border-radius: 8px;
+}
+
+.keyMoments {
+  margin-top: 1rem;
+}
+
+.keyLabel {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--primary);
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+.keyList {
+  padding-left: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+  gap: 1.5rem;
+}
+
+@media (max-width: 600px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

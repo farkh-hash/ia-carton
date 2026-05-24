@@ -1,0 +1,22 @@
+{
+  "params": {
+    "episodeId": 1,
+    "title": "Test Episode",
+    "description": "Test desc",
+    "videoPath": "test.mp4",
+    "hashtags": [
+      "#test"
+    ],
+    "platform": "tiktok"
+  },
+  "result": {
+    "platform": "tiktok",
+    "success": true,
+    "mock": true,
+    "videoId": "mock-tiktok-ep1-86dd0bec",
+    "url": "https://tiktok.com/watch?v=mock-tiktok-ep1-86dd0bec",
+    "publishedAt": "2026-05-24T23:34:08.078Z",
+    "episodeId": 1,
+    "retries": 0
+  }
+}

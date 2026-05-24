@@ -1,0 +1,105 @@
+{
+  "title": "MINI-SÉRIE : SAPHIR VS PIOUPIOU",
+  "season": "Saison 1 — “Le Territoire Impossible”",
+  "style": "Pixar + DreamWorks + Anime cartoon + humour TikTok + slapstick cinématographique",
+  "format": "5 épisodes × 30 secondes",
+  "structure": "5 scènes × 6 secondes",
+  "render": "ultra détaillé 3D, lumière cinéma, chaos comique, animation exagérée",
+  "totalEpisodes": 5,
+  "totalScenes": 25,
+  "totalDuration": "150s",
+  "characters": [
+    {
+      "name": "SAPHIR",
+      "traits": [
+        "chat roux ultra dramatique",
+        "persuadé d’être un prédateur légendaire",
+        "énergie anime excessive",
+        "échoue systématiquement",
+        "accessoires rouges guerriers"
+      ]
+    },
+    {
+      "name": "PIOUPIOU",
+      "traits": [
+        "pigeon troll génial",
+        "calme absolu",
+        "humour passif agressif",
+        "influenceur viral",
+        "lunettes pixel noires",
+        "--"
+      ]
+    }
+  ],
+  "audioStyle": {
+    "music": [
+      "trap cartoon",
+      "orchestral absurde",
+      "synthwave humoristique",
+      "sons TikTok viraux"
+    ],
+    "soundDesign": [
+      "griffes exagérées",
+      "cris cartoon",
+      "explosions slapstick",
+      "notifications smartphone",
+      "rires de pigeons",
+      "--"
+    ]
+  },
+  "technicalFormat": {
+    "video": [
+      "4K",
+      "24 FPS",
+      "format vertical 9:16 TikTok + version 16:9 YouTube"
+    ],
+    "recommendedTools": [
+      "Runway ML",
+      "Pika Labs",
+      "Luma AI Dream Machine",
+      "ComfyUI",
+      "Blender"
+    ]
+  },
+  "episodes": [
+    {
+      "id": 1,
+      "slug": "episode-01",
+      "title": "ÉPISODE 1 — « LE BALCON MAUDIT »",
+      "format": "detailed",
+      "sceneCount": 5
+    },
+    {
+      "id": 2,
+      "slug": "episode-02",
+      "title": "ÉPISODE 2 — « OPÉRATION THON »",
+      "format": "summary",
+      "theme": "Saphir tente de voler le sandwich au thon de Pioupiou. ### Moments clés 1. infiltration ninja ratée 2. camouflage ridicule en pigeon 3. Pioupiou découvre immédiatement la supercherie 4. poursuite sur les toits 5. Saphir finit coincé dans une enseigne “Poissonnerie” ### Effets dominants * parkour cartoon * musique Mission Impossible absurde * transitions TikTok ultra rapides ### Décors * toits parisiens * fils électriques * marché au poisson * coucher de soleil néon ---",
+      "sceneCount": 5
+    },
+    {
+      "id": 3,
+      "slug": "episode-03",
+      "title": "ÉPISODE 3 — « LE DRONE APOCALYPTIQUE »",
+      "format": "summary",
+      "theme": "Saphir construit un drone de guerre pour espionner Pioupiou. ### Scènes 1. construction ultra dramatique 2. activation du drone 3. intelligence artificielle complètement folle 4. le drone poursuit Saphir au lieu de Pioupiou 5. crash monumental dans une boulangerie ### Effets * HUD futuriste * alarme IA * explosions cartoon * caméra FPV ### Décors * atelier improvisé * ciel nocturne * enseignes lumineuses * pluie légère cinématique ---",
+      "sceneCount": 5
+    },
+    {
+      "id": 4,
+      "slug": "episode-04",
+      "title": "ÉPISODE 4 — « LE FAUX ROI DES PIGEONS »",
+      "format": "summary",
+      "theme": "Saphir se déguise en pigeon pour infiltrer la bande de Pioupiou. ### Scènes 1. transformation ridicule 2. défilé de pigeons suspects 3. Pioupiou organise un test humiliant 4. Saphir panique et révèle sa vraie nature 5. armée de pigeons en poursuite aérienne ### Effets * ralentis anime * zooms absurdes * bruitages cartoon * chants de pigeons orchestraux ### Décors * place urbaine * statues anciennes * fontaines * fils électriques remplis de pigeons ---",
+      "sceneCount": 5
+    },
+    {
+      "id": 5,
+      "slug": "episode-05",
+      "title": "ÉPISODE 5 — « LE DERNIER DUEL »",
+      "format": "summary",
+      "theme": "Saphir prépare son ultime attaque pour reprendre le balcon. ### Scènes 1. préparation héroïque exagérée 2. duel épique au ralenti 3. bataille totalement chaotique 4. Pioupiou gagne sans effort 5. twist final : le balcon appartient en réalité à une vieille dame ### Effets * musique orchestrale * ralenti dramatique * éclairs anime * silence comique final ### Décors * orage cinématique * coucher de soleil rouge * linge suspendu volant * vieille ville lumineuse ---",
+      "sceneCount": 5
+    }
+  ]
+}

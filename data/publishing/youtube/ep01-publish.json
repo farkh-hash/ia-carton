@@ -1,0 +1,22 @@
+{
+  "params": {
+    "episodeId": 1,
+    "title": "Test Episode",
+    "description": "Test desc",
+    "videoPath": "test.mp4",
+    "hashtags": [
+      "#test"
+    ],
+    "platform": "youtube"
+  },
+  "result": {
+    "platform": "youtube",
+    "success": true,
+    "mock": true,
+    "videoId": "mock-youtube-ep1-6f233472",
+    "url": "https://youtube.com/watch?v=mock-youtube-ep1-6f233472",
+    "publishedAt": "2026-05-24T23:34:08.087Z",
+    "episodeId": 1,
+    "retries": 0
+  }
+}

@@ -1,0 +1,715 @@
+{
+  "title": "MINI-SÉRIE : SAPHIR VS PIOUPIOU",
+  "season": "Saison 1 — “Le Territoire Impossible”",
+  "style": "Pixar + DreamWorks + Anime cartoon + humour TikTok + slapstick cinématographique",
+  "format": "5 épisodes × 30 secondes",
+  "structure": "5 scènes × 6 secondes",
+  "render": "ultra détaillé 3D, lumière cinéma, chaos comique, animation exagérée",
+  "episodes": [
+    {
+      "id": 1,
+      "slug": "episode-01",
+      "title": "ÉPISODE 1 — « LE BALCON MAUDIT »",
+      "scenes": [
+        {
+          "id": 1,
+          "title": "Scène 1 — “L’Entrée du Prédateur”",
+          "timeStart": 0,
+          "timeEnd": 6,
+          "promptImage": "Un balcon parisien ancien baigné de soleil, linge suspendu, pigeons qui volent au ralenti, Saphir surgit dramatiquement depuis une fenêtre cassée avec une cape rouge flottante, regard furieux, griffes sorties, style Pixar ultra détaillé, fourrure réaliste, profondeur de champ cinéma, chaos urbain en arrière-plan.",
+          "promptVideo": "Un balcon parisien ancien baigné de soleil, linge suspendu, pigeons qui volent au ralenti, Saphir surgit dramatiquement depuis une fenêtre cassée avec une cape rouge flottante, regard furieux, griffes sorties, style Pixar ultra détaillé, fourrure réaliste, profondeur de champ cinéma, chaos urbain en arrière-plan. | Animation: zoom rapide anime, poussière au ralenti, rugissement ridicule du chat | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok",
+          "narration": "Chaque matin… Saphir revient réclamer SON territoire.",
+          "effects": [
+            "zoom rapide anime",
+            "poussière au ralenti",
+            "rugissement ridicule du chat",
+            "musique épique disproportionnée"
+          ],
+          "decor": [
+            "vieux balcon haussmannien",
+            "antennes TV",
+            "pots cassés",
+            "ciel bleu saturé",
+            "--"
+          ]
+        },
+        {
+          "id": 2,
+          "title": "Scène 2 — “Le Roi du Troll”",
+          "timeStart": 6,
+          "timeEnd": 12,
+          "promptImage": "Pioupiou allongé sur une chaise longue avec lunettes pixel noires, popcorn géant, smartphone en selfie mode, totalement détendu pendant que Saphir crie derrière lui, style cartoon cinématique ultra détaillé.",
+          "promptVideo": "Pioupiou allongé sur une chaise longue avec lunettes pixel noires, popcorn géant, smartphone en selfie mode, totalement détendu pendant que Saphir crie derrière lui, style cartoon cinématique ultra détaillé. | Animation: notification TikTok, flash selfie, rire pigeon auto-tuné | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok",
+          "narration": "Pioupiou… influenceur du chaos et maître absolu du troll.",
+          "effects": [
+            "notification TikTok",
+            "flash selfie",
+            "rire pigeon auto-tuné",
+            "musique trap absurde"
+          ],
+          "decor": [
+            "pancarte “Pioupiou Show”",
+            "miettes partout",
+            "mini ventilateur",
+            "caméra suspendue",
+            "--"
+          ]
+        },
+        {
+          "id": 3,
+          "title": "Scène 3 — “Le Plan Secret”",
+          "timeStart": 12,
+          "timeEnd": 18,
+          "promptImage": "Saphir déploie une immense carte tactique ridicule remplie de flèches rouges et pièges absurdes, expression ultra sérieuse, pendant que Pioupiou mange du popcorn derrière lui sans qu’il le remarque.",
+          "promptVideo": "Saphir déploie une immense carte tactique ridicule remplie de flèches rouges et pièges absurdes, expression ultra sérieuse, pendant que Pioupiou mange du popcorn derrière lui sans qu’il le remarque. | Animation: musique d’espionnage, lumière dramatique, bruit de stylo tactique | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok",
+          "narration": "Cette fois… le plan est parfait.",
+          "effects": [
+            "musique d’espionnage",
+            "lumière dramatique",
+            "bruit de stylo tactique",
+            "mini explosions dessinées"
+          ],
+          "decor": [
+            "carte griffonnée",
+            "boîtes de conserve",
+            "pièges bricolés",
+            "vieux ventilateur grinçant",
+            "--"
+          ]
+        },
+        {
+          "id": 4,
+          "title": "Scène 4 — “L’Échec Cosmique”",
+          "timeStart": 18,
+          "timeEnd": 24,
+          "promptImage": "Le piège explose accidentellement sur Saphir lui-même, pluie de farine, poubelle renversée, Pioupiou filme avec son téléphone en éclatant de rire.",
+          "promptVideo": "Le piège explose accidentellement sur Saphir lui-même, pluie de farine, poubelle renversée, Pioupiou filme avec son téléphone en éclatant de rire. | Animation: explosion cartoon, ralenti dramatique, klaxon ridicule | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok",
+          "narration": "…et comme toujours… catastrophe immédiate.",
+          "effects": [
+            "explosion cartoon",
+            "ralenti dramatique",
+            "klaxon ridicule",
+            "freeze frame humoristique"
+          ],
+          "decor": [
+            "balcon détruit",
+            "plume qui vole",
+            "farine partout",
+            "voisins choqués aux fenêtres",
+            "--"
+          ]
+        },
+        {
+          "id": 5,
+          "title": "Scène 5 — “Humiliation Finale”",
+          "timeStart": 24,
+          "timeEnd": 30,
+          "promptImage": "Pioupiou poste la vidéo pendant que Saphir reste suspendu au balcon par la queue, regard traumatisé, compteur viral géant qui explose à l’écran.",
+          "promptVideo": "Pioupiou poste la vidéo pendant que Saphir reste suspendu au balcon par la queue, regard traumatisé, compteur viral géant qui explose à l’écran. | Animation: pluie de likes, musique TikTok virale, écran split social media | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok",
+          "narration": "Résultat : 12 millions de vues… pour Pioupiou.",
+          "effects": [
+            "pluie de likes",
+            "musique TikTok virale",
+            "écran split social media",
+            "rire collectif"
+          ],
+          "decor": [
+            "coucher de soleil orange",
+            "drones miniatures",
+            "pigeons spectateurs",
+            "--"
+          ]
+        }
+      ],
+      "format": "detailed"
+    },
+    {
+      "id": 2,
+      "slug": "episode-02",
+      "title": "ÉPISODE 2 — « OPÉRATION THON »",
+      "theme": "Saphir tente de voler le sandwich au thon de Pioupiou. ### Moments clés 1. infiltration ninja ratée 2. camouflage ridicule en pigeon 3. Pioupiou découvre immédiatement la supercherie 4. poursuite sur les toits 5. Saphir finit coincé dans une enseigne “Poissonnerie” ### Effets dominants * parkour cartoon * musique Mission Impossible absurde * transitions TikTok ultra rapides ### Décors * toits parisiens * fils électriques * marché au poisson * coucher de soleil néon ---",
+      "keyMoments": [
+        "infiltration ninja ratée",
+        "camouflage ridicule en pigeon",
+        "Pioupiou découvre immédiatement la supercherie",
+        "poursuite sur les toits",
+        "Saphir finit coincé dans une enseigne “Poissonnerie”"
+      ],
+      "scenes": [
+        {
+          "id": 1,
+          "title": "Scène 1 — infiltration ninja ratée",
+          "timeStart": 0,
+          "timeEnd": 6,
+          "promptImage": "infiltration ninja ratée — ÉPISODE 2 — « OPÉRATION THON » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, toits parisiens, fils électriques, lumière cinéma, ultra détaillé",
+          "promptVideo": "infiltration ninja ratée — ÉPISODE 2 — « OPÉRATION THON » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, toits parisiens, fils électriques, lumière cinéma, ultra détaillé | Animation: animation cartoon exagérée, zoom dynamique, transition TikTok | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok",
+          "narration": "infiltration ninja ratée",
+          "effects": [
+            "animation cartoon exagérée",
+            "zoom dynamique",
+            "transition TikTok"
+          ],
+          "decor": [
+            "toits parisiens",
+            "fils électriques",
+            "marché au poisson",
+            "coucher de soleil néon",
+            "--"
+          ]
+        },
+        {
+          "id": 2,
+          "title": "Scène 2 — camouflage ridicule en pigeon",
+          "timeStart": 6,
+          "timeEnd": 12,
+          "promptImage": "camouflage ridicule en pigeon — ÉPISODE 2 — « OPÉRATION THON » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, toits parisiens, fils électriques, lumière cinéma, ultra détaillé",
+          "promptVideo": "camouflage ridicule en pigeon — ÉPISODE 2 — « OPÉRATION THON » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, toits parisiens, fils électriques, lumière cinéma, ultra détaillé | Animation: animation cartoon exagérée, zoom dynamique, transition TikTok | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok",
+          "narration": "camouflage ridicule en pigeon",
+          "effects": [
+            "animation cartoon exagérée",
+            "zoom dynamique",
+            "transition TikTok"
+          ],
+          "decor": [
+            "toits parisiens",
+            "fils électriques",
+            "marché au poisson",
+            "coucher de soleil néon",
+            "--"
+          ]
+        },
+        {
+          "id": 3,
+          "title": "Scène 3 — Pioupiou découvre immédiatement la super",
+          "timeStart": 12,
+          "timeEnd": 18,
+          "promptImage": "Pioupiou découvre immédiatement la supercherie — ÉPISODE 2 — « OPÉRATION THON » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, toits parisiens, fils électriques, lumière cinéma, ultra détaillé",
+          "promptVideo": "Pioupiou découvre immédiatement la supercherie — ÉPISODE 2 — « OPÉRATION THON » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, toits parisiens, fils électriques, lumière cinéma, ultra détaillé | Animation: animation cartoon exagérée, zoom dynamique, transition TikTok | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok",
+          "narration": "Pioupiou découvre immédiatement la supercherie",
+          "effects": [
+            "animation cartoon exagérée",
+            "zoom dynamique",
+            "transition TikTok"
+          ],
+          "decor": [
+            "toits parisiens",
+            "fils électriques",
+            "marché au poisson",
+            "coucher de soleil néon",
+            "--"
+          ]
+        },
+        {
+          "id": 4,
+          "title": "Scène 4 — poursuite sur les toits",
+          "timeStart": 18,
+          "timeEnd": 24,
+          "promptImage": "poursuite sur les toits — ÉPISODE 2 — « OPÉRATION THON » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, toits parisiens, fils électriques, lumière cinéma, ultra détaillé",
+          "promptVideo": "poursuite sur les toits — ÉPISODE 2 — « OPÉRATION THON » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, toits parisiens, fils électriques, lumière cinéma, ultra détaillé | Animation: animation cartoon exagérée, zoom dynamique, transition TikTok | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok",
+          "narration": "poursuite sur les toits",
+          "effects": [
+            "animation cartoon exagérée",
+            "zoom dynamique",
+            "transition TikTok"
+          ],
+          "decor": [
+            "toits parisiens",
+            "fils électriques",
+            "marché au poisson",
+            "coucher de soleil néon",
+            "--"
+          ]
+        },
+        {
+          "id": 5,
+          "title": "Scène 5 — Saphir finit coincé dans une enseigne “P",
+          "timeStart": 24,
+          "timeEnd": 30,
+          "promptImage": "Saphir finit coincé dans une enseigne “Poissonnerie” — ÉPISODE 2 — « OPÉRATION THON » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, toits parisiens, fils électriques, lumière cinéma, ultra détaillé",
+          "promptVideo": "Saphir finit coincé dans une enseigne “Poissonnerie” — ÉPISODE 2 — « OPÉRATION THON » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, toits parisiens, fils électriques, lumière cinéma, ultra détaillé | Animation: animation cartoon exagérée, zoom dynamique, transition TikTok | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok",
+          "narration": "Saphir finit coincé dans une enseigne “Poissonnerie”",
+          "effects": [
+            "animation cartoon exagérée",
+            "zoom dynamique",
+            "transition TikTok"
+          ],
+          "decor": [
+            "toits parisiens",
+            "fils électriques",
+            "marché au poisson",
+            "coucher de soleil néon",
+            "--"
+          ]
+        }
+      ],
+      "dominantEffects": [
+        "parkour cartoon",
+        "musique Mission Impossible absurde",
+        "transitions TikTok ultra rapides"
+      ],
+      "decors": [
+        "toits parisiens",
+        "fils électriques",
+        "marché au poisson",
+        "coucher de soleil néon",
+        "--"
+      ],
+      "format": "summary"
+    },
+    {
+      "id": 3,
+      "slug": "episode-03",
+      "title": "ÉPISODE 3 — « LE DRONE APOCALYPTIQUE »",
+      "theme": "Saphir construit un drone de guerre pour espionner Pioupiou. ### Scènes 1. construction ultra dramatique 2. activation du drone 3. intelligence artificielle complètement folle 4. le drone poursuit Saphir au lieu de Pioupiou 5. crash monumental dans une boulangerie ### Effets * HUD futuriste * alarme IA * explosions cartoon * caméra FPV ### Décors * atelier improvisé * ciel nocturne * enseignes lumineuses * pluie légère cinématique ---",
+      "keyMoments": [
+        "construction ultra dramatique",
+        "activation du drone",
+        "intelligence artificielle complètement folle",
+        "le drone poursuit Saphir au lieu de Pioupiou",
+        "crash monumental dans une boulangerie"
+      ],
+      "scenes": [
+        {
+          "id": 1,
+          "title": "Scène 1 — construction ultra dramatique",
+          "timeStart": 0,
+          "timeEnd": 6,
+          "promptImage": "construction ultra dramatique — ÉPISODE 3 — « LE DRONE APOCALYPTIQUE » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, atelier improvisé, ciel nocturne, lumière cinéma, ultra détaillé",
+          "promptVideo": "construction ultra dramatique — ÉPISODE 3 — « LE DRONE APOCALYPTIQUE » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, atelier improvisé, ciel nocturne, lumière cinéma, ultra détaillé | Animation: animation cartoon exagérée, zoom dynamique, transition TikTok | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok",
+          "narration": "construction ultra dramatique",
+          "effects": [
+            "animation cartoon exagérée",
+            "zoom dynamique",
+            "transition TikTok"
+          ],
+          "decor": [
+            "atelier improvisé",
+            "ciel nocturne",
+            "enseignes lumineuses",
+            "pluie légère cinématique",
+            "--"
+          ]
+        },
+        {
+          "id": 2,
+          "title": "Scène 2 — activation du drone",
+          "timeStart": 6,
+          "timeEnd": 12,
+          "promptImage": "activation du drone — ÉPISODE 3 — « LE DRONE APOCALYPTIQUE » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, atelier improvisé, ciel nocturne, lumière cinéma, ultra détaillé",
+          "promptVideo": "activation du drone — ÉPISODE 3 — « LE DRONE APOCALYPTIQUE » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, atelier improvisé, ciel nocturne, lumière cinéma, ultra détaillé | Animation: animation cartoon exagérée, zoom dynamique, transition TikTok | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok",
+          "narration": "activation du drone",
+          "effects": [
+            "animation cartoon exagérée",
+            "zoom dynamique",
+            "transition TikTok"
+          ],
+          "decor": [
+            "atelier improvisé",
+            "ciel nocturne",
+            "enseignes lumineuses",
+            "pluie légère cinématique",
+            "--"
+          ]
+        },
+        {
+          "id": 3,
+          "title": "Scène 3 — intelligence artificielle complètement f",
+          "timeStart": 12,
+          "timeEnd": 18,
+          "promptImage": "intelligence artificielle complètement folle — ÉPISODE 3 — « LE DRONE APOCALYPTIQUE » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, atelier improvisé, ciel nocturne, lumière cinéma, ultra détaillé",
+          "promptVideo": "intelligence artificielle complètement folle — ÉPISODE 3 — « LE DRONE APOCALYPTIQUE » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, atelier improvisé, ciel nocturne, lumière cinéma, ultra détaillé | Animation: animation cartoon exagérée, zoom dynamique, transition TikTok | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok",
+          "narration": "intelligence artificielle complètement folle",
+          "effects": [
+            "animation cartoon exagérée",
+            "zoom dynamique",
+            "transition TikTok"
+          ],
+          "decor": [
+            "atelier improvisé",
+            "ciel nocturne",
+            "enseignes lumineuses",
+            "pluie légère cinématique",
+            "--"
+          ]
+        },
+        {
+          "id": 4,
+          "title": "Scène 4 — le drone poursuit Saphir au lieu de Piou",
+          "timeStart": 18,
+          "timeEnd": 24,
+          "promptImage": "le drone poursuit Saphir au lieu de Pioupiou — ÉPISODE 3 — « LE DRONE APOCALYPTIQUE » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, atelier improvisé, ciel nocturne, lumière cinéma, ultra détaillé",
+          "promptVideo": "le drone poursuit Saphir au lieu de Pioupiou — ÉPISODE 3 — « LE DRONE APOCALYPTIQUE » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, atelier improvisé, ciel nocturne, lumière cinéma, ultra détaillé | Animation: animation cartoon exagérée, zoom dynamique, transition TikTok | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok",
+          "narration": "le drone poursuit Saphir au lieu de Pioupiou",
+          "effects": [
+            "animation cartoon exagérée",
+            "zoom dynamique",
+            "transition TikTok"
+          ],
+          "decor": [
+            "atelier improvisé",
+            "ciel nocturne",
+            "enseignes lumineuses",
+            "pluie légère cinématique",
+            "--"
+          ]
+        },
+        {
+          "id": 5,
+          "title": "Scène 5 — crash monumental dans une boulangerie",
+          "timeStart": 24,
+          "timeEnd": 30,
+          "promptImage": "crash monumental dans une boulangerie — ÉPISODE 3 — « LE DRONE APOCALYPTIQUE » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, atelier improvisé, ciel nocturne, lumière cinéma, ultra détaillé",
+          "promptVideo": "crash monumental dans une boulangerie — ÉPISODE 3 — « LE DRONE APOCALYPTIQUE » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, atelier improvisé, ciel nocturne, lumière cinéma, ultra détaillé | Animation: animation cartoon exagérée, zoom dynamique, transition TikTok | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok",
+          "narration": "crash monumental dans une boulangerie",
+          "effects": [
+            "animation cartoon exagérée",
+            "zoom dynamique",
+            "transition TikTok"
+          ],
+          "decor": [
+            "atelier improvisé",
+            "ciel nocturne",
+            "enseignes lumineuses",
+            "pluie légère cinématique",
+            "--"
+          ]
+        }
+      ],
+      "dominantEffects": [
+        "HUD futuriste",
+        "alarme IA",
+        "explosions cartoon",
+        "caméra FPV"
+      ],
+      "decors": [
+        "atelier improvisé",
+        "ciel nocturne",
+        "enseignes lumineuses",
+        "pluie légère cinématique",
+        "--"
+      ],
+      "format": "summary"
+    },
+    {
+      "id": 4,
+      "slug": "episode-04",
+      "title": "ÉPISODE 4 — « LE FAUX ROI DES PIGEONS »",
+      "theme": "Saphir se déguise en pigeon pour infiltrer la bande de Pioupiou. ### Scènes 1. transformation ridicule 2. défilé de pigeons suspects 3. Pioupiou organise un test humiliant 4. Saphir panique et révèle sa vraie nature 5. armée de pigeons en poursuite aérienne ### Effets * ralentis anime * zooms absurdes * bruitages cartoon * chants de pigeons orchestraux ### Décors * place urbaine * statues anciennes * fontaines * fils électriques remplis de pigeons ---",
+      "keyMoments": [
+        "transformation ridicule",
+        "défilé de pigeons suspects",
+        "Pioupiou organise un test humiliant",
+        "Saphir panique et révèle sa vraie nature",
+        "armée de pigeons en poursuite aérienne"
+      ],
+      "scenes": [
+        {
+          "id": 1,
+          "title": "Scène 1 — transformation ridicule",
+          "timeStart": 0,
+          "timeEnd": 6,
+          "promptImage": "transformation ridicule — ÉPISODE 4 — « LE FAUX ROI DES PIGEONS » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, place urbaine, statues anciennes, lumière cinéma, ultra détaillé",
+          "promptVideo": "transformation ridicule — ÉPISODE 4 — « LE FAUX ROI DES PIGEONS » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, place urbaine, statues anciennes, lumière cinéma, ultra détaillé | Animation: animation cartoon exagérée, zoom dynamique, transition TikTok | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok",
+          "narration": "transformation ridicule",
+          "effects": [
+            "animation cartoon exagérée",
+            "zoom dynamique",
+            "transition TikTok"
+          ],
+          "decor": [
+            "place urbaine",
+            "statues anciennes",
+            "fontaines",
+            "fils électriques remplis de pigeons",
+            "--"
+          ]
+        },
+        {
+          "id": 2,
+          "title": "Scène 2 — défilé de pigeons suspects",
+          "timeStart": 6,
+          "timeEnd": 12,
+          "promptImage": "défilé de pigeons suspects — ÉPISODE 4 — « LE FAUX ROI DES PIGEONS » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, place urbaine, statues anciennes, lumière cinéma, ultra détaillé",
+          "promptVideo": "défilé de pigeons suspects — ÉPISODE 4 — « LE FAUX ROI DES PIGEONS » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, place urbaine, statues anciennes, lumière cinéma, ultra détaillé | Animation: animation cartoon exagérée, zoom dynamique, transition TikTok | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok",
+          "narration": "défilé de pigeons suspects",
+          "effects": [
+            "animation cartoon exagérée",
+            "zoom dynamique",
+            "transition TikTok"
+          ],
+          "decor": [
+            "place urbaine",
+            "statues anciennes",
+            "fontaines",
+            "fils électriques remplis de pigeons",
+            "--"
+          ]
+        },
+        {
+          "id": 3,
+          "title": "Scène 3 — Pioupiou organise un test humiliant",
+          "timeStart": 12,
+          "timeEnd": 18,
+          "promptImage": "Pioupiou organise un test humiliant — ÉPISODE 4 — « LE FAUX ROI DES PIGEONS » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, place urbaine, statues anciennes, lumière cinéma, ultra détaillé",
+          "promptVideo": "Pioupiou organise un test humiliant — ÉPISODE 4 — « LE FAUX ROI DES PIGEONS » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, place urbaine, statues anciennes, lumière cinéma, ultra détaillé | Animation: animation cartoon exagérée, zoom dynamique, transition TikTok | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok",
+          "narration": "Pioupiou organise un test humiliant",
+          "effects": [
+            "animation cartoon exagérée",
+            "zoom dynamique",
+            "transition TikTok"
+          ],
+          "decor": [
+            "place urbaine",
+            "statues anciennes",
+            "fontaines",
+            "fils électriques remplis de pigeons",
+            "--"
+          ]
+        },
+        {
+          "id": 4,
+          "title": "Scène 4 — Saphir panique et révèle sa vraie nature",
+          "timeStart": 18,
+          "timeEnd": 24,
+          "promptImage": "Saphir panique et révèle sa vraie nature — ÉPISODE 4 — « LE FAUX ROI DES PIGEONS » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, place urbaine, statues anciennes, lumière cinéma, ultra détaillé",
+          "promptVideo": "Saphir panique et révèle sa vraie nature — ÉPISODE 4 — « LE FAUX ROI DES PIGEONS » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, place urbaine, statues anciennes, lumière cinéma, ultra détaillé | Animation: animation cartoon exagérée, zoom dynamique, transition TikTok | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok",
+          "narration": "Saphir panique et révèle sa vraie nature",
+          "effects": [
+            "animation cartoon exagérée",
+            "zoom dynamique",
+            "transition TikTok"
+          ],
+          "decor": [
+            "place urbaine",
+            "statues anciennes",
+            "fontaines",
+            "fils électriques remplis de pigeons",
+            "--"
+          ]
+        },
+        {
+          "id": 5,
+          "title": "Scène 5 — armée de pigeons en poursuite aérienne",
+          "timeStart": 24,
+          "timeEnd": 30,
+          "promptImage": "armée de pigeons en poursuite aérienne — ÉPISODE 4 — « LE FAUX ROI DES PIGEONS » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, place urbaine, statues anciennes, lumière cinéma, ultra détaillé",
+          "promptVideo": "armée de pigeons en poursuite aérienne — ÉPISODE 4 — « LE FAUX ROI DES PIGEONS » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, place urbaine, statues anciennes, lumière cinéma, ultra détaillé | Animation: animation cartoon exagérée, zoom dynamique, transition TikTok | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok",
+          "narration": "armée de pigeons en poursuite aérienne",
+          "effects": [
+            "animation cartoon exagérée",
+            "zoom dynamique",
+            "transition TikTok"
+          ],
+          "decor": [
+            "place urbaine",
+            "statues anciennes",
+            "fontaines",
+            "fils électriques remplis de pigeons",
+            "--"
+          ]
+        }
+      ],
+      "dominantEffects": [
+        "ralentis anime",
+        "zooms absurdes",
+        "bruitages cartoon",
+        "chants de pigeons orchestraux"
+      ],
+      "decors": [
+        "place urbaine",
+        "statues anciennes",
+        "fontaines",
+        "fils électriques remplis de pigeons",
+        "--"
+      ],
+      "format": "summary"
+    },
+    {
+      "id": 5,
+      "slug": "episode-05",
+      "title": "ÉPISODE 5 — « LE DERNIER DUEL »",
+      "theme": "Saphir prépare son ultime attaque pour reprendre le balcon. ### Scènes 1. préparation héroïque exagérée 2. duel épique au ralenti 3. bataille totalement chaotique 4. Pioupiou gagne sans effort 5. twist final : le balcon appartient en réalité à une vieille dame ### Effets * musique orchestrale * ralenti dramatique * éclairs anime * silence comique final ### Décors * orage cinématique * coucher de soleil rouge * linge suspendu volant * vieille ville lumineuse ---",
+      "keyMoments": [
+        "préparation héroïque exagérée",
+        "duel épique au ralenti",
+        "bataille totalement chaotique",
+        "Pioupiou gagne sans effort",
+        "twist final : le balcon appartient en réalité à une vieille dame"
+      ],
+      "scenes": [
+        {
+          "id": 1,
+          "title": "Scène 1 — préparation héroïque exagérée",
+          "timeStart": 0,
+          "timeEnd": 6,
+          "promptImage": "préparation héroïque exagérée — ÉPISODE 5 — « LE DERNIER DUEL » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, orage cinématique, coucher de soleil rouge, lumière cinéma, ultra détaillé",
+          "promptVideo": "préparation héroïque exagérée — ÉPISODE 5 — « LE DERNIER DUEL » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, orage cinématique, coucher de soleil rouge, lumière cinéma, ultra détaillé | Animation: animation cartoon exagérée, zoom dynamique, transition TikTok | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok",
+          "narration": "préparation héroïque exagérée",
+          "effects": [
+            "animation cartoon exagérée",
+            "zoom dynamique",
+            "transition TikTok"
+          ],
+          "decor": [
+            "orage cinématique",
+            "coucher de soleil rouge",
+            "linge suspendu volant",
+            "vieille ville lumineuse",
+            "--"
+          ]
+        },
+        {
+          "id": 2,
+          "title": "Scène 2 — duel épique au ralenti",
+          "timeStart": 6,
+          "timeEnd": 12,
+          "promptImage": "duel épique au ralenti — ÉPISODE 5 — « LE DERNIER DUEL » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, orage cinématique, coucher de soleil rouge, lumière cinéma, ultra détaillé",
+          "promptVideo": "duel épique au ralenti — ÉPISODE 5 — « LE DERNIER DUEL » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, orage cinématique, coucher de soleil rouge, lumière cinéma, ultra détaillé | Animation: animation cartoon exagérée, zoom dynamique, transition TikTok | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok",
+          "narration": "duel épique au ralenti",
+          "effects": [
+            "animation cartoon exagérée",
+            "zoom dynamique",
+            "transition TikTok"
+          ],
+          "decor": [
+            "orage cinématique",
+            "coucher de soleil rouge",
+            "linge suspendu volant",
+            "vieille ville lumineuse",
+            "--"
+          ]
+        },
+        {
+          "id": 3,
+          "title": "Scène 3 — bataille totalement chaotique",
+          "timeStart": 12,
+          "timeEnd": 18,
+          "promptImage": "bataille totalement chaotique — ÉPISODE 5 — « LE DERNIER DUEL » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, orage cinématique, coucher de soleil rouge, lumière cinéma, ultra détaillé",
+          "promptVideo": "bataille totalement chaotique — ÉPISODE 5 — « LE DERNIER DUEL » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, orage cinématique, coucher de soleil rouge, lumière cinéma, ultra détaillé | Animation: animation cartoon exagérée, zoom dynamique, transition TikTok | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok",
+          "narration": "bataille totalement chaotique",
+          "effects": [
+            "animation cartoon exagérée",
+            "zoom dynamique",
+            "transition TikTok"
+          ],
+          "decor": [
+            "orage cinématique",
+            "coucher de soleil rouge",
+            "linge suspendu volant",
+            "vieille ville lumineuse",
+            "--"
+          ]
+        },
+        {
+          "id": 4,
+          "title": "Scène 4 — Pioupiou gagne sans effort",
+          "timeStart": 18,
+          "timeEnd": 24,
+          "promptImage": "Pioupiou gagne sans effort — ÉPISODE 5 — « LE DERNIER DUEL » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, orage cinématique, coucher de soleil rouge, lumière cinéma, ultra détaillé",
+          "promptVideo": "Pioupiou gagne sans effort — ÉPISODE 5 — « LE DERNIER DUEL » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, orage cinématique, coucher de soleil rouge, lumière cinéma, ultra détaillé | Animation: animation cartoon exagérée, zoom dynamique, transition TikTok | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok",
+          "narration": "Pioupiou gagne sans effort",
+          "effects": [
+            "animation cartoon exagérée",
+            "zoom dynamique",
+            "transition TikTok"
+          ],
+          "decor": [
+            "orage cinématique",
+            "coucher de soleil rouge",
+            "linge suspendu volant",
+            "vieille ville lumineuse",
+            "--"
+          ]
+        },
+        {
+          "id": 5,
+          "title": "Scène 5 — twist final : le balcon appartient en ré",
+          "timeStart": 24,
+          "timeEnd": 30,
+          "promptImage": "twist final : le balcon appartient en réalité à une vieille dame — ÉPISODE 5 — « LE DERNIER DUEL » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, orage cinématique, coucher de soleil rouge, lumière cinéma, ultra détaillé",
+          "promptVideo": "twist final : le balcon appartient en réalité à une vieille dame — ÉPISODE 5 — « LE DERNIER DUEL » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, orage cinématique, coucher de soleil rouge, lumière cinéma, ultra détaillé | Animation: animation cartoon exagérée, zoom dynamique, transition TikTok | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok",
+          "narration": "twist final : le balcon appartient en réalité à une vieille dame",
+          "effects": [
+            "animation cartoon exagérée",
+            "zoom dynamique",
+            "transition TikTok"
+          ],
+          "decor": [
+            "orage cinématique",
+            "coucher de soleil rouge",
+            "linge suspendu volant",
+            "vieille ville lumineuse",
+            "--"
+          ]
+        }
+      ],
+      "dominantEffects": [
+        "musique orchestrale",
+        "ralenti dramatique",
+        "éclairs anime",
+        "silence comique final"
+      ],
+      "decors": [
+        "orage cinématique",
+        "coucher de soleil rouge",
+        "linge suspendu volant",
+        "vieille ville lumineuse",
+        "--"
+      ],
+      "format": "summary"
+    }
+  ],
+  "characters": [
+    {
+      "name": "SAPHIR",
+      "traits": [
+        "chat roux ultra dramatique",
+        "persuadé d’être un prédateur légendaire",
+        "énergie anime excessive",
+        "échoue systématiquement",
+        "accessoires rouges guerriers"
+      ]
+    },
+    {
+      "name": "PIOUPIOU",
+      "traits": [
+        "pigeon troll génial",
+        "calme absolu",
+        "humour passif agressif",
+        "influenceur viral",
+        "lunettes pixel noires",
+        "--"
+      ]
+    }
+  ],
+  "audioStyle": {
+    "music": [
+      "trap cartoon",
+      "orchestral absurde",
+      "synthwave humoristique",
+      "sons TikTok viraux"
+    ],
+    "soundDesign": [
+      "griffes exagérées",
+      "cris cartoon",
+      "explosions slapstick",
+      "notifications smartphone",
+      "rires de pigeons",
+      "--"
+    ]
+  },
+  "technicalFormat": {
+    "video": [
+      "4K",
+      "24 FPS",
+      "format vertical 9:16 TikTok + version 16:9 YouTube"
+    ],
+    "recommendedTools": [
+      "Runway ML",
+      "Pika Labs",
+      "Luma AI Dream Machine",
+      "ComfyUI",
+      "Blender"
+    ]
+  }
+}

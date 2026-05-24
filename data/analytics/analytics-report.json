@@ -1,0 +1,27 @@
+{
+  "generatedAt": "2026-05-24T23:34:07.869Z",
+  "totalViews": 2031,
+  "totalLikes": 162,
+  "totalShares": 50,
+  "avgRetentionPct": 49,
+  "avgCtrPct": 3,
+  "totalSubscriberGain": 6,
+  "bestEpisode": 1,
+  "bestPlatform": "youtube",
+  "metrics": [
+    {
+      "episodeId": 1,
+      "platform": "youtube",
+      "views": 2031,
+      "likes": 162,
+      "comments": 24,
+      "shares": 50,
+      "watchTimeSeconds": 29043,
+      "avgRetentionPct": 49,
+      "ctrPct": 3,
+      "subscriberGain": 6,
+      "publishedAt": "2026-05-24T23:34:07.869Z",
+      "measuredAt": "2026-05-24T23:34:07.869Z"
+    }
+  ]
+}

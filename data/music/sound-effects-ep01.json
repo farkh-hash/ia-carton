@@ -1,0 +1,612 @@
+[
+  {
+    "id": "sfx-ep1-sc1-1",
+    "sceneId": 1,
+    "episodeId": 1,
+    "name": "Ambiance vieux balcon haussmannien",
+    "category": "ambience",
+    "timecode": "00:00:00",
+    "duration": 6,
+    "description": "Son d'ambiance de vieux balcon haussmannien",
+    "searchTerms": [
+      "vieux",
+      "balcon",
+      "haussmannien"
+    ],
+    "freeSource": "freesound.org"
+  },
+  {
+    "id": "sfx-ep1-sc1-2",
+    "sceneId": 1,
+    "episodeId": 1,
+    "name": "Ambiance antennes TV",
+    "category": "ambience",
+    "timecode": "00:00:00",
+    "duration": 6,
+    "description": "Son d'ambiance de antennes tv",
+    "searchTerms": [
+      "antennes"
+    ],
+    "freeSource": "freesound.org"
+  },
+  {
+    "id": "sfx-ep1-sc1-3",
+    "sceneId": 1,
+    "episodeId": 1,
+    "name": "Ambiance pots cassés",
+    "category": "ambience",
+    "timecode": "00:00:00",
+    "duration": 6,
+    "description": "Son d'ambiance de pots cassés",
+    "searchTerms": [
+      "pots",
+      "cassés"
+    ],
+    "freeSource": "freesound.org"
+  },
+  {
+    "id": "sfx-ep1-sc1-4",
+    "sceneId": 1,
+    "episodeId": 1,
+    "name": "Ambiance ciel bleu saturé",
+    "category": "ambience",
+    "timecode": "00:00:00",
+    "duration": 6,
+    "description": "Son d'ambiance de ciel bleu saturé",
+    "searchTerms": [
+      "ciel",
+      "bleu",
+      "saturé"
+    ],
+    "freeSource": "freesound.org"
+  },
+  {
+    "id": "sfx-ep1-sc1-5",
+    "sceneId": 1,
+    "episodeId": 1,
+    "name": "zoom rapide anime",
+    "category": "sfx",
+    "timecode": "00:01:00",
+    "duration": 1,
+    "description": "Effet sonore : zoom rapide anime",
+    "searchTerms": [
+      "zoom rapide anime",
+      "sound effect",
+      "sfx"
+    ],
+    "freeSource": "zapsplat.com"
+  },
+  {
+    "id": "sfx-ep1-sc1-6",
+    "sceneId": 1,
+    "episodeId": 1,
+    "name": "poussière au ralenti",
+    "category": "sfx",
+    "timecode": "00:01:00",
+    "duration": 1,
+    "description": "Effet sonore : poussière au ralenti",
+    "searchTerms": [
+      "poussière au ralenti",
+      "sound effect",
+      "sfx"
+    ],
+    "freeSource": "zapsplat.com"
+  },
+  {
+    "id": "sfx-ep1-sc1-7",
+    "sceneId": 1,
+    "episodeId": 1,
+    "name": "rugissement ridicule du chat",
+    "category": "sfx",
+    "timecode": "00:01:00",
+    "duration": 1,
+    "description": "Effet sonore : rugissement ridicule du chat",
+    "searchTerms": [
+      "rugissement ridicule du chat",
+      "sound effect",
+      "sfx"
+    ],
+    "freeSource": "zapsplat.com"
+  },
+  {
+    "id": "sfx-ep1-sc1-8",
+    "sceneId": 1,
+    "episodeId": 1,
+    "name": "musique épique disproportionnée",
+    "category": "sfx",
+    "timecode": "00:01:00",
+    "duration": 1,
+    "description": "Effet sonore : musique épique disproportionnée",
+    "searchTerms": [
+      "musique épique disproportionnée",
+      "sound effect",
+      "sfx"
+    ],
+    "freeSource": "zapsplat.com"
+  },
+  {
+    "id": "sfx-ep1-sc2-9",
+    "sceneId": 2,
+    "episodeId": 1,
+    "name": "Ambiance pancarte “Pioupiou Show”",
+    "category": "ambience",
+    "timecode": "00:06:00",
+    "duration": 6,
+    "description": "Son d'ambiance de pancarte “pioupiou show”",
+    "searchTerms": [
+      "pancarte",
+      "“pioupiou",
+      "show”"
+    ],
+    "freeSource": "freesound.org"
+  },
+  {
+    "id": "sfx-ep1-sc2-10",
+    "sceneId": 2,
+    "episodeId": 1,
+    "name": "Ambiance miettes partout",
+    "category": "ambience",
+    "timecode": "00:06:00",
+    "duration": 6,
+    "description": "Son d'ambiance de miettes partout",
+    "searchTerms": [
+      "miettes",
+      "partout"
+    ],
+    "freeSource": "freesound.org"
+  },
+  {
+    "id": "sfx-ep1-sc2-11",
+    "sceneId": 2,
+    "episodeId": 1,
+    "name": "Ambiance mini ventilateur",
+    "category": "ambience",
+    "timecode": "00:06:00",
+    "duration": 6,
+    "description": "Son d'ambiance de mini ventilateur",
+    "searchTerms": [
+      "mini",
+      "ventilateur"
+    ],
+    "freeSource": "freesound.org"
+  },
+  {
+    "id": "sfx-ep1-sc2-12",
+    "sceneId": 2,
+    "episodeId": 1,
+    "name": "Ambiance caméra suspendue",
+    "category": "ambience",
+    "timecode": "00:06:00",
+    "duration": 6,
+    "description": "Son d'ambiance de caméra suspendue",
+    "searchTerms": [
+      "caméra",
+      "suspendue"
+    ],
+    "freeSource": "freesound.org"
+  },
+  {
+    "id": "sfx-ep1-sc2-13",
+    "sceneId": 2,
+    "episodeId": 1,
+    "name": "notification TikTok",
+    "category": "sfx",
+    "timecode": "00:07:00",
+    "duration": 1,
+    "description": "Effet sonore : notification tiktok",
+    "searchTerms": [
+      "notification tiktok",
+      "sound effect",
+      "sfx"
+    ],
+    "freeSource": "zapsplat.com"
+  },
+  {
+    "id": "sfx-ep1-sc2-14",
+    "sceneId": 2,
+    "episodeId": 1,
+    "name": "flash selfie",
+    "category": "sfx",
+    "timecode": "00:07:00",
+    "duration": 1,
+    "description": "Effet sonore : flash selfie",
+    "searchTerms": [
+      "flash selfie",
+      "sound effect",
+      "sfx"
+    ],
+    "freeSource": "zapsplat.com"
+  },
+  {
+    "id": "sfx-ep1-sc2-15",
+    "sceneId": 2,
+    "episodeId": 1,
+    "name": "rire pigeon auto-tuné",
+    "category": "sfx",
+    "timecode": "00:07:00",
+    "duration": 1,
+    "description": "Effet sonore : rire pigeon auto-tuné",
+    "searchTerms": [
+      "rire pigeon auto-tuné",
+      "sound effect",
+      "sfx"
+    ],
+    "freeSource": "zapsplat.com"
+  },
+  {
+    "id": "sfx-ep1-sc2-16",
+    "sceneId": 2,
+    "episodeId": 1,
+    "name": "musique trap absurde",
+    "category": "sfx",
+    "timecode": "00:07:00",
+    "duration": 1,
+    "description": "Effet sonore : musique trap absurde",
+    "searchTerms": [
+      "musique trap absurde",
+      "sound effect",
+      "sfx"
+    ],
+    "freeSource": "zapsplat.com"
+  },
+  {
+    "id": "sfx-ep1-sc3-17",
+    "sceneId": 3,
+    "episodeId": 1,
+    "name": "Ambiance carte griffonnée",
+    "category": "ambience",
+    "timecode": "00:12:00",
+    "duration": 6,
+    "description": "Son d'ambiance de carte griffonnée",
+    "searchTerms": [
+      "carte",
+      "griffonnée"
+    ],
+    "freeSource": "freesound.org"
+  },
+  {
+    "id": "sfx-ep1-sc3-18",
+    "sceneId": 3,
+    "episodeId": 1,
+    "name": "Ambiance boîtes de conserve",
+    "category": "ambience",
+    "timecode": "00:12:00",
+    "duration": 6,
+    "description": "Son d'ambiance de boîtes de conserve",
+    "searchTerms": [
+      "boîtes",
+      "conserve"
+    ],
+    "freeSource": "freesound.org"
+  },
+  {
+    "id": "sfx-ep1-sc3-19",
+    "sceneId": 3,
+    "episodeId": 1,
+    "name": "Ambiance pièges bricolés",
+    "category": "ambience",
+    "timecode": "00:12:00",
+    "duration": 6,
+    "description": "Son d'ambiance de pièges bricolés",
+    "searchTerms": [
+      "pièges",
+      "bricolés"
+    ],
+    "freeSource": "freesound.org"
+  },
+  {
+    "id": "sfx-ep1-sc3-20",
+    "sceneId": 3,
+    "episodeId": 1,
+    "name": "Ambiance vieux ventilateur grinçant",
+    "category": "ambience",
+    "timecode": "00:12:00",
+    "duration": 6,
+    "description": "Son d'ambiance de vieux ventilateur grinçant",
+    "searchTerms": [
+      "vieux",
+      "ventilateur",
+      "grinçant"
+    ],
+    "freeSource": "freesound.org"
+  },
+  {
+    "id": "sfx-ep1-sc3-21",
+    "sceneId": 3,
+    "episodeId": 1,
+    "name": "musique d’espionnage",
+    "category": "sfx",
+    "timecode": "00:13:00",
+    "duration": 1,
+    "description": "Effet sonore : musique d’espionnage",
+    "searchTerms": [
+      "musique d’espionnage",
+      "sound effect",
+      "sfx"
+    ],
+    "freeSource": "zapsplat.com"
+  },
+  {
+    "id": "sfx-ep1-sc3-22",
+    "sceneId": 3,
+    "episodeId": 1,
+    "name": "lumière dramatique",
+    "category": "sfx",
+    "timecode": "00:13:00",
+    "duration": 1,
+    "description": "Effet sonore : lumière dramatique",
+    "searchTerms": [
+      "lumière dramatique",
+      "sound effect",
+      "sfx"
+    ],
+    "freeSource": "zapsplat.com"
+  },
+  {
+    "id": "sfx-ep1-sc3-23",
+    "sceneId": 3,
+    "episodeId": 1,
+    "name": "bruit de stylo tactique",
+    "category": "sfx",
+    "timecode": "00:13:00",
+    "duration": 1,
+    "description": "Effet sonore : bruit de stylo tactique",
+    "searchTerms": [
+      "bruit de stylo tactique",
+      "sound effect",
+      "sfx"
+    ],
+    "freeSource": "zapsplat.com"
+  },
+  {
+    "id": "sfx-ep1-sc3-24",
+    "sceneId": 3,
+    "episodeId": 1,
+    "name": "mini explosions dessinées",
+    "category": "impact",
+    "timecode": "00:13:00",
+    "duration": 1,
+    "description": "Effet sonore : mini explosions dessinées",
+    "searchTerms": [
+      "mini explosions dessinées",
+      "sound effect",
+      "sfx"
+    ],
+    "freeSource": "zapsplat.com"
+  },
+  {
+    "id": "sfx-ep1-sc4-25",
+    "sceneId": 4,
+    "episodeId": 1,
+    "name": "Ambiance balcon détruit",
+    "category": "ambience",
+    "timecode": "00:18:00",
+    "duration": 6,
+    "description": "Son d'ambiance de balcon détruit",
+    "searchTerms": [
+      "balcon",
+      "détruit"
+    ],
+    "freeSource": "freesound.org"
+  },
+  {
+    "id": "sfx-ep1-sc4-26",
+    "sceneId": 4,
+    "episodeId": 1,
+    "name": "Ambiance plume qui vole",
+    "category": "ambience",
+    "timecode": "00:18:00",
+    "duration": 6,
+    "description": "Son d'ambiance de plume qui vole",
+    "searchTerms": [
+      "plume",
+      "vole"
+    ],
+    "freeSource": "freesound.org"
+  },
+  {
+    "id": "sfx-ep1-sc4-27",
+    "sceneId": 4,
+    "episodeId": 1,
+    "name": "Ambiance farine partout",
+    "category": "ambience",
+    "timecode": "00:18:00",
+    "duration": 6,
+    "description": "Son d'ambiance de farine partout",
+    "searchTerms": [
+      "farine",
+      "partout"
+    ],
+    "freeSource": "freesound.org"
+  },
+  {
+    "id": "sfx-ep1-sc4-28",
+    "sceneId": 4,
+    "episodeId": 1,
+    "name": "Ambiance voisins choqués aux fenêtres",
+    "category": "ambience",
+    "timecode": "00:18:00",
+    "duration": 6,
+    "description": "Son d'ambiance de voisins choqués aux fenêtres",
+    "searchTerms": [
+      "voisins",
+      "choqués",
+      "fenêtres"
+    ],
+    "freeSource": "freesound.org"
+  },
+  {
+    "id": "sfx-ep1-sc4-29",
+    "sceneId": 4,
+    "episodeId": 1,
+    "name": "explosion cartoon",
+    "category": "impact",
+    "timecode": "00:19:00",
+    "duration": 1,
+    "description": "Effet sonore : explosion cartoon",
+    "searchTerms": [
+      "explosion cartoon",
+      "sound effect",
+      "sfx"
+    ],
+    "freeSource": "zapsplat.com"
+  },
+  {
+    "id": "sfx-ep1-sc4-30",
+    "sceneId": 4,
+    "episodeId": 1,
+    "name": "ralenti dramatique",
+    "category": "sfx",
+    "timecode": "00:19:00",
+    "duration": 1,
+    "description": "Effet sonore : ralenti dramatique",
+    "searchTerms": [
+      "ralenti dramatique",
+      "sound effect",
+      "sfx"
+    ],
+    "freeSource": "zapsplat.com"
+  },
+  {
+    "id": "sfx-ep1-sc4-31",
+    "sceneId": 4,
+    "episodeId": 1,
+    "name": "klaxon ridicule",
+    "category": "sfx",
+    "timecode": "00:19:00",
+    "duration": 1,
+    "description": "Effet sonore : klaxon ridicule",
+    "searchTerms": [
+      "klaxon ridicule",
+      "sound effect",
+      "sfx"
+    ],
+    "freeSource": "zapsplat.com"
+  },
+  {
+    "id": "sfx-ep1-sc4-32",
+    "sceneId": 4,
+    "episodeId": 1,
+    "name": "freeze frame humoristique",
+    "category": "sfx",
+    "timecode": "00:19:00",
+    "duration": 1,
+    "description": "Effet sonore : freeze frame humoristique",
+    "searchTerms": [
+      "freeze frame humoristique",
+      "sound effect",
+      "sfx"
+    ],
+    "freeSource": "zapsplat.com"
+  },
+  {
+    "id": "sfx-ep1-sc5-33",
+    "sceneId": 5,
+    "episodeId": 1,
+    "name": "Ambiance coucher de soleil orange",
+    "category": "ambience",
+    "timecode": "00:24:00",
+    "duration": 6,
+    "description": "Son d'ambiance de coucher de soleil orange",
+    "searchTerms": [
+      "coucher",
+      "soleil",
+      "orange"
+    ],
+    "freeSource": "freesound.org"
+  },
+  {
+    "id": "sfx-ep1-sc5-34",
+    "sceneId": 5,
+    "episodeId": 1,
+    "name": "Ambiance drones miniatures",
+    "category": "ambience",
+    "timecode": "00:24:00",
+    "duration": 6,
+    "description": "Son d'ambiance de drones miniatures",
+    "searchTerms": [
+      "drones",
+      "miniatures"
+    ],
+    "freeSource": "freesound.org"
+  },
+  {
+    "id": "sfx-ep1-sc5-35",
+    "sceneId": 5,
+    "episodeId": 1,
+    "name": "Ambiance pigeons spectateurs",
+    "category": "ambience",
+    "timecode": "00:24:00",
+    "duration": 6,
+    "description": "Son d'ambiance de pigeons spectateurs",
+    "searchTerms": [
+      "pigeons",
+      "spectateurs"
+    ],
+    "freeSource": "freesound.org"
+  },
+  {
+    "id": "sfx-ep1-sc5-36",
+    "sceneId": 5,
+    "episodeId": 1,
+    "name": "pluie de likes",
+    "category": "sfx",
+    "timecode": "00:25:00",
+    "duration": 1,
+    "description": "Effet sonore : pluie de likes",
+    "searchTerms": [
+      "pluie de likes",
+      "sound effect",
+      "sfx"
+    ],
+    "freeSource": "zapsplat.com"
+  },
+  {
+    "id": "sfx-ep1-sc5-37",
+    "sceneId": 5,
+    "episodeId": 1,
+    "name": "musique TikTok virale",
+    "category": "sfx",
+    "timecode": "00:25:00",
+    "duration": 1,
+    "description": "Effet sonore : musique tiktok virale",
+    "searchTerms": [
+      "musique tiktok virale",
+      "sound effect",
+      "sfx"
+    ],
+    "freeSource": "zapsplat.com"
+  },
+  {
+    "id": "sfx-ep1-sc5-38",
+    "sceneId": 5,
+    "episodeId": 1,
+    "name": "écran split social media",
+    "category": "sfx",
+    "timecode": "00:25:00",
+    "duration": 1,
+    "description": "Effet sonore : écran split social media",
+    "searchTerms": [
+      "écran split social media",
+      "sound effect",
+      "sfx"
+    ],
+    "freeSource": "zapsplat.com"
+  },
+  {
+    "id": "sfx-ep1-sc5-39",
+    "sceneId": 5,
+    "episodeId": 1,
+    "name": "rire collectif",
+    "category": "sfx",
+    "timecode": "00:25:00",
+    "duration": 1,
+    "description": "Effet sonore : rire collectif",
+    "searchTerms": [
+      "rire collectif",
+      "sound effect",
+      "sfx"
+    ],
+    "freeSource": "zapsplat.com"
+  }
+]

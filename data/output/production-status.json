@@ -1,0 +1,156 @@
+{
+  "seriesTitle": "MINI-SÉRIE : SAPHIR VS PIOUPIOU",
+  "updatedAt": "2026-05-24T18:57:20.439Z",
+  "scenes": [
+    {
+      "episodeId": 1,
+      "sceneId": 1,
+      "status": "draft",
+      "updatedAt": "2026-05-24T18:57:20.439Z"
+    },
+    {
+      "episodeId": 1,
+      "sceneId": 2,
+      "status": "draft",
+      "updatedAt": "2026-05-24T18:57:20.439Z"
+    },
+    {
+      "episodeId": 1,
+      "sceneId": 3,
+      "status": "draft",
+      "updatedAt": "2026-05-24T18:57:20.439Z"
+    },
+    {
+      "episodeId": 1,
+      "sceneId": 4,
+      "status": "draft",
+      "updatedAt": "2026-05-24T18:57:20.439Z"
+    },
+    {
+      "episodeId": 1,
+      "sceneId": 5,
+      "status": "draft",
+      "updatedAt": "2026-05-24T18:57:20.439Z"
+    },
+    {
+      "episodeId": 2,
+      "sceneId": 1,
+      "status": "draft",
+      "updatedAt": "2026-05-24T18:57:20.439Z"
+    },
+    {
+      "episodeId": 2,
+      "sceneId": 2,
+      "status": "draft",
+      "updatedAt": "2026-05-24T18:57:20.439Z"
+    },
+    {
+      "episodeId": 2,
+      "sceneId": 3,
+      "status": "draft",
+      "updatedAt": "2026-05-24T18:57:20.439Z"
+    },
+    {
+      "episodeId": 2,
+      "sceneId": 4,
+      "status": "draft",
+      "updatedAt": "2026-05-24T18:57:20.439Z"
+    },
+    {
+      "episodeId": 2,
+      "sceneId": 5,
+      "status": "draft",
+      "updatedAt": "2026-05-24T18:57:20.439Z"
+    },
+    {
+      "episodeId": 3,
+      "sceneId": 1,
+      "status": "draft",
+      "updatedAt": "2026-05-24T18:57:20.439Z"
+    },
+    {
+      "episodeId": 3,
+      "sceneId": 2,
+      "status": "draft",
+      "updatedAt": "2026-05-24T18:57:20.439Z"
+    },
+    {
+      "episodeId": 3,
+      "sceneId": 3,
+      "status": "draft",
+      "updatedAt": "2026-05-24T18:57:20.439Z"
+    },
+    {
+      "episodeId": 3,
+      "sceneId": 4,
+      "status": "draft",
+      "updatedAt": "2026-05-24T18:57:20.439Z"
+    },
+    {
+      "episodeId": 3,
+      "sceneId": 5,
+      "status": "draft",
+      "updatedAt": "2026-05-24T18:57:20.439Z"
+    },
+    {
+      "episodeId": 4,
+      "sceneId": 1,
+      "status": "draft",
+      "updatedAt": "2026-05-24T18:57:20.439Z"
+    },
+    {
+      "episodeId": 4,
+      "sceneId": 2,
+      "status": "draft",
+      "updatedAt": "2026-05-24T18:57:20.439Z"
+    },
+    {
+      "episodeId": 4,
+      "sceneId": 3,
+      "status": "draft",
+      "updatedAt": "2026-05-24T18:57:20.439Z"
+    },
+    {
+      "episodeId": 4,
+      "sceneId": 4,
+      "status": "draft",
+      "updatedAt": "2026-05-24T18:57:20.439Z"
+    },
+    {
+      "episodeId": 4,
+      "sceneId": 5,
+      "status": "draft",
+      "updatedAt": "2026-05-24T18:57:20.439Z"
+    },
+    {
+      "episodeId": 5,
+      "sceneId": 1,
+      "status": "draft",
+      "updatedAt": "2026-05-24T18:57:20.439Z"
+    },
+    {
+      "episodeId": 5,
+      "sceneId": 2,
+      "status": "draft",
+      "updatedAt": "2026-05-24T18:57:20.439Z"
+    },
+    {
+      "episodeId": 5,
+      "sceneId": 3,
+      "status": "draft",
+      "updatedAt": "2026-05-24T18:57:20.439Z"
+    },
+    {
+      "episodeId": 5,
+      "sceneId": 4,
+      "status": "draft",
+      "updatedAt": "2026-05-24T18:57:20.439Z"
+    },
+    {
+      "episodeId": 5,
+      "sceneId": 5,
+      "status": "draft",
+      "updatedAt": "2026-05-24T18:57:20.439Z"
+    }
+  ]
+}

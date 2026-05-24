@@ -1,0 +1,134 @@
+{
+  "id": 3,
+  "slug": "episode-03",
+  "title": "ÉPISODE 3 — « LE DRONE APOCALYPTIQUE »",
+  "theme": "Saphir construit un drone de guerre pour espionner Pioupiou. ### Scènes 1. construction ultra dramatique 2. activation du drone 3. intelligence artificielle complètement folle 4. le drone poursuit Saphir au lieu de Pioupiou 5. crash monumental dans une boulangerie ### Effets * HUD futuriste * alarme IA * explosions cartoon * caméra FPV ### Décors * atelier improvisé * ciel nocturne * enseignes lumineuses * pluie légère cinématique ---",
+  "keyMoments": [
+    "construction ultra dramatique",
+    "activation du drone",
+    "intelligence artificielle complètement folle",
+    "le drone poursuit Saphir au lieu de Pioupiou",
+    "crash monumental dans une boulangerie"
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "title": "Scène 1 — construction ultra dramatique",
+      "timeStart": 0,
+      "timeEnd": 6,
+      "promptImage": "construction ultra dramatique — ÉPISODE 3 — « LE DRONE APOCALYPTIQUE » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, atelier improvisé, ciel nocturne, lumière cinéma, ultra détaillé",
+      "promptVideo": "construction ultra dramatique — ÉPISODE 3 — « LE DRONE APOCALYPTIQUE » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, atelier improvisé, ciel nocturne, lumière cinéma, ultra détaillé | Animation: animation cartoon exagérée, zoom dynamique, transition TikTok | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok",
+      "narration": "construction ultra dramatique",
+      "effects": [
+        "animation cartoon exagérée",
+        "zoom dynamique",
+        "transition TikTok"
+      ],
+      "decor": [
+        "atelier improvisé",
+        "ciel nocturne",
+        "enseignes lumineuses",
+        "pluie légère cinématique",
+        "--"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Scène 2 — activation du drone",
+      "timeStart": 6,
+      "timeEnd": 12,
+      "promptImage": "activation du drone — ÉPISODE 3 — « LE DRONE APOCALYPTIQUE » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, atelier improvisé, ciel nocturne, lumière cinéma, ultra détaillé",
+      "promptVideo": "activation du drone — ÉPISODE 3 — « LE DRONE APOCALYPTIQUE » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, atelier improvisé, ciel nocturne, lumière cinéma, ultra détaillé | Animation: animation cartoon exagérée, zoom dynamique, transition TikTok | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok",
+      "narration": "activation du drone",
+      "effects": [
+        "animation cartoon exagérée",
+        "zoom dynamique",
+        "transition TikTok"
+      ],
+      "decor": [
+        "atelier improvisé",
+        "ciel nocturne",
+        "enseignes lumineuses",
+        "pluie légère cinématique",
+        "--"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Scène 3 — intelligence artificielle complètement f",
+      "timeStart": 12,
+      "timeEnd": 18,
+      "promptImage": "intelligence artificielle complètement folle — ÉPISODE 3 — « LE DRONE APOCALYPTIQUE » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, atelier improvisé, ciel nocturne, lumière cinéma, ultra détaillé",
+      "promptVideo": "intelligence artificielle complètement folle — ÉPISODE 3 — « LE DRONE APOCALYPTIQUE » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, atelier improvisé, ciel nocturne, lumière cinéma, ultra détaillé | Animation: animation cartoon exagérée, zoom dynamique, transition TikTok | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok",
+      "narration": "intelligence artificielle complètement folle",
+      "effects": [
+        "animation cartoon exagérée",
+        "zoom dynamique",
+        "transition TikTok"
+      ],
+      "decor": [
+        "atelier improvisé",
+        "ciel nocturne",
+        "enseignes lumineuses",
+        "pluie légère cinématique",
+        "--"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Scène 4 — le drone poursuit Saphir au lieu de Piou",
+      "timeStart": 18,
+      "timeEnd": 24,
+      "promptImage": "le drone poursuit Saphir au lieu de Pioupiou — ÉPISODE 3 — « LE DRONE APOCALYPTIQUE » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, atelier improvisé, ciel nocturne, lumière cinéma, ultra détaillé",
+      "promptVideo": "le drone poursuit Saphir au lieu de Pioupiou — ÉPISODE 3 — « LE DRONE APOCALYPTIQUE » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, atelier improvisé, ciel nocturne, lumière cinéma, ultra détaillé | Animation: animation cartoon exagérée, zoom dynamique, transition TikTok | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok",
+      "narration": "le drone poursuit Saphir au lieu de Pioupiou",
+      "effects": [
+        "animation cartoon exagérée",
+        "zoom dynamique",
+        "transition TikTok"
+      ],
+      "decor": [
+        "atelier improvisé",
+        "ciel nocturne",
+        "enseignes lumineuses",
+        "pluie légère cinématique",
+        "--"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Scène 5 — crash monumental dans une boulangerie",
+      "timeStart": 24,
+      "timeEnd": 30,
+      "promptImage": "crash monumental dans une boulangerie — ÉPISODE 3 — « LE DRONE APOCALYPTIQUE » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, atelier improvisé, ciel nocturne, lumière cinéma, ultra détaillé",
+      "promptVideo": "crash monumental dans une boulangerie — ÉPISODE 3 — « LE DRONE APOCALYPTIQUE » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, atelier improvisé, ciel nocturne, lumière cinéma, ultra détaillé | Animation: animation cartoon exagérée, zoom dynamique, transition TikTok | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok",
+      "narration": "crash monumental dans une boulangerie",
+      "effects": [
+        "animation cartoon exagérée",
+        "zoom dynamique",
+        "transition TikTok"
+      ],
+      "decor": [
+        "atelier improvisé",
+        "ciel nocturne",
+        "enseignes lumineuses",
+        "pluie légère cinématique",
+        "--"
+      ]
+    }
+  ],
+  "dominantEffects": [
+    "HUD futuriste",
+    "alarme IA",
+    "explosions cartoon",
+    "caméra FPV"
+  ],
+  "decors": [
+    "atelier improvisé",
+    "ciel nocturne",
+    "enseignes lumineuses",
+    "pluie légère cinématique",
+    "--"
+  ],
+  "format": "summary"
+}

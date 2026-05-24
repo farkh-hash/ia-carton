@@ -1,0 +1,43 @@
+# Rapport de validation — MINI-SÉRIE : SAPHIR VS PIOUPIOU
+Généré le : 24/05/2026 20:57:15
+
+## Résumé
+- Scènes totales    : 25
+- Scènes valides    : 25 ✅
+- Scènes invalides  : 0 ❌
+- Score moyen       : 100/100
+
+## ÉPISODE 1 — « LE BALCON MAUDIT » — Score moyen : 100/100
+  ✅ Scène undefined — Score : 100/100
+  ✅ Scène undefined — Score : 100/100
+  ✅ Scène undefined — Score : 100/100
+  ✅ Scène undefined — Score : 100/100
+  ✅ Scène undefined — Score : 100/100
+
+## ÉPISODE 2 — « OPÉRATION THON » — Score moyen : 100/100
+  ✅ Scène undefined — Score : 100/100
+  ✅ Scène undefined — Score : 100/100
+  ✅ Scène undefined — Score : 100/100
+  ✅ Scène undefined — Score : 100/100
+  ✅ Scène undefined — Score : 100/100
+
+## ÉPISODE 3 — « LE DRONE APOCALYPTIQUE » — Score moyen : 100/100
+  ✅ Scène undefined — Score : 100/100
+  ✅ Scène undefined — Score : 100/100
+  ✅ Scène undefined — Score : 100/100
+  ✅ Scène undefined — Score : 100/100
+  ✅ Scène undefined — Score : 100/100
+
+## ÉPISODE 4 — « LE FAUX ROI DES PIGEONS » — Score moyen : 100/100
+  ✅ Scène undefined — Score : 100/100
+  ✅ Scène undefined — Score : 100/100
+  ✅ Scène undefined — Score : 100/100
+  ✅ Scène undefined — Score : 100/100
+  ✅ Scène undefined — Score : 100/100
+
+## ÉPISODE 5 — « LE DERNIER DUEL » — Score moyen : 100/100
+  ✅ Scène undefined — Score : 100/100
+  ✅ Scène undefined — Score : 100/100
+  ✅ Scène undefined — Score : 100/100
+  ✅ Scène undefined — Score : 100/100
+  ✅ Scène undefined — Score : 100/100

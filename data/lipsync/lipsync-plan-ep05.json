@@ -1,0 +1,173 @@
+{
+  "episodeId": 5,
+  "generatedAt": "2026-05-24T20:56:28.351Z",
+  "tool": "sadtalker",
+  "assets": [
+    {
+      "id": "lipsync-ep5-sc1-saphir",
+      "sceneId": 1,
+      "episodeId": 5,
+      "characterId": "saphir",
+      "audioPath": "data/assets/audio/ep05-sc01-saphir.wav",
+      "imagePath": "data/assets/images/ep05-sc01-saphir-portrait.png",
+      "outputPath": "data/lipsync/ep05-sc01-saphir-lipsync.mp4",
+      "tool": "sadtalker",
+      "status": "missing_audio",
+      "qualityHint": "poor",
+      "notes": [
+        "Audio requis : data/assets/audio/ep05-sc01-saphir.wav",
+        "Meilleur pour personnages expressifs"
+      ]
+    },
+    {
+      "id": "lipsync-ep5-sc1-pioupiou",
+      "sceneId": 1,
+      "episodeId": 5,
+      "characterId": "pioupiou",
+      "audioPath": "data/assets/audio/ep05-sc01-pioupiou.wav",
+      "imagePath": "data/assets/images/ep05-sc01-pioupiou-portrait.png",
+      "outputPath": "data/lipsync/ep05-sc01-pioupiou-lipsync.mp4",
+      "tool": "sadtalker",
+      "status": "missing_audio",
+      "qualityHint": "poor",
+      "notes": [
+        "Audio requis : data/assets/audio/ep05-sc01-pioupiou.wav",
+        "Meilleur pour personnages expressifs"
+      ]
+    },
+    {
+      "id": "lipsync-ep5-sc2-saphir",
+      "sceneId": 2,
+      "episodeId": 5,
+      "characterId": "saphir",
+      "audioPath": "data/assets/audio/ep05-sc02-saphir.wav",
+      "imagePath": "data/assets/images/ep05-sc02-saphir-portrait.png",
+      "outputPath": "data/lipsync/ep05-sc02-saphir-lipsync.mp4",
+      "tool": "sadtalker",
+      "status": "missing_audio",
+      "qualityHint": "poor",
+      "notes": [
+        "Audio requis : data/assets/audio/ep05-sc02-saphir.wav",
+        "Meilleur pour personnages expressifs"
+      ]
+    },
+    {
+      "id": "lipsync-ep5-sc2-pioupiou",
+      "sceneId": 2,
+      "episodeId": 5,
+      "characterId": "pioupiou",
+      "audioPath": "data/assets/audio/ep05-sc02-pioupiou.wav",
+      "imagePath": "data/assets/images/ep05-sc02-pioupiou-portrait.png",
+      "outputPath": "data/lipsync/ep05-sc02-pioupiou-lipsync.mp4",
+      "tool": "sadtalker",
+      "status": "missing_audio",
+      "qualityHint": "poor",
+      "notes": [
+        "Audio requis : data/assets/audio/ep05-sc02-pioupiou.wav",
+        "Meilleur pour personnages expressifs"
+      ]
+    },
+    {
+      "id": "lipsync-ep5-sc3-saphir",
+      "sceneId": 3,
+      "episodeId": 5,
+      "characterId": "saphir",
+      "audioPath": "data/assets/audio/ep05-sc03-saphir.wav",
+      "imagePath": "data/assets/images/ep05-sc03-saphir-portrait.png",
+      "outputPath": "data/lipsync/ep05-sc03-saphir-lipsync.mp4",
+      "tool": "sadtalker",
+      "status": "missing_audio",
+      "qualityHint": "poor",
+      "notes": [
+        "Audio requis : data/assets/audio/ep05-sc03-saphir.wav",
+        "Meilleur pour personnages expressifs"
+      ]
+    },
+    {
+      "id": "lipsync-ep5-sc3-pioupiou",
+      "sceneId": 3,
+      "episodeId": 5,
+      "characterId": "pioupiou",
+      "audioPath": "data/assets/audio/ep05-sc03-pioupiou.wav",
+      "imagePath": "data/assets/images/ep05-sc03-pioupiou-portrait.png",
+      "outputPath": "data/lipsync/ep05-sc03-pioupiou-lipsync.mp4",
+      "tool": "sadtalker",
+      "status": "missing_audio",
+      "qualityHint": "poor",
+      "notes": [
+        "Audio requis : data/assets/audio/ep05-sc03-pioupiou.wav",
+        "Meilleur pour personnages expressifs"
+      ]
+    },
+    {
+      "id": "lipsync-ep5-sc4-saphir",
+      "sceneId": 4,
+      "episodeId": 5,
+      "characterId": "saphir",
+      "audioPath": "data/assets/audio/ep05-sc04-saphir.wav",
+      "imagePath": "data/assets/images/ep05-sc04-saphir-portrait.png",
+      "outputPath": "data/lipsync/ep05-sc04-saphir-lipsync.mp4",
+      "tool": "sadtalker",
+      "status": "missing_audio",
+      "qualityHint": "poor",
+      "notes": [
+        "Audio requis : data/assets/audio/ep05-sc04-saphir.wav",
+        "Meilleur pour personnages expressifs"
+      ]
+    },
+    {
+      "id": "lipsync-ep5-sc4-pioupiou",
+      "sceneId": 4,
+      "episodeId": 5,
+      "characterId": "pioupiou",
+      "audioPath": "data/assets/audio/ep05-sc04-pioupiou.wav",
+      "imagePath": "data/assets/images/ep05-sc04-pioupiou-portrait.png",
+      "outputPath": "data/lipsync/ep05-sc04-pioupiou-lipsync.mp4",
+      "tool": "sadtalker",
+      "status": "missing_audio",
+      "qualityHint": "poor",
+      "notes": [
+        "Audio requis : data/assets/audio/ep05-sc04-pioupiou.wav",
+        "Meilleur pour personnages expressifs"
+      ]
+    },
+    {
+      "id": "lipsync-ep5-sc5-saphir",
+      "sceneId": 5,
+      "episodeId": 5,
+      "characterId": "saphir",
+      "audioPath": "data/assets/audio/ep05-sc05-saphir.wav",
+      "imagePath": "data/assets/images/ep05-sc05-saphir-portrait.png",
+      "outputPath": "data/lipsync/ep05-sc05-saphir-lipsync.mp4",
+      "tool": "sadtalker",
+      "status": "missing_audio",
+      "qualityHint": "poor",
+      "notes": [
+        "Audio requis : data/assets/audio/ep05-sc05-saphir.wav",
+        "Meilleur pour personnages expressifs"
+      ]
+    },
+    {
+      "id": "lipsync-ep5-sc5-pioupiou",
+      "sceneId": 5,
+      "episodeId": 5,
+      "characterId": "pioupiou",
+      "audioPath": "data/assets/audio/ep05-sc05-pioupiou.wav",
+      "imagePath": "data/assets/images/ep05-sc05-pioupiou-portrait.png",
+      "outputPath": "data/lipsync/ep05-sc05-pioupiou-lipsync.mp4",
+      "tool": "sadtalker",
+      "status": "missing_audio",
+      "qualityHint": "poor",
+      "notes": [
+        "Audio requis : data/assets/audio/ep05-sc05-pioupiou.wav",
+        "Meilleur pour personnages expressifs"
+      ]
+    }
+  ],
+  "totalAssets": 10,
+  "readyCount": 0,
+  "pendingCount": 0,
+  "missingCount": 10,
+  "estimatedProcessingMinutes": 0,
+  "cliCommand": "python inference.py --driven_audio <audio> --source_image <image> --result_dir data/lipsync/ --enhancer gfpgan"
+}

@@ -1,0 +1,541 @@
+{
+  "generatedAt": "2026-05-24T20:56:30.010Z",
+  "episodeId": 3,
+  "agentResults": [
+    {
+      "agentId": "director",
+      "agentName": "Director Agent",
+      "episodeId": 3,
+      "suggestions": [
+        {
+          "field": "episode.shots",
+          "improved": "Varier les plans : gros plan → plan large → plongée → plan moyen",
+          "reason": "Manque de diversité. Un épisode dynamique alterne types de plans.",
+          "confidence": 0.85,
+          "impact": "high"
+        },
+        {
+          "field": "episode.arc",
+          "improved": "Structurer l'arc : intensité croissante de la scène 1 vers la dernière",
+          "reason": "La courbe dramatique ne monte pas — impact final réduit.",
+          "confidence": 0.7,
+          "impact": "medium"
+        }
+      ],
+      "overallScore": 50,
+      "summary": "EP3 — 2 suggestion(s) de réalisation",
+      "processedAt": "2026-05-24T20:56:30.010Z"
+    },
+    {
+      "agentId": "director",
+      "agentName": "Director Agent",
+      "episodeId": 3,
+      "sceneId": 1,
+      "suggestions": [],
+      "overallScore": 85,
+      "summary": "SC1 — 0 suggestion(s) de mise en scène",
+      "processedAt": "2026-05-24T20:56:30.010Z"
+    },
+    {
+      "agentId": "director",
+      "agentName": "Director Agent",
+      "episodeId": 3,
+      "sceneId": 2,
+      "suggestions": [],
+      "overallScore": 85,
+      "summary": "SC2 — 0 suggestion(s) de mise en scène",
+      "processedAt": "2026-05-24T20:56:30.010Z"
+    },
+    {
+      "agentId": "director",
+      "agentName": "Director Agent",
+      "episodeId": 3,
+      "sceneId": 3,
+      "suggestions": [],
+      "overallScore": 85,
+      "summary": "SC3 — 0 suggestion(s) de mise en scène",
+      "processedAt": "2026-05-24T20:56:30.010Z"
+    },
+    {
+      "agentId": "director",
+      "agentName": "Director Agent",
+      "episodeId": 3,
+      "sceneId": 4,
+      "suggestions": [],
+      "overallScore": 85,
+      "summary": "SC4 — 0 suggestion(s) de mise en scène",
+      "processedAt": "2026-05-24T20:56:30.010Z"
+    },
+    {
+      "agentId": "director",
+      "agentName": "Director Agent",
+      "episodeId": 3,
+      "sceneId": 5,
+      "suggestions": [],
+      "overallScore": 85,
+      "summary": "SC5 — 0 suggestion(s) de mise en scène",
+      "processedAt": "2026-05-24T20:56:30.010Z"
+    },
+    {
+      "agentId": "script-doctor",
+      "agentName": "Script Doctor Agent",
+      "episodeId": 3,
+      "suggestions": [
+        {
+          "field": "episode.narration",
+          "improved": "Injecter des marqueurs émotionnels dans au moins 3 scènes sur 5",
+          "reason": "Zéro mot émotionnel dans tout l'épisode — récit plat et peu engageant.",
+          "confidence": 0.9,
+          "impact": "high"
+        },
+        {
+          "field": "episode.narrationDensity",
+          "improved": "Viser 10-15 mots par narration de scène (6s = ~10 mots à débit normal)",
+          "reason": "Densité narrative faible (moy. 4.6 mots/scène).",
+          "confidence": 0.85,
+          "impact": "medium"
+        }
+      ],
+      "overallScore": 55,
+      "summary": "EP3 — 2 amélioration(s) de scénario",
+      "processedAt": "2026-05-24T20:56:30.010Z"
+    },
+    {
+      "agentId": "script-doctor",
+      "agentName": "Script Doctor Agent",
+      "episodeId": 3,
+      "sceneId": 1,
+      "suggestions": [
+        {
+          "field": "narration",
+          "original": "construction ultra dramatique",
+          "improved": "[construction ultra dramatique] construction ultra dramatique — développer l'action et l'émotion du personnage.",
+          "reason": "Narration trop courte (3 mots). Une voix-off efficace fait ≥ 10 mots pour 6 secondes.",
+          "confidence": 0.9,
+          "impact": "high"
+        },
+        {
+          "field": "narration",
+          "original": "construction ultra dramatique",
+          "improved": "construction ultra dramatique (injecter un mot émotionnel : furieux, joyeux, triste)",
+          "reason": "Scène avec effets mais narration neutre. Aligner l'émotion narrative aux visuels.",
+          "confidence": 0.75,
+          "impact": "medium"
+        }
+      ],
+      "overallScore": 62,
+      "summary": "SC1 — 2 amélioration(s) narrative(s)",
+      "processedAt": "2026-05-24T20:56:30.010Z"
+    },
+    {
+      "agentId": "script-doctor",
+      "agentName": "Script Doctor Agent",
+      "episodeId": 3,
+      "sceneId": 2,
+      "suggestions": [
+        {
+          "field": "narration",
+          "original": "activation du drone",
+          "improved": "[activation du drone] activation du drone — développer l'action et l'émotion du personnage.",
+          "reason": "Narration trop courte (3 mots). Une voix-off efficace fait ≥ 10 mots pour 6 secondes.",
+          "confidence": 0.9,
+          "impact": "high"
+        },
+        {
+          "field": "narration",
+          "original": "activation du drone",
+          "improved": "activation du drone (injecter un mot émotionnel : furieux, joyeux, triste)",
+          "reason": "Scène avec effets mais narration neutre. Aligner l'émotion narrative aux visuels.",
+          "confidence": 0.75,
+          "impact": "medium"
+        }
+      ],
+      "overallScore": 62,
+      "summary": "SC2 — 2 amélioration(s) narrative(s)",
+      "processedAt": "2026-05-24T20:56:30.010Z"
+    },
+    {
+      "agentId": "script-doctor",
+      "agentName": "Script Doctor Agent",
+      "episodeId": 3,
+      "sceneId": 3,
+      "suggestions": [
+        {
+          "field": "narration",
+          "original": "intelligence artificielle complètement folle",
+          "improved": "[intelligence artificielle complètement f] intelligence artificielle complètement folle — développer l'action et l'émotion du personnage.",
+          "reason": "Narration trop courte (4 mots). Une voix-off efficace fait ≥ 10 mots pour 6 secondes.",
+          "confidence": 0.9,
+          "impact": "high"
+        },
+        {
+          "field": "narration",
+          "original": "intelligence artificielle complètement folle",
+          "improved": "intelligence artificielle complètement folle (injecter un mot émotionnel : furieux, joyeux, triste)",
+          "reason": "Scène avec effets mais narration neutre. Aligner l'émotion narrative aux visuels.",
+          "confidence": 0.75,
+          "impact": "medium"
+        }
+      ],
+      "overallScore": 62,
+      "summary": "SC3 — 2 amélioration(s) narrative(s)",
+      "processedAt": "2026-05-24T20:56:30.010Z"
+    },
+    {
+      "agentId": "script-doctor",
+      "agentName": "Script Doctor Agent",
+      "episodeId": 3,
+      "sceneId": 4,
+      "suggestions": [
+        {
+          "field": "narration",
+          "original": "le drone poursuit Saphir au lieu de Pioupiou",
+          "improved": "LE — drone poursuit Saphir au lieu de Pioupiou",
+          "reason": "L'accroche narrative est faible. Commencer par un verbe actif ou un nom fort.",
+          "confidence": 0.7,
+          "impact": "low"
+        },
+        {
+          "field": "narration",
+          "original": "le drone poursuit Saphir au lieu de Pioupiou",
+          "improved": "le drone poursuit Saphir au lieu de Pioupiou (injecter un mot émotionnel : furieux, joyeux, triste)",
+          "reason": "Scène avec effets mais narration neutre. Aligner l'émotion narrative aux visuels.",
+          "confidence": 0.75,
+          "impact": "medium"
+        }
+      ],
+      "overallScore": 62,
+      "summary": "SC4 — 2 amélioration(s) narrative(s)",
+      "processedAt": "2026-05-24T20:56:30.010Z"
+    },
+    {
+      "agentId": "script-doctor",
+      "agentName": "Script Doctor Agent",
+      "episodeId": 3,
+      "sceneId": 5,
+      "suggestions": [
+        {
+          "field": "narration",
+          "original": "crash monumental dans une boulangerie",
+          "improved": "crash monumental dans une boulangerie (injecter un mot émotionnel : furieux, joyeux, triste)",
+          "reason": "Scène avec effets mais narration neutre. Aligner l'émotion narrative aux visuels.",
+          "confidence": 0.75,
+          "impact": "medium"
+        }
+      ],
+      "overallScore": 75,
+      "summary": "SC5 — 1 amélioration(s) narrative(s)",
+      "processedAt": "2026-05-24T20:56:30.010Z"
+    },
+    {
+      "agentId": "continuity",
+      "agentName": "Continuity Agent",
+      "episodeId": 3,
+      "suggestions": [],
+      "overallScore": 90,
+      "summary": "EP3 — 0 problème(s) de continuité globale",
+      "processedAt": "2026-05-24T20:56:30.010Z"
+    },
+    {
+      "agentId": "continuity",
+      "agentName": "Continuity Agent",
+      "episodeId": 3,
+      "sceneId": 1,
+      "suggestions": [],
+      "overallScore": 92,
+      "summary": "SC1 — 0 problème(s) de continuité",
+      "processedAt": "2026-05-24T20:56:30.010Z"
+    },
+    {
+      "agentId": "continuity",
+      "agentName": "Continuity Agent",
+      "episodeId": 3,
+      "sceneId": 2,
+      "suggestions": [],
+      "overallScore": 92,
+      "summary": "SC2 — 0 problème(s) de continuité",
+      "processedAt": "2026-05-24T20:56:30.010Z"
+    },
+    {
+      "agentId": "continuity",
+      "agentName": "Continuity Agent",
+      "episodeId": 3,
+      "sceneId": 3,
+      "suggestions": [],
+      "overallScore": 92,
+      "summary": "SC3 — 0 problème(s) de continuité",
+      "processedAt": "2026-05-24T20:56:30.010Z"
+    },
+    {
+      "agentId": "continuity",
+      "agentName": "Continuity Agent",
+      "episodeId": 3,
+      "sceneId": 4,
+      "suggestions": [],
+      "overallScore": 92,
+      "summary": "SC4 — 0 problème(s) de continuité",
+      "processedAt": "2026-05-24T20:56:30.010Z"
+    },
+    {
+      "agentId": "continuity",
+      "agentName": "Continuity Agent",
+      "episodeId": 3,
+      "sceneId": 5,
+      "suggestions": [],
+      "overallScore": 92,
+      "summary": "SC5 — 0 problème(s) de continuité",
+      "processedAt": "2026-05-24T20:56:30.010Z"
+    },
+    {
+      "agentId": "sound-designer",
+      "agentName": "Sound Designer Agent",
+      "episodeId": 3,
+      "suggestions": [
+        {
+          "field": "episode.musicMood",
+          "improved": "Musique principale : orchestral épique, 140 BPM, cordes + cuivres",
+          "reason": "Recommandation de musique thématique basée sur l'analyse des effets.",
+          "confidence": 0.75,
+          "impact": "medium"
+        }
+      ],
+      "overallScore": 75,
+      "summary": "EP3 — 1 recommandation(s) sonore(s)",
+      "processedAt": "2026-05-24T20:56:30.010Z"
+    },
+    {
+      "agentId": "sound-designer",
+      "agentName": "Sound Designer Agent",
+      "episodeId": 3,
+      "sceneId": 1,
+      "suggestions": [],
+      "overallScore": 80,
+      "summary": "SC1 — 0 élément(s) sonore(s) suggéré(s)",
+      "processedAt": "2026-05-24T20:56:30.010Z"
+    },
+    {
+      "agentId": "sound-designer",
+      "agentName": "Sound Designer Agent",
+      "episodeId": 3,
+      "sceneId": 2,
+      "suggestions": [],
+      "overallScore": 80,
+      "summary": "SC2 — 0 élément(s) sonore(s) suggéré(s)",
+      "processedAt": "2026-05-24T20:56:30.010Z"
+    },
+    {
+      "agentId": "sound-designer",
+      "agentName": "Sound Designer Agent",
+      "episodeId": 3,
+      "sceneId": 3,
+      "suggestions": [],
+      "overallScore": 80,
+      "summary": "SC3 — 0 élément(s) sonore(s) suggéré(s)",
+      "processedAt": "2026-05-24T20:56:30.010Z"
+    },
+    {
+      "agentId": "sound-designer",
+      "agentName": "Sound Designer Agent",
+      "episodeId": 3,
+      "sceneId": 4,
+      "suggestions": [],
+      "overallScore": 80,
+      "summary": "SC4 — 0 élément(s) sonore(s) suggéré(s)",
+      "processedAt": "2026-05-24T20:56:30.010Z"
+    },
+    {
+      "agentId": "sound-designer",
+      "agentName": "Sound Designer Agent",
+      "episodeId": 3,
+      "sceneId": 5,
+      "suggestions": [],
+      "overallScore": 80,
+      "summary": "SC5 — 0 élément(s) sonore(s) suggéré(s)",
+      "processedAt": "2026-05-24T20:56:30.010Z"
+    },
+    {
+      "agentId": "editor",
+      "agentName": "Editor Agent",
+      "episodeId": 3,
+      "suggestions": [],
+      "overallScore": 88,
+      "summary": "EP3 — 0 ajustement(s) de montage global",
+      "processedAt": "2026-05-24T20:56:30.010Z"
+    },
+    {
+      "agentId": "editor",
+      "agentName": "Editor Agent",
+      "episodeId": 3,
+      "sceneId": 1,
+      "suggestions": [],
+      "overallScore": 87,
+      "summary": "SC1 — 0 ajustement(s) de montage",
+      "processedAt": "2026-05-24T20:56:30.010Z"
+    },
+    {
+      "agentId": "editor",
+      "agentName": "Editor Agent",
+      "episodeId": 3,
+      "sceneId": 2,
+      "suggestions": [],
+      "overallScore": 87,
+      "summary": "SC2 — 0 ajustement(s) de montage",
+      "processedAt": "2026-05-24T20:56:30.010Z"
+    },
+    {
+      "agentId": "editor",
+      "agentName": "Editor Agent",
+      "episodeId": 3,
+      "sceneId": 3,
+      "suggestions": [],
+      "overallScore": 87,
+      "summary": "SC3 — 0 ajustement(s) de montage",
+      "processedAt": "2026-05-24T20:56:30.010Z"
+    },
+    {
+      "agentId": "editor",
+      "agentName": "Editor Agent",
+      "episodeId": 3,
+      "sceneId": 4,
+      "suggestions": [],
+      "overallScore": 87,
+      "summary": "SC4 — 0 ajustement(s) de montage",
+      "processedAt": "2026-05-24T20:56:30.010Z"
+    },
+    {
+      "agentId": "editor",
+      "agentName": "Editor Agent",
+      "episodeId": 3,
+      "sceneId": 5,
+      "suggestions": [],
+      "overallScore": 87,
+      "summary": "SC5 — 0 ajustement(s) de montage",
+      "processedAt": "2026-05-24T20:56:30.010Z"
+    },
+    {
+      "agentId": "social-media",
+      "agentName": "Social Media Agent",
+      "episodeId": 3,
+      "suggestions": [
+        {
+          "field": "episode.hook",
+          "improved": "Adapter : \"POV : tu es Saphir et « le drone apocalyptique »\"",
+          "reason": "Pas de hook détecté dans la scène 1. Les 3 premières secondes = 80% du taux de rétention.",
+          "confidence": 0.9,
+          "impact": "high"
+        },
+        {
+          "field": "episode.caption",
+          "improved": "🐱⚡ « LE DRONE APOCALYPTIQUE » #Shorts #AnimationIA #SaphirVsPioupiou",
+          "reason": "Caption suggérée pour TikTok/Reels avec émojis et hashtags optimisés.",
+          "confidence": 0.7,
+          "impact": "low"
+        }
+      ],
+      "overallScore": 60,
+      "summary": "EP3 — score social : 60/100",
+      "processedAt": "2026-05-24T20:56:30.010Z"
+    },
+    {
+      "agentId": "social-media",
+      "agentName": "Social Media Agent",
+      "episodeId": 3,
+      "sceneId": 1,
+      "suggestions": [
+        {
+          "field": "narration",
+          "original": "construction ultra dramatique",
+          "improved": "construction ultra dramatique — ajouter un hook : \"SAPHIR fait une erreur que personne n'attendait…\"",
+          "reason": "La première scène doit accrocher en < 3 secondes. Ajouter un déclencheur émotionnel.",
+          "confidence": 0.9,
+          "impact": "high"
+        }
+      ],
+      "overallScore": 60,
+      "summary": "SC1 — potentiel viral : 60/100",
+      "processedAt": "2026-05-24T20:56:30.010Z"
+    },
+    {
+      "agentId": "social-media",
+      "agentName": "Social Media Agent",
+      "episodeId": 3,
+      "sceneId": 2,
+      "suggestions": [],
+      "overallScore": 60,
+      "summary": "SC2 — potentiel viral : 60/100",
+      "processedAt": "2026-05-24T20:56:30.010Z"
+    },
+    {
+      "agentId": "social-media",
+      "agentName": "Social Media Agent",
+      "episodeId": 3,
+      "sceneId": 3,
+      "suggestions": [],
+      "overallScore": 60,
+      "summary": "SC3 — potentiel viral : 60/100",
+      "processedAt": "2026-05-24T20:56:30.010Z"
+    },
+    {
+      "agentId": "social-media",
+      "agentName": "Social Media Agent",
+      "episodeId": 3,
+      "sceneId": 4,
+      "suggestions": [],
+      "overallScore": 60,
+      "summary": "SC4 — potentiel viral : 60/100",
+      "processedAt": "2026-05-24T20:56:30.010Z"
+    },
+    {
+      "agentId": "social-media",
+      "agentName": "Social Media Agent",
+      "episodeId": 3,
+      "sceneId": 5,
+      "suggestions": [],
+      "overallScore": 60,
+      "summary": "SC5 — potentiel viral : 60/100",
+      "processedAt": "2026-05-24T20:56:30.010Z"
+    }
+  ],
+  "totalSuggestions": 17,
+  "avgScore": 77,
+  "topIssues": [
+    {
+      "field": "episode.narration",
+      "improved": "Injecter des marqueurs émotionnels dans au moins 3 scènes sur 5",
+      "reason": "Zéro mot émotionnel dans tout l'épisode — récit plat et peu engageant.",
+      "confidence": 0.9,
+      "impact": "high"
+    },
+    {
+      "field": "narration",
+      "original": "construction ultra dramatique",
+      "improved": "[construction ultra dramatique] construction ultra dramatique — développer l'action et l'émotion du personnage.",
+      "reason": "Narration trop courte (3 mots). Une voix-off efficace fait ≥ 10 mots pour 6 secondes.",
+      "confidence": 0.9,
+      "impact": "high"
+    },
+    {
+      "field": "narration",
+      "original": "activation du drone",
+      "improved": "[activation du drone] activation du drone — développer l'action et l'émotion du personnage.",
+      "reason": "Narration trop courte (3 mots). Une voix-off efficace fait ≥ 10 mots pour 6 secondes.",
+      "confidence": 0.9,
+      "impact": "high"
+    },
+    {
+      "field": "narration",
+      "original": "intelligence artificielle complètement folle",
+      "improved": "[intelligence artificielle complètement f] intelligence artificielle complètement folle — développer l'action et l'émotion du personnage.",
+      "reason": "Narration trop courte (4 mots). Une voix-off efficace fait ≥ 10 mots pour 6 secondes.",
+      "confidence": 0.9,
+      "impact": "high"
+    },
+    {
+      "field": "episode.hook",
+      "improved": "Adapter : \"POV : tu es Saphir et « le drone apocalyptique »\"",
+      "reason": "Pas de hook détecté dans la scène 1. Les 3 premières secondes = 80% du taux de rétention.",
+      "confidence": 0.9,
+      "impact": "high"
+    }
+  ]
+}

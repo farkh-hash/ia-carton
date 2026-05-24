@@ -1,0 +1,22 @@
+{
+  "params": {
+    "episodeId": 1,
+    "title": "Test Episode",
+    "description": "Test desc",
+    "videoPath": "test.mp4",
+    "hashtags": [
+      "#test"
+    ],
+    "platform": "twitter"
+  },
+  "result": {
+    "platform": "twitter",
+    "success": true,
+    "mock": true,
+    "videoId": "mock-twitter-ep1-3c80ee98",
+    "url": "https://twitter.com/watch?v=mock-twitter-ep1-3c80ee98",
+    "publishedAt": "2026-05-24T23:34:08.082Z",
+    "episodeId": 1,
+    "retries": 0
+  }
+}

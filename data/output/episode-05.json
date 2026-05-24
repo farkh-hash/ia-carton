@@ -1,0 +1,134 @@
+{
+  "id": 5,
+  "slug": "episode-05",
+  "title": "ÉPISODE 5 — « LE DERNIER DUEL »",
+  "theme": "Saphir prépare son ultime attaque pour reprendre le balcon. ### Scènes 1. préparation héroïque exagérée 2. duel épique au ralenti 3. bataille totalement chaotique 4. Pioupiou gagne sans effort 5. twist final : le balcon appartient en réalité à une vieille dame ### Effets * musique orchestrale * ralenti dramatique * éclairs anime * silence comique final ### Décors * orage cinématique * coucher de soleil rouge * linge suspendu volant * vieille ville lumineuse ---",
+  "keyMoments": [
+    "préparation héroïque exagérée",
+    "duel épique au ralenti",
+    "bataille totalement chaotique",
+    "Pioupiou gagne sans effort",
+    "twist final : le balcon appartient en réalité à une vieille dame"
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "title": "Scène 1 — préparation héroïque exagérée",
+      "timeStart": 0,
+      "timeEnd": 6,
+      "promptImage": "préparation héroïque exagérée — ÉPISODE 5 — « LE DERNIER DUEL » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, orage cinématique, coucher de soleil rouge, lumière cinéma, ultra détaillé",
+      "promptVideo": "préparation héroïque exagérée — ÉPISODE 5 — « LE DERNIER DUEL » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, orage cinématique, coucher de soleil rouge, lumière cinéma, ultra détaillé | Animation: animation cartoon exagérée, zoom dynamique, transition TikTok | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok",
+      "narration": "préparation héroïque exagérée",
+      "effects": [
+        "animation cartoon exagérée",
+        "zoom dynamique",
+        "transition TikTok"
+      ],
+      "decor": [
+        "orage cinématique",
+        "coucher de soleil rouge",
+        "linge suspendu volant",
+        "vieille ville lumineuse",
+        "--"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Scène 2 — duel épique au ralenti",
+      "timeStart": 6,
+      "timeEnd": 12,
+      "promptImage": "duel épique au ralenti — ÉPISODE 5 — « LE DERNIER DUEL » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, orage cinématique, coucher de soleil rouge, lumière cinéma, ultra détaillé",
+      "promptVideo": "duel épique au ralenti — ÉPISODE 5 — « LE DERNIER DUEL » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, orage cinématique, coucher de soleil rouge, lumière cinéma, ultra détaillé | Animation: animation cartoon exagérée, zoom dynamique, transition TikTok | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok",
+      "narration": "duel épique au ralenti",
+      "effects": [
+        "animation cartoon exagérée",
+        "zoom dynamique",
+        "transition TikTok"
+      ],
+      "decor": [
+        "orage cinématique",
+        "coucher de soleil rouge",
+        "linge suspendu volant",
+        "vieille ville lumineuse",
+        "--"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Scène 3 — bataille totalement chaotique",
+      "timeStart": 12,
+      "timeEnd": 18,
+      "promptImage": "bataille totalement chaotique — ÉPISODE 5 — « LE DERNIER DUEL » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, orage cinématique, coucher de soleil rouge, lumière cinéma, ultra détaillé",
+      "promptVideo": "bataille totalement chaotique — ÉPISODE 5 — « LE DERNIER DUEL » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, orage cinématique, coucher de soleil rouge, lumière cinéma, ultra détaillé | Animation: animation cartoon exagérée, zoom dynamique, transition TikTok | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok",
+      "narration": "bataille totalement chaotique",
+      "effects": [
+        "animation cartoon exagérée",
+        "zoom dynamique",
+        "transition TikTok"
+      ],
+      "decor": [
+        "orage cinématique",
+        "coucher de soleil rouge",
+        "linge suspendu volant",
+        "vieille ville lumineuse",
+        "--"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Scène 4 — Pioupiou gagne sans effort",
+      "timeStart": 18,
+      "timeEnd": 24,
+      "promptImage": "Pioupiou gagne sans effort — ÉPISODE 5 — « LE DERNIER DUEL » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, orage cinématique, coucher de soleil rouge, lumière cinéma, ultra détaillé",
+      "promptVideo": "Pioupiou gagne sans effort — ÉPISODE 5 — « LE DERNIER DUEL » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, orage cinématique, coucher de soleil rouge, lumière cinéma, ultra détaillé | Animation: animation cartoon exagérée, zoom dynamique, transition TikTok | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok",
+      "narration": "Pioupiou gagne sans effort",
+      "effects": [
+        "animation cartoon exagérée",
+        "zoom dynamique",
+        "transition TikTok"
+      ],
+      "decor": [
+        "orage cinématique",
+        "coucher de soleil rouge",
+        "linge suspendu volant",
+        "vieille ville lumineuse",
+        "--"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Scène 5 — twist final : le balcon appartient en ré",
+      "timeStart": 24,
+      "timeEnd": 30,
+      "promptImage": "twist final : le balcon appartient en réalité à une vieille dame — ÉPISODE 5 — « LE DERNIER DUEL » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, orage cinématique, coucher de soleil rouge, lumière cinéma, ultra détaillé",
+      "promptVideo": "twist final : le balcon appartient en réalité à une vieille dame — ÉPISODE 5 — « LE DERNIER DUEL » — style Pixar cartoon 3D cinématographique, personnages Saphir le chat roux et Pioupiou le pigeon, orage cinématique, coucher de soleil rouge, lumière cinéma, ultra détaillé | Animation: animation cartoon exagérée, zoom dynamique, transition TikTok | Style: cartoon 3D cinématographique, 6 secondes, 24fps, format 9:16 TikTok",
+      "narration": "twist final : le balcon appartient en réalité à une vieille dame",
+      "effects": [
+        "animation cartoon exagérée",
+        "zoom dynamique",
+        "transition TikTok"
+      ],
+      "decor": [
+        "orage cinématique",
+        "coucher de soleil rouge",
+        "linge suspendu volant",
+        "vieille ville lumineuse",
+        "--"
+      ]
+    }
+  ],
+  "dominantEffects": [
+    "musique orchestrale",
+    "ralenti dramatique",
+    "éclairs anime",
+    "silence comique final"
+  ],
+  "decors": [
+    "orage cinématique",
+    "coucher de soleil rouge",
+    "linge suspendu volant",
+    "vieille ville lumineuse",
+    "--"
+  ],
+  "format": "summary"
+}

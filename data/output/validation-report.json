@@ -1,0 +1,250 @@
+{
+  "seriesTitle": "MINI-SÉRIE : SAPHIR VS PIOUPIOU",
+  "generatedAt": "2026-05-24T18:57:15.039Z",
+  "totalScenes": 25,
+  "validScenes": 25,
+  "invalidScenes": 0,
+  "averageScore": 100,
+  "episodes": [
+    {
+      "episodeId": 1,
+      "episodeTitle": "ÉPISODE 1 — « LE BALCON MAUDIT »",
+      "scenes": [
+        {
+          "sceneId": 1,
+          "episodeId": 1,
+          "errors": [],
+          "warnings": [],
+          "score": 100,
+          "isValid": true
+        },
+        {
+          "sceneId": 2,
+          "episodeId": 1,
+          "errors": [],
+          "warnings": [],
+          "score": 100,
+          "isValid": true
+        },
+        {
+          "sceneId": 3,
+          "episodeId": 1,
+          "errors": [],
+          "warnings": [],
+          "score": 100,
+          "isValid": true
+        },
+        {
+          "sceneId": 4,
+          "episodeId": 1,
+          "errors": [],
+          "warnings": [],
+          "score": 100,
+          "isValid": true
+        },
+        {
+          "sceneId": 5,
+          "episodeId": 1,
+          "errors": [],
+          "warnings": [],
+          "score": 100,
+          "isValid": true
+        }
+      ],
+      "validCount": 5,
+      "averageScore": 100
+    },
+    {
+      "episodeId": 2,
+      "episodeTitle": "ÉPISODE 2 — « OPÉRATION THON »",
+      "scenes": [
+        {
+          "sceneId": 1,
+          "episodeId": 2,
+          "errors": [],
+          "warnings": [],
+          "score": 100,
+          "isValid": true
+        },
+        {
+          "sceneId": 2,
+          "episodeId": 2,
+          "errors": [],
+          "warnings": [],
+          "score": 100,
+          "isValid": true
+        },
+        {
+          "sceneId": 3,
+          "episodeId": 2,
+          "errors": [],
+          "warnings": [],
+          "score": 100,
+          "isValid": true
+        },
+        {
+          "sceneId": 4,
+          "episodeId": 2,
+          "errors": [],
+          "warnings": [],
+          "score": 100,
+          "isValid": true
+        },
+        {
+          "sceneId": 5,
+          "episodeId": 2,
+          "errors": [],
+          "warnings": [],
+          "score": 100,
+          "isValid": true
+        }
+      ],
+      "validCount": 5,
+      "averageScore": 100
+    },
+    {
+      "episodeId": 3,
+      "episodeTitle": "ÉPISODE 3 — « LE DRONE APOCALYPTIQUE »",
+      "scenes": [
+        {
+          "sceneId": 1,
+          "episodeId": 3,
+          "errors": [],
+          "warnings": [],
+          "score": 100,
+          "isValid": true
+        },
+        {
+          "sceneId": 2,
+          "episodeId": 3,
+          "errors": [],
+          "warnings": [],
+          "score": 100,
+          "isValid": true
+        },
+        {
+          "sceneId": 3,
+          "episodeId": 3,
+          "errors": [],
+          "warnings": [],
+          "score": 100,
+          "isValid": true
+        },
+        {
+          "sceneId": 4,
+          "episodeId": 3,
+          "errors": [],
+          "warnings": [],
+          "score": 100,
+          "isValid": true
+        },
+        {
+          "sceneId": 5,
+          "episodeId": 3,
+          "errors": [],
+          "warnings": [],
+          "score": 100,
+          "isValid": true
+        }
+      ],
+      "validCount": 5,
+      "averageScore": 100
+    },
+    {
+      "episodeId": 4,
+      "episodeTitle": "ÉPISODE 4 — « LE FAUX ROI DES PIGEONS »",
+      "scenes": [
+        {
+          "sceneId": 1,
+          "episodeId": 4,
+          "errors": [],
+          "warnings": [],
+          "score": 100,
+          "isValid": true
+        },
+        {
+          "sceneId": 2,
+          "episodeId": 4,
+          "errors": [],
+          "warnings": [],
+          "score": 100,
+          "isValid": true
+        },
+        {
+          "sceneId": 3,
+          "episodeId": 4,
+          "errors": [],
+          "warnings": [],
+          "score": 100,
+          "isValid": true
+        },
+        {
+          "sceneId": 4,
+          "episodeId": 4,
+          "errors": [],
+          "warnings": [],
+          "score": 100,
+          "isValid": true
+        },
+        {
+          "sceneId": 5,
+          "episodeId": 4,
+          "errors": [],
+          "warnings": [],
+          "score": 100,
+          "isValid": true
+        }
+      ],
+      "validCount": 5,
+      "averageScore": 100
+    },
+    {
+      "episodeId": 5,
+      "episodeTitle": "ÉPISODE 5 — « LE DERNIER DUEL »",
+      "scenes": [
+        {
+          "sceneId": 1,
+          "episodeId": 5,
+          "errors": [],
+          "warnings": [],
+          "score": 100,
+          "isValid": true
+        },
+        {
+          "sceneId": 2,
+          "episodeId": 5,
+          "errors": [],
+          "warnings": [],
+          "score": 100,
+          "isValid": true
+        },
+        {
+          "sceneId": 3,
+          "episodeId": 5,
+          "errors": [],
+          "warnings": [],
+          "score": 100,
+          "isValid": true
+        },
+        {
+          "sceneId": 4,
+          "episodeId": 5,
+          "errors": [],
+          "warnings": [],
+          "score": 100,
+          "isValid": true
+        },
+        {
+          "sceneId": 5,
+          "episodeId": 5,
+          "errors": [],
+          "warnings": [],
+          "score": 100,
+          "isValid": true
+        }
+      ],
+      "validCount": 5,
+      "averageScore": 100
+    }
+  ]
+}

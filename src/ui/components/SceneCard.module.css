@@ -1,0 +1,134 @@
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.2rem;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 32px rgba(108, 63, 197, 0.25);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+
+.badge {
+  background: var(--primary);
+  color: white;
+  padding: 0.15rem 0.5rem;
+  border-radius: 6px;
+  font-size: 0.7rem;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.title {
+  flex: 1;
+  font-size: 0.9rem;
+  color: #ccc;
+  min-width: 0;
+}
+
+.time {
+  font-size: 0.75rem;
+  color: var(--accent);
+  background: rgba(255, 107, 53, 0.1);
+  padding: 0.15rem 0.4rem;
+  border-radius: 5px;
+  white-space: nowrap;
+}
+
+.tabs {
+  display: flex;
+  gap: 0.3rem;
+  margin-bottom: 0.8rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.8rem;
+}
+
+.tab {
+  padding: 0.3rem 0.7rem;
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--muted);
+  border-radius: 6px;
+  font-size: 0.75rem;
+  transition: all 0.15s;
+}
+
+.tab:hover {
+  border-color: var(--primary);
+  color: var(--text);
+}
+
+.tab.activeTab {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: white;
+}
+
+.promptArea {
+  margin-bottom: 1rem;
+}
+
+.promptText {
+  font-size: 0.82rem;
+  color: var(--text);
+  background: rgba(255, 255, 255, 0.03);
+  padding: 0.8rem;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  line-height: 1.55;
+  min-height: 80px;
+  margin-bottom: 0.4rem;
+}
+
+.promptText.narration {
+  font-style: italic;
+  color: #d4b8ff;
+}
+
+.empty {
+  color: var(--muted);
+  font-style: italic;
+}
+
+.meta {
+  margin-top: 0.6rem;
+}
+
+.metaLabel {
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--muted);
+  font-weight: bold;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  margin-top: 0.3rem;
+}
+
+.tag {
+  font-size: 0.72rem;
+  background: rgba(108, 63, 197, 0.15);
+  color: #bbb;
+  padding: 0.15rem 0.5rem;
+  border-radius: 10px;
+  border: 1px solid rgba(108, 63, 197, 0.2);
+}
+
+.decorTag {
+  background: rgba(255, 107, 53, 0.1);
+  border-color: rgba(255, 107, 53, 0.2);
+}

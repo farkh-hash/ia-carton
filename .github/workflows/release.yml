@@ -1,0 +1,45 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Use Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20.x'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run tests
+        run: npm test
+
+      - name: Build UI
+        run: npm run build
+
+      - name: Package release ZIP
+        run: |
+          mkdir -p release
+          zip -r release/saphir-pipeline-${{ github.ref_name }}.zip \
+            dist/ src/ package.json package-lock.json \
+            tsconfig.json vite.config.ts .env.example \
+            README.md CHANGELOG.md \
+            --exclude "node_modules/*" --exclude "data/*" --exclude ".git/*"
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: release/*.zip
+          generate_release_notes: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
