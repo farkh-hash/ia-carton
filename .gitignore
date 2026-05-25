@@ -3,3 +3,10 @@ dist/
 coverage/
 .env
 *.local
+data/**/*.log
+data/analytics/*.json
+data/analytics/*.csv
+data/live/*.json
+data/publishing/*.json
+data/scheduler/*.json
+data/seasons/season-99/
