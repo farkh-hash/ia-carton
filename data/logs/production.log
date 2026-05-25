@@ -68,3 +68,6 @@
 [2026-05-24T23:34:08.151Z] [INFO   ] [test        ] message de test
 [2026-05-24T23:34:08.152Z] [ERROR  ] [test        ] erreur de test
 [2026-05-24T23:34:08.153Z] [SUCCESS] [test        ] succès
+[2026-05-25T13:25:10.392Z] [INFO   ] [test        ] message de test
+[2026-05-25T13:25:10.393Z] [ERROR  ] [test        ] erreur de test
+[2026-05-25T13:25:10.394Z] [SUCCESS] [test        ] succès
