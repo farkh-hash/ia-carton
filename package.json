@@ -34,7 +34,9 @@
     "agents:improve": "tsx src/cli/agentsImprove.ts",
     "cinematic:score": "tsx src/cli/cinematicScore.ts",
     "music:plan": "tsx src/cli/musicPlan.ts",
-    "lipsync:plan": "tsx src/cli/lipsyncPlan.ts"
+    "lipsync:plan": "tsx src/cli/lipsyncPlan.ts",
+    "ollama:analyze": "tsx src/local-ai/index.ts",
+    "ollama:improve": "tsx src/local-ai/index.ts"
   },
   "dependencies": {
     "react": "^18.3.1",
